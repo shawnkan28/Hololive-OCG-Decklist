@@ -109,8 +109,7 @@ export function importIfEmpty(db: DB) {
 			for (const d of data) {
 				const [prefix, num, rarity, set, ver] = d.id.split('-');
 				const cardId = findCardId.get(`${prefix}-${num}`, rarity, set, ver === 'v2' ? 1 : 0) as
-					| number
-					| undefined;
+					number | undefined;
 				if (cardId === undefined) {
 					console.warn(`importIfEmpty: no card found for owned id ${d.id}`);
 					continue;
