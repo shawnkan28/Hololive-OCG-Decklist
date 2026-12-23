@@ -1,42 +1,160 @@
-# sv
+# PURPOSE
+The purpose of the app is to make the Hololive OCG Card list filterable. Currently, there is no easy way to filter the data that is easy to sort your decklist, so this app is able to customly filter data for your organisation of your cards and also allow you to manage them by identifying where each card is in a digital filing cabinate.
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+# CARD LIST BREAKDOWN
+Sorting cards is not so simple. There are many combinations of cards and sets to manage. Here are some complexity to take into account for:
+- a single card number can appear in multiple sets because there are reprints
+- a single card number has multiple art as when they reprint sometimes they change the card art
+- there are cards with errata that re-writes the effect. So a single card can have multiple card effect description
+- a single card number can have mutliple Rarity as well.
+- a single card can have multiple talents or no talent at all
+- a card effect can be shared between multiple cards.
+- a single card can have multiple effects, e.g. Oshi card has Oshi Skill and SP Oshi skill.
 
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project
-npx sv create my-app
+## Proposed breakdown of card object
+```javascript
+// A single Card Object
+{
+    // id is the card number
+    "id": "hbp01-003",
+    "set": [
+            {id: 'hsd19', label: 'hsd19'}, 
+            {id: 'HeB01', label: "Summer Extra Booster"}
+    ],
+    "name_jp": "", 
+    "name_en": "", 
+    "talents": ["subaru", "choco-sensei"],
+    "colors": ["blue", "red"],
+    "card_type": "support",  
+    "card_sub_type": "event", 
+    "printing": [
+        {id: 1, rarity: "r", art: "url", effect: "", url: ""},
+        {id: 2, rarity: "sec", art: "url", effect: "", url: ""}
+    ]
+}
 ```
 
-To recreate this project with the same configuration:
+## Propose SQL Tables
+```sql
+CREATE TABLE cards (
+    --- id is  the card number
+    id TEXT PRIMARY KEY,
+    --- english name is a must
+    name_en TEXT NOT NULL,
+    --- jp name is all jp characters
+    name_jp TEXT,
+    type_id TEXT NOT NULL,
+    sub_type_id TEXT,
+    FOREIGN KEY (type_id) REFERENCES types(id) ON DELETE RESTRICT,
+    FOREIGN KEY (sub_type_id) REFERENCES sub_types(id) ON DELETE RESTRICT
+);
 
-```sh
-# recreate this project
-npx sv@0.17.0 create --template minimal --types ts --add prettier eslint --install npm ./
+--- a single card can have multiple effects depending on the card type. a single effect can appear in multiple cards
+CREATE TABLE effects (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    effect_text TEXT NOT NULL,
+    --- effect types are oshi skill / sp oshi skill / stage skill / arts / extra / ability
+    effect_type_id TEXT NOT NULL,
+    --- if there are errata, it will show the bigger version number. The pre-errata will be version 1
+    effect_ver INTEGER NOT NULL DEFAULT 1,
+    FOREIGN KEY (effect_type_id) REFERENCES effect_types(id) ON DELETE RESTRICT
+);
+CREATE TABLE card_effects (
+    card_id TEXT NOT NULL,
+    effect_id INTEGER NOT NULL,
+    PRIMARY KEY (card_id, effect_id),
+    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+    FOREIGN KEY (effect_id) REFERENCES effects(id) ON DELETE RESTRICT 
+);
+CREATE TABLE effect_types (
+    --- oshi skill / sp oshi skill /stage skill / arts_1 / arts_2 /extra / ability
+    id TEXT PRIMARY KEY,
+    label TEXT NOT NULL,
+    --- effect type is restricted to the card type as well
+    card_type_id TEXT NOT NULL,
+    FOREIGN KEY (card_type_id) REFERENCES types(id) ON DELETE RESTRICT
+);
+
+CREATE TABLE types (
+    --- id is the label of the type oshi | holomem | cheer | support
+    id TEXT PRIMARY KEY
+);
+
+--- each card will have different combinations of types and sub_types
+CREATE TABLE sub_types (
+    --- id is the label of the subtype event | item | staff | tool | mascot | fan
+    id TEXT PRIMARY KEY
+);
+
+-- a card can have multiple talents and a single talent can be in multiple cards
+CREATE TABLE talents (
+    --- so the id will be the short form name of the talent. E.g. subaru | choco-sensei | ayame | okayu | suisei
+    id TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    unit TEXT NOT NULL
+);
+CREATE TABLE card_talents (
+    card_id TEXT NOT NULL,
+    talent_id TEXT NOT NULL,
+    PRIMARY KEY (card_id, talent_id),
+    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+    FOREIGN KEY (talent_id) REFERENCES talents(id) ON DELETE RESTRICT
+);
+
+-- a card can have multiple colors and a color belongs to multiple cards
+CREATE TABLE colors (
+    id TEXT PRIMARY KEY
+);
+CREATE TABLE card_colors (
+    card_id TEXT NOT NULL,
+    color_id TEXT NOT NULL,
+    PRIMARY KEY (card_id, color_id),
+    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+    FOREIGN KEY (color_id) REFERENCES colors(id) ON DELETE RESTRICT
+);
+
+--- a single card can have multiple printing but a printing belongs to a single card
+CREATE TABLE printings (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    --- the url to the cover image or art of the card
+    art_url TEXT,
+    --- the URL of the card, can be yyt url or can be official website url
+    ref_url TEXT NOT NULL,
+    rarity_id TEXT NOT NULL,
+    card_id TEXT NOT NULL,
+    FOREIGN KEY (rarity_id) REFERENCES rarities(id) ON DELETE RESTRICT,
+    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE RESTRICT
+);
+CREATE TABLE rarities (
+    id TEXT PRIMARY KEY
+    label TEXT NOT NULL
+);
+--- one printing can be in multiple sets and a set can have multiple printings
+CREATE TABLE sets (
+    id TEXT PRIMARY KEY,
+    label TEXT
+);
+CREATE TABLE printing_sets (
+    printing_id INTEGER NOT NULL,
+    set_id TEXT NOT NULL,
+    PRIMARY KEY (printing_id, set_id),
+    FOREIGN KEY (printing_id) REFERENCES printings(id) ON DELETE CASCADE,
+    FOREIGN KEY (set_id) REFERENCES sets(id) ON DELETE RESTRICT
+);
 ```
 
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+## Table Indexing
+we'll need to create table indexing to improve filtering
+```sql
+CREATE INDEX ... ON ... (....)
 ```
 
-## Building
+## Table for Ownership Management
+we need another table to identify which cards i already owned.
 
-To create a production version of your app:
+# CODE BASE BREAKDOWN
 
-```sh
-npm run build
-```
+## Server starts
+When the server starts, the system will run ``hooks.server.ts`` first. ``hooks.server.ts`` will check if the database is empty. If it is empty, it will search for ``$lib/data/*`` for any json file to import. The system will process each set files and convert them to sql entries that is stored in ``/data`` folder.
 
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+## Import Process
