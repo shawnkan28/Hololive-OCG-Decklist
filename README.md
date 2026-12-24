@@ -35,7 +35,74 @@ Sorting cards is not so simple. There are many combinations of cards and sets to
 ```
 
 ## Propose SQL Tables
+### Category Tables
 ```sql
+--- there are a few types of cards, mainly the character cards and the support cards. Like Monster cards and Spell cards and trap cards in Yu-gi-oh.
+CREATE TABLE types (
+    --- id is the label of the type oshi | holomem | cheer | support
+    id TEXT PRIMARY KEY
+);
+
+--- each card will have different combinations of types and sub_types
+CREATE TABLE sub_types (
+--- id is the label of the subtype event | item | staff | tool | mascot | fan
+id TEXT PRIMARY KEY
+);
+
+-- a card can have multiple colors and a color belongs to multiple cards
+CREATE TABLE colors (
+    id TEXT PRIMARY KEY
+);
+
+-- a card can have multiple talents and a single talent can be in multiple cards
+CREATE TABLE talents (
+    --- so the id will be the short form name of the talent. E.g. subaru | choco-sensei | ayame | okayu | suisei
+    id TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    unit TEXT NOT NULL
+);
+
+--- Rarities for Cards e.g. SR / OSR / UR / OUR
+CREATE TABLE rarities (
+    id TEXT PRIMARY KEY
+    label TEXT NOT NULL
+);
+
+--- one printing can be in multiple sets and a set can have multiple printings
+CREATE TABLE sets (
+    id TEXT PRIMARY KEY,
+    label TEXT
+);
+
+```
+
+### Linked Categories
+```sql
+--- a single card can have multiple effects depending on the card type. a single effect can appear in multiple cards
+CREATE TABLE effects (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    effect_text TEXT NOT NULL,
+    --- effect types are oshi skill / sp oshi skill / stage skill / arts / extra / ability
+    effect_type_id TEXT NOT NULL,
+    --- if there are errata, it will show the bigger version number. The pre-errata will be version 1
+    effect_ver INTEGER NOT NULL DEFAULT 1,
+    FOREIGN KEY (effect_type_id) REFERENCES effect_types(id) ON DELETE RESTRICT
+);
+
+--- There are cards with multiple effects so to differentiate which effect you are talking about, this type is used to determined it.
+CREATE TABLE effect_types (
+    --- oshi skill / sp oshi skill /stage skill / arts_1 / arts_2 /extra / ability
+    id TEXT PRIMARY KEY,
+    label TEXT NOT NULL,
+    --- effect type is restricted to the card type as well
+    card_type_id TEXT NOT NULL,
+    FOREIGN KEY (card_type_id) REFERENCES types(id) ON DELETE RESTRICT
+);
+```
+
+### Main Tables
+```sql
+--- A single card can have multiple printings. E.g. HBP02-003 (OSR) and HBP02-003 (OUR). They are the same card number but different rarity and printing.
 CREATE TABLE cards (
     --- id is  the card number
     id TEXT PRIMARY KEY,
@@ -47,70 +114,6 @@ CREATE TABLE cards (
     sub_type_id TEXT,
     FOREIGN KEY (type_id) REFERENCES types(id) ON DELETE RESTRICT,
     FOREIGN KEY (sub_type_id) REFERENCES sub_types(id) ON DELETE RESTRICT
-);
-
---- a single card can have multiple effects depending on the card type. a single effect can appear in multiple cards
-CREATE TABLE effects (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    effect_text TEXT NOT NULL,
-    --- effect types are oshi skill / sp oshi skill / stage skill / arts / extra / ability
-    effect_type_id TEXT NOT NULL,
-    --- if there are errata, it will show the bigger version number. The pre-errata will be version 1
-    effect_ver INTEGER NOT NULL DEFAULT 1,
-    FOREIGN KEY (effect_type_id) REFERENCES effect_types(id) ON DELETE RESTRICT
-);
-CREATE TABLE card_effects (
-    card_id TEXT NOT NULL,
-    effect_id INTEGER NOT NULL,
-    PRIMARY KEY (card_id, effect_id),
-    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
-    FOREIGN KEY (effect_id) REFERENCES effects(id) ON DELETE RESTRICT 
-);
-CREATE TABLE effect_types (
-    --- oshi skill / sp oshi skill /stage skill / arts_1 / arts_2 /extra / ability
-    id TEXT PRIMARY KEY,
-    label TEXT NOT NULL,
-    --- effect type is restricted to the card type as well
-    card_type_id TEXT NOT NULL,
-    FOREIGN KEY (card_type_id) REFERENCES types(id) ON DELETE RESTRICT
-);
-
-CREATE TABLE types (
-    --- id is the label of the type oshi | holomem | cheer | support
-    id TEXT PRIMARY KEY
-);
-
---- each card will have different combinations of types and sub_types
-CREATE TABLE sub_types (
-    --- id is the label of the subtype event | item | staff | tool | mascot | fan
-    id TEXT PRIMARY KEY
-);
-
--- a card can have multiple talents and a single talent can be in multiple cards
-CREATE TABLE talents (
-    --- so the id will be the short form name of the talent. E.g. subaru | choco-sensei | ayame | okayu | suisei
-    id TEXT PRIMARY KEY,
-    name TEXT NOT NULL,
-    unit TEXT NOT NULL
-);
-CREATE TABLE card_talents (
-    card_id TEXT NOT NULL,
-    talent_id TEXT NOT NULL,
-    PRIMARY KEY (card_id, talent_id),
-    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
-    FOREIGN KEY (talent_id) REFERENCES talents(id) ON DELETE RESTRICT
-);
-
--- a card can have multiple colors and a color belongs to multiple cards
-CREATE TABLE colors (
-    id TEXT PRIMARY KEY
-);
-CREATE TABLE card_colors (
-    card_id TEXT NOT NULL,
-    color_id TEXT NOT NULL,
-    PRIMARY KEY (card_id, color_id),
-    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
-    FOREIGN KEY (color_id) REFERENCES colors(id) ON DELETE RESTRICT
 );
 
 --- a single card can have multiple printing but a printing belongs to a single card
@@ -125,15 +128,38 @@ CREATE TABLE printings (
     FOREIGN KEY (rarity_id) REFERENCES rarities(id) ON DELETE RESTRICT,
     FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE RESTRICT
 );
-CREATE TABLE rarities (
-    id TEXT PRIMARY KEY
-    label TEXT NOT NULL
+```
+
+### Linked Tables
+```sql
+--- Link Table between each card and each effect. There are one effect that might appear in multiple cards and one card that has multipel effects.
+CREATE TABLE card_effects (
+    card_id TEXT NOT NULL,
+    effect_id INTEGER NOT NULL,
+    PRIMARY KEY (card_id, effect_id),
+    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+    FOREIGN KEY (effect_id) REFERENCES effects(id) ON DELETE RESTRICT 
 );
---- one printing can be in multiple sets and a set can have multiple printings
-CREATE TABLE sets (
-    id TEXT PRIMARY KEY,
-    label TEXT
+
+--- Links the cards and talents together. There may be multiple talents in a card and multiple cards are linked to one talen.
+CREATE TABLE card_talents (
+    card_id TEXT NOT NULL,
+    talent_id TEXT NOT NULL,
+    PRIMARY KEY (card_id, talent_id),
+    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+    FOREIGN KEY (talent_id) REFERENCES talents(id) ON DELETE RESTRICT
 );
+
+--- Links the cards to the colors. There are cards with multiple colors and a single color is linked to multiple cards.
+CREATE TABLE card_colors (
+    card_id TEXT NOT NULL,
+    color_id TEXT NOT NULL,
+    PRIMARY KEY (card_id, color_id),
+    FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+    FOREIGN KEY (color_id) REFERENCES colors(id) ON DELETE RESTRICT
+);
+
+--- Links the sets and the printings. a single printing mmight be in multiple sets. In a set there might be multiple printing of a card number. This is largely due to the rarity. There are multiple cards of the same card number but with different rarity in a set.
 CREATE TABLE printing_sets (
     printing_id INTEGER NOT NULL,
     set_id TEXT NOT NULL,
