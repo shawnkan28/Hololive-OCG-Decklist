@@ -172,7 +172,15 @@ CREATE TABLE printing_sets (
 ## Table Indexing
 we'll need to create table indexing to improve filtering
 ```sql
-CREATE INDEX ... ON ... (....)
+--- The general rule of thumb is to create an index for columns that is used in:
+--- WHERE
+--- JOIN ... ON
+--- ORDER BY
+CREATE INDEX idx_printings_card       ON printings (card_id);
+CREATE INDEX idx_card_talents_talent  ON card_talents (talent_id);
+CREATE INDEX idx_card_colors_color    ON card_colors (color_id);
+CREATE INDEX idx_card_effects_effect  ON card_effects (effect_id);
+CREATE INDEX idx_printing_sets_set    ON printing_sets (set_id);
 ```
 
 ## Table for Ownership Management
