@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '白上フブキ(パラレル/Vジャンプ2025年2月)',
-			nameEn: 'Shirakami Fubuki (Parallel/Vジャンプ2025年2月)',
+			nameEn: 'Shirakami Fubuki (Parallel/V Jump Feb 2025)',
 			talents: ['fubuki'],
 			colors: ['white'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10040',

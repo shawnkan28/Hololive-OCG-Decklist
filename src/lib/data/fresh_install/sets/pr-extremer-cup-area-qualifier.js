@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '森カリオペ(パラレル/エクストリーマーカップ エリア予選 参加賞)',
-			nameEn: 'Mori Calliope (Parallel/エクストリーマーカップ エリア予選 参加賞)',
+			nameEn: 'Mori Calliope (Parallel/Extremer Cup Area Qualifier Participation Prize)',
 			talents: ['calliope'],
 			colors: ['purple'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10105',

@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '角巻わため(パラレル/Vジャンプ2026年5月)',
-			nameEn: 'Tsunomaki Watame (Parallel/Vジャンプ2026年5月)',
+			nameEn: 'Tsunomaki Watame (Parallel/V Jump May 2026)',
 			talents: ['watame'],
 			colors: ['white'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10168',

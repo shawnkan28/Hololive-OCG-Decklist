@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '博衣こより(パラレル/Vジャンプ2025年8月)',
-			nameEn: 'Hakui Koyori (Parallel/Vジャンプ2025年8月)',
+			nameEn: 'Hakui Koyori (Parallel/V Jump Aug 2025)',
 			talents: ['koyori'],
 			colors: ['white'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10087',

@@ -7212,7 +7212,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '黄エール(虎金妃笑虎)',
-			nameEn: 'Yellow Cheer (虎金妃笑虎)',
+			nameEn: 'Yellow Cheer (Koganei Niko)',
 			talents: [],
 			colors: ['yellow'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10064',

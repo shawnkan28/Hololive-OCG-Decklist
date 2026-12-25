@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: 'さくらみこ(パラレル/Vジャンプ2025年5月)',
-			nameEn: 'Sakura Miko (Parallel/Vジャンプ2025年5月)',
+			nameEn: 'Sakura Miko (Parallel/V Jump May 2025)',
 			talents: ['miko'],
 			colors: ['red'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10065',

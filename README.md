@@ -109,10 +109,6 @@ CREATE TABLE cards (
     id TEXT PRIMARY KEY,
     --- id is all lower case, card number has upper and lower but its the same as the id.
     card_number TEXT NOT NULL,
-    --- english name is a must
-    name_en TEXT NOT NULL,
-    --- jp name is all jp characters
-    name_jp TEXT,
     type_id TEXT NOT NULL,
     sub_type_id TEXT,
     FOREIGN KEY (type_id) REFERENCES types(id) ON DELETE RESTRICT,

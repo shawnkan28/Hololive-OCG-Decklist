@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '青エール(ホロナツパラダイスver.)',
-			nameEn: 'Blue Cheer (ホロナツパラダイスver.)',
+			nameEn: 'Blue Cheer (Holonatsu Paradise ver.)',
 			talents: [],
 			colors: ['blue'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10033',

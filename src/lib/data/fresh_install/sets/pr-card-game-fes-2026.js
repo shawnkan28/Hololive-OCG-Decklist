@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: 'miComet(パラレル/カードゲーム祭2026)',
-			nameEn: 'miComet (Parallel) (Parallel/カードゲーム祭2026)',
+			nameEn: 'miComet (Parallel) (Parallel/Card Game Fes 2026)',
 			talents: [],
 			colors: ['red', 'blue'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10182',

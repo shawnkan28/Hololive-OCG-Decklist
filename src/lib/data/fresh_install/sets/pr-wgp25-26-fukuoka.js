@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '大神ミオ(パラレル/WGP25-26福岡)',
-			nameEn: 'Ookami Mio (Parallel/WGP25-26福岡)',
+			nameEn: 'Ookami Mio (Parallel/WGP25-26 Fukuoka)',
 			talents: ['mio'],
 			colors: ['green'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10183',

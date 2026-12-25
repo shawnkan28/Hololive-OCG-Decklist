@@ -104,7 +104,7 @@ const SCHEMA: Record<string, TableSchema> = {
 				color TEXT
 			);
 		`,
-		insert: `INSERT INTO sets (id, label, name_jp, name_en, color) VALUES (@code, @label, @name, @nameEn, @color)`
+		insert: `INSERT INTO sets (id, label, name_jp, name_en, color) VALUES (@id, @label, @name_jp, @name_en, @color)`
 	},
 	effect_types: {
 		create: `
@@ -123,8 +123,6 @@ const SCHEMA: Record<string, TableSchema> = {
 			CREATE TABLE cards (
 				id TEXT PRIMARY KEY,
 				card_number TEXT NOT NULL,
-				name_en TEXT NOT NULL,
-				name_jp TEXT,
 				type_id TEXT NOT NULL,
 				sub_type_id TEXT,
 				FOREIGN KEY (type_id) REFERENCES types(id) ON DELETE RESTRICT,
@@ -132,8 +130,8 @@ const SCHEMA: Record<string, TableSchema> = {
 			);	
 		`,
 		insert: `
-			INSERT INTO cards (id, card_number, name_en, name_jp, type_id, sub_type_id) 
-			VALUES (@id, @number, @nameEn, @name, @cardType, @cardSubType)
+			INSERT INTO cards (id, card_number, type_id, sub_type_id) 
+			VALUES (@id, @number, @cardType, @cardSubType)
 		`
 	},
 	card_talents: {
@@ -146,7 +144,8 @@ const SCHEMA: Record<string, TableSchema> = {
 				FOREIGN KEY (talent_id) REFERENCES talents(id) ON DELETE RESTRICT
 			);
 		`,
-		insert: `INSERT INTO card_talents (card_id, talent_id) VALUES (@card_id, @a_id)`
+		insert: `INSERT INTO card_talents (card_id, talent_id) VALUES (@card_id, @a_id)`,
+		index: `CREATE INDEX idx_card_talents_talent ON card_talents(talent_id);`
 	},
 	card_colors: {
 		create: `
@@ -158,7 +157,8 @@ const SCHEMA: Record<string, TableSchema> = {
 				FOREIGN KEY (color_id) REFERENCES colors(id) ON DELETE RESTRICT
 			);
 		`,
-		insert: `INSERT INTO card_colors (card_id, color_id) VALUES (@card_id, @a_id)`
+		insert: `INSERT INTO card_colors (card_id, color_id) VALUES (@card_id, @a_id)`,
+		index: `CREATE INDEX idx_card_colors_color ON card_colors(color_id);`
 	},
 	effects: {
 		create: `
@@ -188,7 +188,8 @@ const SCHEMA: Record<string, TableSchema> = {
 		insert: `
 			INSERT INTO card_effects (card_id, effect_id)
 			SELECT @card_id, id FROM effects WHERE effect_type_id = @effect_type_id AND effect_text = @effect_text
-		`
+		`,
+		index: `CREATE INDEX idx_card_effects_effect ON card_effects(effect_id);`
 	},
 	printings: {
 		create: `
@@ -207,7 +208,8 @@ const SCHEMA: Record<string, TableSchema> = {
 		insert: `
 			INSERT INTO printings (name_en, name_jp, art_url, ref_url, rarity_id, card_id)
 			VALUES (@name_en, @name_jp, @art_url, @ref_url, @rarity_id, @card_id)
-		`
+		`,
+		index: `CREATE INDEX idx_printings_card ON printings(card_id);`
 	},
 	printing_sets: {
 		create: `
@@ -226,7 +228,8 @@ const SCHEMA: Record<string, TableSchema> = {
 			AND art_url = @art_url
 			AND rarity_id = @rarity_id
 			AND card_id = @card_id
-		`
+		`,
+		index: `CREATE INDEX idx_printing_sets_set ON printing_sets(set_id);`
 	}
 };
 

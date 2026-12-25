@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '常闇トワ(パラレル/2ndアルバム完全生産限定版)',
-			nameEn: 'Tokoyami Towa (Parallel/2ndアルバム完全生産限定版)',
+			nameEn: 'Tokoyami Towa (Parallel/2nd Album Complete Limited Edition)',
 			talents: ['towa'],
 			colors: ['purple'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10124',

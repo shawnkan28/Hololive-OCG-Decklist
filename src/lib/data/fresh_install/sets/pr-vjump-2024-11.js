@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '星街すいせい(パラレル/Vジャンプ2024年11月)',
-			nameEn: 'Hoshimachi Suisei (Parallel/Vジャンプ2024年11月)',
+			nameEn: 'Hoshimachi Suisei (Parallel/V Jump Nov 2024)',
 			talents: ['suisei'],
 			colors: ['blue'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10009',

@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: 'じゃあ敵だね(パラレル/WGP2025 in 東京)',
-			nameEn: "Then You're the Enemy (Parallel/WGP2025 in 東京)",
+			nameEn: "Then You're the Enemy (Parallel/WGP2025 in Tokyo)",
 			talents: [],
 			colors: [],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10076',

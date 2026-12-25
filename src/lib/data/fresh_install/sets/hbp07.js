@@ -7090,7 +7090,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '紫エール(古石ビジュー)',
-			nameEn: 'Purple Cheer (古石ビジュー)',
+			nameEn: 'Purple Cheer (Koseki Bijou)',
 			talents: ['bijou'],
 			colors: ['purple'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10057',

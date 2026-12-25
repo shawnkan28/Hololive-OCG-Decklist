@@ -22,7 +22,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: '大神ミオ(パラレル/2ndアルバム初回生産版)',
-			nameEn: 'Ookami Mio (Parallel/2ndアルバム初回生産版)',
+			nameEn: 'Ookami Mio (Parallel/2nd Album First Press Edition)',
 			talents: ['mio'],
 			colors: ['green'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10107',

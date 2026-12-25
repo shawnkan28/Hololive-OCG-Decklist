@@ -272,7 +272,7 @@ export const cards = {
 			isReprint: false,
 			isErrata: false,
 			name: 'み俺恥(パラレル/加湿器/ベーシックPRパック vol.7)',
-			nameEn: 'Mioreji (Parallel) (Parallel/加湿器/Basic PR Pack vol.7)',
+			nameEn: 'Mioreji (Parallel) (Parallel/Humidifier/Basic PR Pack vol.7)',
 			talents: [],
 			colors: [],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10123',
