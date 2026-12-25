@@ -1,204 +1,165 @@
-import Database from 'better-sqlite3';
-import metaData from '$lib/data/meta.json';
-import appData from '../../../data/app.json';
+import { dev } from '$app/environment';
 
-type DB = Database.Database;
+import type { DB, TableName, SetFile, SQLCard, Effects } from './table';
+import { isEmpty, insert, TABLENAMES, tableExists, getSetFiles } from './table';
 
-function isEmpty(db: DB, table: string) {
-	return db.prepare(`SELECT NOT EXISTS (SELECT 1 FROM ${table})`).pluck().get() === 1;
-}
-
-function insertAll(db: DB, stmt: string, data: object[]) {
-	const insertStmt = db.prepare(stmt);
-	for (const row of data) {
-		try {
-			insertStmt.run(row);
-		} catch (e) {
-			console.error('Insert failed: ', stmt, row);
-			throw e;
-		}
-	}
-}
-
-function searchCard(
-	db: DB,
-	card_num: string,
-	rarity: string,
-	set: string,
-	errata: 'pre' | 'post' | 'na'
-) {
-	return (
-		(db
-			.prepare(
-				`SELECT id FROM cards WHERE lower(card_number) = ? AND lower(rarity) = ? AND lower(set_id) = ? ` +
-					(errata === 'pre'
-						? "AND name_en LIKE '%Pre-errata%'"
-						: errata === 'post'
-							? "AND name_en LIKE '%Post-errata%'"
-							: '')
-			)
-			.pluck()
-			.get(card_num.toLowerCase(), rarity.toLowerCase(), set.toLowerCase()) as
-			number | undefined) ?? 0
-	);
-}
-
-function insertOwned(db: DB) {
-	type OwnedJson = { id: string; qty?: number; location?: string };
-	type Owned = {
-		card_id: number;
-		is_owned: number; // SQLite has no boolean, better-sqlite3 needs 1/0
-		qty: number;
-		loc: string;
-	};
-	if (isEmpty(db, 'card_owned')) {
-		// app.json id format: number-rarity-set-v1|v2 (see format.ts), e.g. hbp08-007-sec-hbp08-v1
-		const findCardId = db
-			.prepare(
-				`SELECT id FROM cards
-					 WHERE lower(card_number) = ? AND lower(rarity) = ? AND set_id = ?
-					   AND (instr(lower(name_en), 'post-errata') > 0) = ?`
-			)
-			.pluck();
-
-		const data = appData.ownedCards as OwnedJson[];
-		const parsed: Owned[] = [];
-		for (const d of data) {
-			const [prefix, num, rarity, set, ver] = d.id.split('-');
-			const cardId = findCardId.get(`${prefix}-${num}`, rarity, set, ver === 'v2' ? 1 : 0) as
-				number | undefined;
-			if (cardId === undefined) {
-				console.warn(`importIfEmpty: no card found for owned id ${d.id}`);
-				continue;
-			}
-			parsed.push({ card_id: cardId, is_owned: 1, qty: d.qty ?? 1, loc: d.location ?? '' });
-		}
-
-		insertAll(
-			db,
-			'INSERT INTO card_owned (card_id, is_owned, qty, loc) VALUES (@card_id, @is_owned, @qty, @loc)',
-			parsed
-		);
-	}
-}
+type CardAttribute = { card_id: string; a_id: string };
+type CardEffect = { card_id: string; effect_type_id: string; effect_text: string };
+type Printing = {
+	name_en: string;
+	name_jp: string;
+	art_url: string;
+	ref_url: string;
+	rarity_id: string;
+	card_id: string;
+};
 
 export function importIfEmpty(db: DB) {
-	type Card = {
-		set: string;
-		setLabel: string;
-		number: string;
-		rarity: string;
-		name: string;
-		nameEn: string;
-		talents: string[];
-		colors: string[];
-		url: string;
-		image: string;
-		cardType: string;
-		officialName: string;
-		isReprint: boolean;
-	};
-	type Set = {
-		code: string;
-		label: string;
-		name: string;
-		nameEn: string;
-		color: string;
-		url: string;
-	};
-	type SetFile = {
-		set: Set;
-		cards: Card[];
-	};
-	type CardColor = {
-		id: number;
-		color: string;
-	};
-	// Get all the files in sets
-	const files = import.meta.glob<SetFile>('$lib/data/sets/*.json', {
-		eager: true,
-		import: 'default'
+	if (dev) {
+		process(db);
+	} else {
+		db.transaction(() => {
+			process(db);
+		});
+	}
+}
+
+function process(db: DB) {
+	console.log('Importing Data to Database ...');
+	importCategories(db);
+	console.log('Importing Database Completed.');
+}
+
+function importCategories(db: DB) {
+	const mainData = getMainTables();
+
+	TABLENAMES.forEach((t: TableName) => {
+		if (!tableExists(t, db)) {
+			console.log(`\tTable Name: ${t}, table doesnt exist. No Data inserted.`);
+			return;
+		}
+
+		if (isEmpty(t, db)) {
+			// import specialized Tables
+			if (t === 'sets') insert(t, db, getSets());
+			else if (
+				t === 'cards' ||
+				t === 'card_talents' ||
+				t === 'card_colors' ||
+				t === 'card_effects' ||
+				t === 'effects' ||
+				t === 'printings'
+			)
+				insert(t, db, mainData[t]);
+			else if (t === 'printing_sets') insert(t, db, mainData['printings']);
+			// Generic Import statement
+			else insert(t, db);
+		} else {
+			console.log(`\tTable Name: ${t}, Table is not empty so no data will be imported.`);
+		}
 	});
+}
 
-	// Get Data
-	const cards = new Map(Object.values(files).map((file) => [file.set.code, file.cards]));
-	const talents = metaData.talents;
-	const colors = metaData.colors;
-	const rarities = metaData.rarities;
-	const sets = metaData.sets;
+function getSets() {
+	const setContent: SetFile[] = getSetFiles('content') as SetFile[];
+	const setNames = setContent.map((d) => d.set); // e.g. of set Name = {code: 'yell01', label: 'cheer', nameEn; 'Cheer'}
 
-	db.transaction(() => {
-		if (isEmpty(db, 'sets')) {
-			insertAll(
-				db,
-				'INSERT INTO sets (id, name_jp, name_en, url) VALUES (@code, @name, @nameEn, @url)',
-				sets
-			);
-		}
-		if (isEmpty(db, 'rarities')) {
-			insertAll(
-				db,
-				'INSERT INTO rarities (id, name_en, sort_order) VALUES (@code, @name, @id)',
-				rarities
-			);
-		}
-		if (isEmpty(db, 'colors')) {
-			insertAll(db, 'INSERT INTO colors (id, sort_order) VALUES (@code, @order)', colors);
-		}
-		if (isEmpty(db, 'talents')) {
-			insertAll(db, 'INSERT INTO talents (id, name_en, name_jp) VALUES (@id, @en, @jp)', talents);
-		}
-		if (isEmpty(db, 'cards')) {
-			const setList = [...cards.keys()];
-			for (const setName of setList) {
-				const clist = cards.get(setName);
-				if (clist) {
-					const cardList = clist.map((c: Card) => {
-						return { ...c, isReprint: c.isReprint ? 1 : 0 };
-					});
-					insertAll(
-						db,
-						'INSERT INTO cards (set_id, rarity, card_number, name_jp, name_en, url_yyt, url_img, card_type, is_reprint) VALUES (@set, @rarity, @number, @name, @nameEn, @url, @image, @cardType, @isReprint)',
-						cardList
-					);
+	return setNames;
+}
 
-					// Add Card colors
-					const cardColors: CardColor[] = [];
-					cardList.forEach((c: Card) => {
-						c.colors.forEach((cc) => {
-							const id = searchCard(
-								db,
-								c.number,
-								c.rarity,
-								c.set,
-								c.nameEn.includes('Post-errata')
-									? 'post'
-									: c.nameEn.includes('Pre-errata')
-										? 'pre'
-										: 'na'
-							);
-							if (id !== 0)
-								cardColors.push({
-									id: id,
-									color: cc,
-									number: c.number,
-									rarity: c.rarity,
-									set: c.set
-								});
-							else {
-								console.log(`Fail to to add card color for : ${c.number}`);
-							}
-						});
-					});
-					insertAll(
-						db,
-						'INSERT INTO card_colors (card_id, color_id) VALUES (@id, @color)',
-						cardColors
-					);
-				}
-			}
+// The data to process is probelmatic as we need to split each object between multiple tables.
+// cards / printing / card_effects
+// Then finally we need to link them up.
+function getMainTables() {
+	let results: SQLCard[] = [];
+	let card_talents: CardAttribute[] = [];
+	let card_colors: CardAttribute[] = [];
+	let effects: Effects[] = [];
+	let card_effects: CardEffect[] = [];
+	let printings: Printing[] = [];
+
+	// Get Card Table Data
+	const setContent: SetFile[] = getSetFiles('content') as SetFile[];
+	for (const data of setContent) {
+		const cards = data.cards.map((d) => ({
+			...d,
+			id: d.number.toLowerCase()
+		}));
+
+		// Prcess each card item to extract data for link tables
+		const talentData: CardAttribute[] = getArrayAttribute(cards, 'talents');
+		const cardColors: CardAttribute[] = getArrayAttribute(cards, 'colors');
+		const effectData: (Effects & { card_id: string })[] = getEffects(cards);
+		const cardEffect: CardEffect[] = effectData.map((e) => ({
+			card_id: e.card_id,
+			effect_type_id: e.effect_type_id,
+			effect_text: e.effect_text
+		}));
+		const printingData: (Printing & { set_id: string })[] = data.cards.map((d) => ({
+			name_en: d.nameEn,
+			name_jp: d.name,
+			art_url: d.image,
+			ref_url: d.url,
+			rarity_id: d.rarity,
+			card_id: d.number.toLowerCase(),
+			set_id: d.set
+		}));
+
+		results = [...results, ...cards];
+		card_talents = [...card_talents, ...talentData];
+		card_colors = [...card_colors, ...cardColors];
+		effects = [...effects, ...effectData];
+		card_effects = [...card_effects, ...cardEffect];
+		printings = [...printings, ...printingData];
+	}
+
+	// Get only unique cards with unique card number
+	results = [...new Map(results.map((c) => [c.number, c])).values()];
+	card_talents = [...new Map(card_talents.map((c) => [c.card_id, c])).values()];
+	card_colors = [...new Map(card_colors.map((c) => [c.card_id, c])).values()];
+	effects = [...new Map(effects.map((r) => [`${r.effect_text}|${r.effect_type_id}`, r])).values()];
+	card_effects = [...new Map(card_effects.map((c) => [c.card_id, c])).values()];
+	printings = [
+		...new Map(
+			printings.map((r) => [`${r.name_en}|${r.art_url}|${r.rarity_id}|${r.card_id}`, r])
+		).values()
+	];
+
+	return {
+		cards: results,
+		card_talents,
+		card_colors,
+		effects,
+		card_effects,
+		printings
+	};
+}
+
+// JSON object in sets fresh_install has arrays so to break down arrays like talents and colors, we can use this.
+function getArrayAttribute(cards: SQLCard[], type: 'colors' | 'talents'): CardAttribute[] {
+	const talents: CardAttribute[] = [];
+	for (const c of cards) {
+		for (const t of c[type]) {
+			talents.push({
+				card_id: c.number.toLocaleLowerCase(),
+				a_id: t
+			});
 		}
-		// IMPORT APP DATA
-		insertOwned(db);
-	})();
+	}
+	return talents;
+}
+
+function getEffects(cards: SQLCard[]): (Effects & { card_id: string })[] {
+	const results: (Effects & { card_id: string })[] = [];
+	for (const c of cards) {
+		for (const e of c.effects) {
+			results.push({
+				card_id: c.number.toLowerCase(),
+				effect_text: e.text,
+				effect_type_id: e.type,
+				effect_ver: c.isErrata ? 2 : 1
+			});
+		}
+	}
+	return results;
 }
