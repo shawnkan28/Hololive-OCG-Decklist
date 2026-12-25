@@ -11,12 +11,22 @@ fresh_install/
 └── sets/              ← one file per set, holding the set's details and every card printed in it
     ├── hbp01.js … hbp10.js           main boosters
     ├── heb01.js                      extra booster
-    ├── hsd01.js … hsd19.js           start decks / live start decks
+    ├── hsd01.js … hsd21.js           start decks / live start decks
+    ├── hsd2025summer.js              Start Deck Set 2025 Holonatsu Paradise ver.
     ├── hys01.js                      Start Cheer Set (basic Cheer cards)
+    ├── hcs01.js, hcs02.js            1st / 2nd Anniversary Celebration Set
+    ├── hco01.js … hco03.js           Official Holoca Collections
+    ├── hss01.js                      Christmas Special Set 2026
+    ├── hpc01.js                      PC SR cards (official code hPC01, product name unknown)
+    ├── hwf01.js                      Twin Wafers
     ├── hbd24.js                      Birthday 24
     ├── hpr.js                        promo cards with hPR card numbers
-    └── pr-*.js                       one file per promo product (PR packs, magazines, events, …)
+    └── pr-*.js                       one file per other promo product (PR packs, magazines, events, …)
 ```
+
+Where the official card list (https://hololive-official-cardgame.com/cardlist/) has a product code,
+the set `id` is that code in lowercase (`hBP01` → `hbp01`, `hWF01` → `hwf01`). Products without an
+official code use `pr-<product>`.
 
 ## Why the data is split this way
 
@@ -46,7 +56,7 @@ the table columns.
 | `colors` | `colors` | `white`, `green`, `red`, `blue`, `purple`, `yellow`, `colorless` |
 | `rarities` | `rarities` | `SEC` … `P`, with `label` and `sort_order` (1 = rarest) |
 | `talents` | `talents` | `{ id, name, unit }`, e.g. `{ id: 'pekora', name: 'Usada Pekora', unit: 'Gen 3' }` |
-| `effect_types` | `effect_types` | `oshi_skill`, `sp_oshi_skill`, `stage_skill` (oshi), `arts_1`, `arts_2`, `extra` (holomem), `ability` (support) |
+| `effect_types` | `effect_types` | `oshi_skill`, `sp_oshi_skill`, `stage_skill` (oshi), `arts_1`, `arts_2`, `extra`, `bloom_effect`, `collab_effect`, `gift` (holomem), `ability` (support) |
 
 Every value used in the set files must exist here, or the foreign keys will reject the import.
 
@@ -132,26 +142,34 @@ effects: [
 ```
 
 The skill or Arts name is part of `text`, so there is no separate name field. A card has at most one
-effect of each `type`. A second Arts is `arts_2`, never another `arts_1`.
+effect of each `type`. A second Arts is `arts_2`, never another `arts_1`. On rows added from the
+official site, an Arts with a special attack bonus ends its first line with `特攻:<color>+50`
+(e.g. `エリート巫女　120+　特攻:緑+50`).
 
 ## Conventions
 
 - **One file per set.** The file name is the set `id`. Every row in a file has `set` equal to that `id`.
 - **A card printed in several sets appears in each of those files.** For example, the basic White
-  Cheer `hY01-001 C` is a row in hys01, hbp01, hbp02, hbp03, hsd01, hsd05 and hsd14. Rows for the
+  Cheer `hY01-001 C` is a row in hys01, hbp01, hbp02, hbp03, hsd01, hsd05, hsd08 and hsd14. Rows for the
   same physical card share `number`, `rarity` and `image`. The import merges them into one
-  printing linked to several sets.
+  printing linked to several sets. When a reprint has different art, its `image` points to the
+  official site's image for that product, so it stays a separate printing.
+- **Start decks list every card in the deck,** including reprinted Support cards (e.g. hBP01-104,
+  hSD01-016) and the deck's basic Cheers, matching the official card list.
 - **IDs are lowercase** (`hbp01`, `hpr`, `pr-basic-v7`). Card numbers in the database are
   lowercased too (`hbp02-003`).
 - **Card-level values are the same on every row of a card number.** `talents`, `colors`,
   `cardType`, `cardSubType` and `isLimited` describe the card, not the printing. When you fix one
   row, fix them all.
-- **Promo products get their own set**, named `pr-<product>`: `pr-basic-v1` … `pr-basic-v12`,
-  `pr-entry-v*`, `pr-super-v*`, `pr-holodri-v1`, `pr-vjump-*`, `pr-twin-wafers`, event prizes, and so
-  on. Cards with `hPR` numbers that have no known product are in `hpr`.
-- **Cheer cards:** basic Cheers (C) → `hys01` (Start Cheer Set), also copied into the boosters and
-  decks that include them. Cheer (S Spec) → `heb01`. SY Cheers → the booster they come from.
-  Cheer promos → `pr-start-deck-tournament`.
+- **Promo products get their own set:** `hwf01` (Twin Wafers), `hcs01`/`hcs02` (Anniversary
+  Celebration Sets), `hco01`–`hco03`, `hss01`, `hpc01`, and `pr-<product>` for the rest: `pr-basic-v1` … `pr-basic-v12`, `pr-entry-v*`,
+  `pr-super-v*`, `pr-holodri-v1`, `pr-vjump-*`, event prizes, and so on. Cards with `hPR` numbers
+  that have no known product are in `hpr`. (The official site lists all PR cards under one code,
+  hPR. Here they are split by product.)
+- **Cheer cards:** basic Cheers (C) → `hys01` (White, Green, Red, Blue only), plus every booster and
+  deck that includes them. Cheer (S Spec) → `heb01`. SY Cheers → the booster they come from.
+  Holonatsu Paradise Blue Cheer (hY04-007 S) → `hsd2025summer`. Other Cheer promos →
+  `pr-start-deck-tournament`.
 
 ## How the import uses this data
 
@@ -193,5 +211,18 @@ These were found while cleaning the data and are not fixed yet:
   and some `officialName` values.
 - **Name typos:** "Todoki Hajime" should be "Todoroki Hajime" (hSD05 cards and the `hajime`
   talent). hY03-011's English name leaves out Ichijou Ririka and its Japanese name contains `&amp;`.
-- **Guessed values:** some Japanese set names (promo packs, hYS01, the tournament set) and the set
-  placement of the Cheer (S) and Cheer promo cards were not confirmed from an official source.
+- **Guessed values:** some Japanese set names (promo packs, hYS01, the tournament set) were not
+  confirmed from an official source.
+- **Keywords and special attacks only on newer rows:** the older scraped rows have no Bloom Effect,
+  Collab Effect or Gift, and no special attack bonus on Arts. Only the rows added from the official
+  site on 2026-12-25 have them.
+- **PR cards not split by product:** the 227 PR cards added from the official site on 2026-12-25
+  are in `hpr`, because the official site only lists them as "PRカード". They could be moved into
+  `pr-*` files once their products are known.
+- **New cards have Japanese data only:** the 49 rows for card numbers that were new to the data (hSD20/hSD21
+  cards, hYS01 Oshi, some PR Cheers) were built from the official Japanese page. The hSD20/hSD21
+  Support cards (hSD20-012 to -014, hSD21-008) have `nameEn: null`.
+- **Official card list check** (2026-12-25): every set now matches the official list by card number
+  and rarity. (The official `hPR-002.png` image has no rarity in its file name; it is the hPR-002 P
+  card that is already in the data.) The format list `sele10` (Selection Cup legal cards) is not a
+  product and is not included.

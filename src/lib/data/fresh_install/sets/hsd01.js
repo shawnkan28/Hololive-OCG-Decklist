@@ -1,4 +1,4 @@
-// Card list for set hSD01 (22 cards).
+// Card list for set hSD01 (23 cards).
 // Converted from src/lib/data/sets/hsd01.json
 
 export const cards = {
@@ -615,6 +615,24 @@ export const cards = {
 			colors: ['white'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10001',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY01-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
+		},
+		{
+			set: 'hsd01',
+			setLabel: 'hSD01',
+			rarity: 'C',
+			number: 'hY02-001',
+			isReprint: false,
+			isErrata: false,
+			name: '緑エール',
+			nameEn: 'Green Cheer',
+			talents: [],
+			colors: ['green'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10002',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY02-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
 			isLimited: false,

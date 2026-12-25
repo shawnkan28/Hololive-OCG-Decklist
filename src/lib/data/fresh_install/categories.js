@@ -143,5 +143,8 @@ export const effect_types = [
   { id: 'arts_1',        label: 'Arts 1',        card_type_id: 'holomem' },
   { id: 'arts_2',        label: 'Arts 2',        card_type_id: 'holomem' },
   { id: 'extra',         label: 'Extra',         card_type_id: 'holomem' },
+  { id: 'bloom_effect',  label: 'Bloom Effect',  card_type_id: 'holomem' },
+  { id: 'collab_effect', label: 'Collab Effect', card_type_id: 'holomem' },
+  { id: 'gift',          label: 'Gift',          card_type_id: 'holomem' },
   { id: 'ability',       label: 'Ability',       card_type_id: 'support' }
 ];

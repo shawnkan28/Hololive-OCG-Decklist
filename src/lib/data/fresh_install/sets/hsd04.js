@@ -1,4 +1,4 @@
-// Card list for set hSD04 (14 cards).
+// Card list for set hSD04 (20 cards).
 // Converted from src/lib/data/sets/hsd04.json
 
 export const cards = {
@@ -410,6 +410,157 @@ export const cards = {
 			officialName: 'Chocolat',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-014_C.png',
 			illustrator: 'はずき'
+		},
+		{
+			set: 'hsd04',
+			setLabel: 'hSD04',
+			rarity: 'C',
+			number: 'hBP01-104',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふつうのパソコン',
+			nameEn: 'Regular PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10124',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-104_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
+			officialId: 18,
+			officialName: 'Normal PC',
+			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd04',
+			setLabel: 'hSD04',
+			rarity: 'U',
+			number: 'hBP01-106',
+			isReprint: true,
+			isErrata: false,
+			name: 'あとは任せた！',
+			nameEn: "I'll Leave the Rest to You!",
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10126',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-106_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: false,
+			effects: [
+				{ type: 'ability', text: 'Swap your center holomem with 1 non-resting back holomem.' }
+			],
+			officialId: 133,
+			officialName: 'I leave the rest to you!',
+			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-106_U.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd04',
+			setLabel: 'hSD04',
+			rarity: 'C',
+			number: 'hSD01-016',
+			isReprint: true,
+			isErrata: false,
+			name: '春先のどか',
+			nameEn: 'Harusaki Nodoka',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10016',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-016_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 16,
+			officialName: 'Harusaki Nodoka',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
+			illustrator: 'Yoshimo'
+		},
+		{
+			set: 'hsd04',
+			setLabel: 'hSD04',
+			rarity: 'C',
+			number: 'hSD01-017',
+			isReprint: true,
+			isErrata: false,
+			name: 'マネちゃん',
+			nameEn: 'Manager-chan',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10017',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-017_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 17,
+			officialName: 'Manager-chan',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-017_C.png',
+			illustrator: '株式会社HIKE / Trigono'
+		},
+		{
+			set: 'hsd04',
+			setLabel: 'hSD04',
+			rarity: 'C',
+			number: 'hSD01-019',
+			isReprint: true,
+			isErrata: false,
+			name: 'スゴイパソコン',
+			nameEn: 'Amazing PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10019',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD04/hSD01-019_C_02.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you archive 1 cheer from your stage.\n\nReveal 1 [1st holomem or 2nd holomem] other than Buzz from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 20,
+			officialName: 'Amazing PC',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-019_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd04',
+			setLabel: 'hSD04',
+			rarity: 'C',
+			number: 'hY05-001',
+			isReprint: false,
+			isErrata: false,
+			name: '紫エール',
+			nameEn: 'Purple Cheer',
+			talents: [],
+			colors: ['purple'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10006',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

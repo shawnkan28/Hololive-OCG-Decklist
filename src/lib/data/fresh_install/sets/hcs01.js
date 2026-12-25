@@ -3,11 +3,11 @@
 
 export const cards = {
 	set: {
-		id: 'pr-1st-anniv-celebration',
-		label: '1st Anniv. Celebration',
+		id: 'hcs01',
+		label: 'hCS01',
 		category: 'promo',
 		name_en: '1st Anniversary Celebration Set',
-		name_jp: '1周年記念セレブレーションセット',
+		name_jp: 'hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set',
 		color: '#f59e0b',
 		release_jp: null,
 		release_en: null,
@@ -15,9 +15,9 @@ export const cards = {
 	},
 	cards: [
 		{
-			set: 'pr-1st-anniv-celebration',
-			setLabel: 'hBP01',
-			rarity: 'P',
+			set: 'hcs01',
+			setLabel: 'hCS01',
+			rarity: 'SR',
 			number: 'hBP01-081',
 			isReprint: false,
 			isErrata: false,
@@ -46,9 +46,9 @@ export const cards = {
 			illustrator: 'ノーマル：でいりー\nパラレル：'
 		},
 		{
-			set: 'pr-1st-anniv-celebration',
-			setLabel: 'hBP02',
-			rarity: 'P',
+			set: 'hcs01',
+			setLabel: 'hCS01',
+			rarity: 'SR',
 			number: 'hBP02-013',
 			isReprint: false,
 			isErrata: false,
@@ -77,9 +77,9 @@ export const cards = {
 			illustrator: 'むっちりしいたけ'
 		},
 		{
-			set: 'pr-1st-anniv-celebration',
-			setLabel: 'hBP03',
-			rarity: 'P',
+			set: 'hcs01',
+			setLabel: 'hCS01',
+			rarity: 'SR',
 			number: 'hBP03-030',
 			isReprint: false,
 			isErrata: false,
@@ -108,9 +108,9 @@ export const cards = {
 			illustrator: '黒兎'
 		},
 		{
-			set: 'pr-1st-anniv-celebration',
-			setLabel: 'hBP04',
-			rarity: 'P',
+			set: 'hcs01',
+			setLabel: 'hCS01',
+			rarity: 'SR',
 			number: 'hBP04-013',
 			isReprint: false,
 			isErrata: false,
@@ -139,9 +139,9 @@ export const cards = {
 			illustrator: '望田とうり'
 		},
 		{
-			set: 'pr-1st-anniv-celebration',
-			setLabel: 'hBP04',
-			rarity: 'P',
+			set: 'hcs01',
+			setLabel: 'hCS01',
+			rarity: 'SR',
 			number: 'hBP04-059',
 			isReprint: false,
 			isErrata: false,

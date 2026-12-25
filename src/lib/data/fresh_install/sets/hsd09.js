@@ -1,4 +1,4 @@
-// Card list for set hSD09 (8 cards).
+// Card list for set hSD09 (17 cards).
 // Converted from src/lib/data/sets/hsd09.json
 
 export const cards = {
@@ -240,6 +240,242 @@ export const cards = {
 			officialName: '不知火フレア',
 			officialImage: '/wp-content/images/cardlist/hSD09/hSD09-007_C.png',
 			illustrator: 'スライム'
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'U',
+			number: 'hBP01-108',
+			isReprint: true,
+			isErrata: false,
+			name: 'じゃあ敵だね',
+			nameEn: "Then You're the Enemy",
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10128',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-108_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: "Swap your opponent's center holomem with 1 back holomem.\n\nLIMITED：Usable only 1 per turn."
+				}
+			],
+			officialId: 135,
+			officialName: 'So, That Makes You My Enemy',
+			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-108_U.png'
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'C',
+			number: 'hBP02-028',
+			isReprint: true,
+			isErrata: false,
+			name: '宝鐘マリン',
+			nameEn: 'Houshou Marine',
+			talents: ['marine'],
+			colors: ['red'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10057',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-028_C.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#Gen', '3', '#Painting', '#Sea'],
+			hp: 100,
+			bloomLevel: 'Debut',
+			batonPass: ['colorless'],
+			effects: [
+				{ type: 'arts_1', text: "I'm Houshou Marine, Captain of the Houshou Pirates!　30" },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
+			officialId: 328,
+			officialName: 'Houshou Marine',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-028_C.png'
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'C',
+			number: 'hBP02-030',
+			isReprint: true,
+			isErrata: false,
+			name: '宝鐘マリン',
+			nameEn: 'Houshou Marine',
+			talents: ['marine'],
+			colors: ['red'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10059',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-030_C.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#Gen', '3', '#Painting', '#Sea'],
+			hp: 160,
+			bloomLevel: '1st',
+			batonPass: ['colorless'],
+			effects: [
+				{ type: 'arts_1', text: "What's the Captain Gonna Do to Me?　40" },
+				{ type: 'arts_2', text: 'Such a Huge Perv ♥　60' }
+			],
+			officialId: 330,
+			officialName: 'Houshou Marine',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-030_C.png',
+			illustrator: 'あかさあい'
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'R',
+			number: 'hBP02-032',
+			isReprint: true,
+			isErrata: false,
+			name: '宝鐘マリン',
+			nameEn: 'Houshou Marine',
+			talents: ['marine'],
+			colors: ['red'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10063',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-032_R.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#Gen', '3', '#Painting', '#Sea'],
+			hp: 130,
+			bloomLevel: '1st',
+			batonPass: ['colorless'],
+			effects: [{ type: 'arts_1', text: "Keep 'Er Steady!　50" }],
+			officialId: 332,
+			officialName: 'Houshou Marine',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-032_R.png',
+			illustrator: 'あかさあい'
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'U',
+			number: 'hBP02-084',
+			isReprint: true,
+			isErrata: false,
+			name: 'みっころね24',
+			nameEn: 'Mikkorone 24',
+			talents: ['korone'],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10168',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-084_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 2 cards, and roll a die once:If it is 3, 5 or 6, reveal 1 Debut holomem from your deck, and add it to hand. Then, shuffle the deck. If it is 2 or 4, draw 1 card.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 384,
+			officialName: 'Mikkorone 24',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-084_U.png',
+			illustrator: 'さまてる'
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'C',
+			number: 'hBP02-095',
+			isReprint: true,
+			isErrata: false,
+			name: 'ドクロくん',
+			nameEn: 'Dokuro-kun',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10191',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-095_C.png',
+			cardType: 'support',
+			cardSubType: 'mascot',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈Houshou Marine〉\n\n[Center Position Only]When the holomem this mascot is attached to blooms, draw 1 card.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
+			officialId: 395,
+			officialName: 'Dokuro-kun',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-095_C.png',
+			illustrator: 'はずき'
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'C',
+			number: 'hSD01-017',
+			isReprint: true,
+			isErrata: false,
+			name: 'マネちゃん',
+			nameEn: 'Manager-chan',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10017',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-017_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 17,
+			officialName: 'Manager-chan',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-017_C.png',
+			illustrator: '株式会社HIKE / Trigono'
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'C',
+			number: 'hY03-001',
+			isReprint: false,
+			isErrata: false,
+			name: '赤エール',
+			nameEn: 'Red Cheer',
+			talents: [],
+			colors: ['red'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10003',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY03-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
+		},
+		{
+			set: 'hsd09',
+			setLabel: 'hSD09',
+			rarity: 'C',
+			number: 'hSD01-016',
+			isReprint: true,
+			isErrata: false,
+			name: '春先のどか',
+			nameEn: 'Harusaki Nodoka',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10016',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD09/hSD01-016_02_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 16,
+			officialName: 'Harusaki Nodoka',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
+			illustrator: 'Yoshimo'
 		}
 	]
 };

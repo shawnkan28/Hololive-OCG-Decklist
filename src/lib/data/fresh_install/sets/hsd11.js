@@ -1,4 +1,4 @@
-// Card list for set hSD11 (9 cards).
+// Card list for set hSD11 (19 cards).
 // Converted from src/lib/data/sets/hsd11.json
 
 export const cards = {
@@ -290,6 +290,264 @@ export const cards = {
 			officialName: '水宮枢',
 			officialImage: '/wp-content/images/cardlist/hSD11/hSD11-008_C.png',
 			illustrator: 'ぶくろて'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'C',
+			number: 'hBP01-104',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふつうのパソコン',
+			nameEn: 'Regular PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10124',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-104_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
+			officialId: 18,
+			officialName: 'Normal PC',
+			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'C',
+			number: 'hSD01-016',
+			isReprint: true,
+			isErrata: false,
+			name: '春先のどか',
+			nameEn: 'Harusaki Nodoka',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10016',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-016_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 16,
+			officialName: 'Harusaki Nodoka',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
+			illustrator: 'Yoshimo'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'C',
+			number: 'hSD01-017',
+			isReprint: true,
+			isErrata: false,
+			name: 'マネちゃん',
+			nameEn: 'Manager-chan',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10017',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-017_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 17,
+			officialName: 'Manager-chan',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-017_C.png',
+			illustrator: '株式会社HIKE / Trigono'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'C',
+			number: 'hSD01-019',
+			isReprint: true,
+			isErrata: false,
+			name: 'スゴイパソコン',
+			nameEn: 'Amazing PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10019',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD01-019_C_02.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you archive 1 cheer from your stage.\n\nReveal 1 [1st holomem or 2nd holomem] other than Buzz from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 20,
+			officialName: 'Amazing PC',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-019_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'RR',
+			number: 'hSD10-010',
+			isReprint: true,
+			isErrata: false,
+			name: '響咲リオナ',
+			nameEn: 'Hizuka Riona',
+			talents: ['riona'],
+			colors: ['colorless'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd10/10010',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD10/hSD10-010_RR.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#DEV_IS', '#FLOW GLOW'],
+			hp: 170,
+			bloomLevel: 'Spot',
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'RIONA IN DA HOUSE～!　50+\n自分のステージに#FLOW GLOWを持つ2nd以上のホロメンがいるなら、このアーツ+30。'
+				},
+				{ type: 'extra', text: 'このホロメンはBloomできない' }
+			],
+			officialId: 1465,
+			officialName: '響咲リオナ',
+			officialImage: '/wp-content/images/cardlist/hSD10/hSD10-010_RR.png',
+			illustrator: '株式会社スタジオヴィガ'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'U',
+			number: 'hSD10-011',
+			isReprint: true,
+			isErrata: false,
+			name: 'WHAT’S UP!!!!! KEEEEEP GROWING!!!!!',
+			nameEn: 'WHAT’S UP!!!!! KEEEEEP GROWING!!!!!',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd10/10011',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD10/hSD10-011_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分のステージのホロメン全員が#FLOW GLOWを持つホロメンでなければ使えない。\n\n自分のアーカイブのエール3枚を選び、自分のセンターホロメンとコラボホロメンに割り振って送る。ただし、ホロメン1人に送る枚数は2枚まで。\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
+			officialId: 1466,
+			officialName: "WHAT'S UP!!!!! KEEEEEP GROWING!!!!!",
+			officialImage: '/wp-content/images/cardlist/hSD10/hSD10-011_U.png',
+			illustrator: 'おぐち'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'U',
+			number: 'hSD10-012',
+			isReprint: true,
+			isErrata: false,
+			name: 'FLOW GLOW',
+			nameEn: 'FLOW GLOW',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd10/10012',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD10/hSD10-012_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n自分のデッキの上から4枚を見る。その中から、#FLOW GLOWを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
+			officialId: 1467,
+			officialName: 'FLOW GLOW',
+			officialImage: '/wp-content/images/cardlist/hSD10/hSD10-012_U.png',
+			illustrator: '𝘧𝘳𝘦𝘯𝘨'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'C',
+			number: 'hSD10-013',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふぐ太郎',
+			nameEn: 'Fugutarou',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd10/10013',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD11/hSD10-013_02_C.png',
+			cardType: 'support',
+			cardSubType: 'tool',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている#FLOW GLOWを持つホロメンのアーツ+10。\n\n ◆#FLOW GLOWを持つホロメンに付いていたら能力追加\n\n 自分のエンドステップが開始する時、このターンにこのホロメンがアーツを使っていたなら使える:自分のデッキから、#FLOW GLOWを持つ[DebutホロメンかSpotホロメン]1枚を公開し、ステージに出す。そしてデッキをシャッフルする。その後、このホロメンに付いている〈ふぐ太郎〉1枚をデッキの下に戻す。\n\n ツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
+			officialId: 1468,
+			officialName: 'ふぐ太郎',
+			officialImage: '/wp-content/images/cardlist/hBP07/hSD10-013_02_C.png',
+			illustrator: 'さかなへん'
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'C',
+			number: 'hY04-001',
+			isReprint: false,
+			isErrata: false,
+			name: '青エール',
+			nameEn: 'Blue Cheer',
+			talents: [],
+			colors: ['blue'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10004',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
+		},
+		{
+			set: 'hsd11',
+			setLabel: 'hSD11',
+			rarity: 'C',
+			number: 'hY06-001',
+			isReprint: false,
+			isErrata: false,
+			name: '黄エール',
+			nameEn: 'Yellow Cheer',
+			talents: [],
+			colors: ['yellow'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10012',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY06-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

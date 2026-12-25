@@ -1,4 +1,4 @@
-// Card list for set hBP05 (215 cards).
+// Card list for set hBP05 (217 cards).
 // Converted from src/lib/data/sets/hbp05.json
 
 export const cards = {
@@ -6422,6 +6422,60 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			effects: []
+		},
+		{
+			set: 'hbp05',
+			setLabel: 'hBP05',
+			rarity: 'C',
+			number: 'hBP01-114',
+			isReprint: true,
+			isErrata: false,
+			name: '石の斧',
+			nameEn: 'Stone Axe',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10134',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-114_C.png',
+			cardType: 'support',
+			cardSubType: 'tool',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: '■The holomem this tool is attached to gets Arts+20.\n\n■When the holomem this tool is attached to uses Arts, deal 10 Special Damage to this holomem.\n\n◆Additional ability if attached to a 1st or greater 〈Aki Rosenthal〉\n\n[1/Turn]When this holomem is restored by your ability, draw 1 card from the deck.\n\nOnly 1 tool can be attached to each of your holomem.'
+				}
+			],
+			officialId: 141,
+			officialName: 'Stone Axe',
+			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-114_C.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hbp05',
+			setLabel: 'hBP05',
+			rarity: 'C',
+			number: 'hBP01-126',
+			isReprint: true,
+			isErrata: false,
+			name: '座員',
+			nameEn: 'Troupe Member',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10146',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-126_C.png',
+			cardType: 'support',
+			cardSubType: 'fan',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: '■If the holomem this fan is attached to would use Arts, this fan is also regarded as a red cheer.\n\n■The holomem this fan is attached to takes +10 Damage.\n\nYou may only attach this fan to your 〈Omaru Polka〉, and you may attach any number of this fan per holomem.'
+				}
+			],
+			officialId: 153,
+			officialName: 'Troupe Member',
+			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-126_C.png',
+			illustrator: 'JinArt KABAKURA'
 		}
 	]
 };

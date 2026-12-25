@@ -1,4 +1,4 @@
-// Card list for set hBP06 (240 cards).
+// Card list for set hBP06 (243 cards).
 // Converted from src/lib/data/sets/hbp06.json
 
 export const cards = {
@@ -7049,6 +7049,88 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			effects: []
+		},
+		{
+			set: 'hbp06',
+			setLabel: 'hBP06',
+			rarity: 'U',
+			number: 'hBP03-105',
+			isReprint: true,
+			isErrata: false,
+			name: 'ルーナイト',
+			nameEn: 'Loonights',
+			talents: ['luna'],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp03/10212',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP03/hBP03-105_U.png',
+			cardType: 'support',
+			cardSubType: 'fan',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: "During your opponent's turn, if the holomem this fan is attached would take damage, you may archive this fan: The holomem this fan is attached to takes -30 damage instead.\n\nYou may only attach this fan to your 〈Himemori Luna〉, and you may attach any number of this fan per holomem."
+				}
+			],
+			officialId: 684,
+			officialName: 'Lu-knights',
+			officialImage: '/wp-content/images/cardlist/hBP03/EN_hBP03-105_U_02.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hbp06',
+			setLabel: 'hBP06',
+			rarity: 'U',
+			number: 'hBP03-110',
+			isReprint: true,
+			isErrata: false,
+			name: 'ろぼさー',
+			nameEn: 'Robosa',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp03/10222',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP03/hBP03-110_U.png',
+			cardType: 'support',
+			cardSubType: 'fan',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: '■If the holomem this fan is attached to would use Arts, this fan is also regarded as a purple cheer.\n\n■The holomem this fan is attached to gets Arts-10.\n\nYou may only attach this fan to your 〈Robocosan〉, and you may attach any number of this fan per holomem.'
+				}
+			],
+			officialId: 689,
+			officialName: 'Roboser',
+			officialImage: '/wp-content/images/cardlist/hBP03/EN_hBP03-110_U.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hbp06',
+			setLabel: 'hBP06',
+			rarity: 'C',
+			number: 'hSD02-014',
+			isReprint: true,
+			isErrata: false,
+			name: 'ぽよ余',
+			nameEn: 'Poyoyo',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd02/10014',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD02/hSD02-014_C.png',
+			cardType: 'support',
+			cardSubType: 'mascot',
+			isLimited: false,
+			tags: ["#Shirakami's Character"],
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Nakiri Ayame〉\n\nWhen the holomem this mascot is attached to blooms, draw 1 card.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
+			officialId: 529,
+			officialName: 'Poyoyo',
+			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-014_C.png',
+			illustrator: 'はずき'
 		}
 	]
 };

@@ -1,4 +1,4 @@
-// Card list for set hBP10 (235 cards).
+// Card list for set hBP10 (236 cards).
 // Converted from src/lib/data/sets/hbp10.json
 
 export const cards = {
@@ -4243,6 +4243,34 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			effects: []
+		},
+		{
+			set: 'hbp10',
+			setLabel: 'hBP10',
+			rarity: 'U',
+			number: 'hBP04-091',
+			isReprint: true,
+			isErrata: false,
+			name: '限界飯',
+			nameEn: 'Struggle Meal',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp04/10184',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP04/hBP04-091_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: false,
+			tags: ['#Food'],
+			effects: [
+				{
+					type: 'ability',
+					text: 'During this turn, 1 of your 〈Ichijou Ririka〉 requires -1 colorless for its Arts. You may only use 〈Struggle Meal〉 once a turn.'
+				}
+			],
+			officialId: 961,
+			officialName: 'Struggle Meal',
+			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-091_U.png',
+			illustrator: '紅緒'
 		}
 	]
 };

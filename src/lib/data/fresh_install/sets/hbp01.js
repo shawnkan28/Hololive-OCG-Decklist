@@ -1,4 +1,4 @@
-// Card list for set hBP01 (154 cards).
+// Card list for set hBP01 (155 cards).
 // Converted from src/lib/data/sets/hbp01.json
 
 export const cards = {
@@ -4377,37 +4377,83 @@ export const cards = {
 			set: 'hbp01',
 			setLabel: 'hBP01',
 			rarity: 'C',
-			number: 'hY05-001',
-			isReprint: false,
+			number: 'hSD01-016',
+			isReprint: true,
 			isErrata: false,
-			name: '紫エール',
-			nameEn: 'Purple Cheer',
+			name: '春先のどか',
+			nameEn: 'Harusaki Nodoka',
 			talents: [],
-			colors: ['purple'],
-			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10006',
-			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-001_C.png',
-			cardType: 'cheer',
-			cardSubType: null,
-			isLimited: false,
-			effects: []
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10016',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-016_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 16,
+			officialName: 'Harusaki Nodoka',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
+			illustrator: 'Yoshimo'
 		},
 		{
 			set: 'hbp01',
 			setLabel: 'hBP01',
 			rarity: 'C',
-			number: 'hY06-001',
-			isReprint: false,
+			number: 'hSD01-019',
+			isReprint: true,
 			isErrata: false,
-			name: '黄エール',
-			nameEn: 'Yellow Cheer',
+			name: 'スゴイパソコン',
+			nameEn: 'Amazing PC',
 			talents: [],
-			colors: ['yellow'],
-			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10012',
-			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY06-001_C.png',
-			cardType: 'cheer',
-			cardSubType: null,
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10019',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hSD01-019_C_02.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you archive 1 cheer from your stage.\n\nReveal 1 [1st holomem or 2nd holomem] other than Buzz from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 20,
+			officialName: 'Amazing PC',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-019_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hbp01',
+			setLabel: 'hBP01',
+			rarity: 'C',
+			number: 'hSD01-020',
+			isReprint: true,
+			isErrata: false,
+			name: 'ホロリスの輪',
+			nameEn: 'Circle of hololive Listeners',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10020',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-020_C.png',
+			cardType: 'support',
+			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'Roll a die once：If it is 3 or greater, send 1 cheer from your archive to your holomem.'
+				}
+			],
+			officialId: 21,
+			officialName: 'Circle of hololive Listeners',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-020_C_02.png',
+			illustrator: 'JinArt KABAKURA'
 		}
 	]
 };

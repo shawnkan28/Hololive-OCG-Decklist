@@ -1,4 +1,4 @@
-// Card list for set hBP07 (245 cards).
+// Card list for set hBP07 (249 cards).
 // Converted from src/lib/data/sets/hbp07.json
 
 export const cards = {
@@ -7117,6 +7117,115 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			effects: []
+		},
+		{
+			set: 'hbp07',
+			setLabel: 'hBP07',
+			rarity: 'C',
+			number: 'hBP01-124',
+			isReprint: true,
+			isErrata: false,
+			name: '開拓者',
+			nameEn: 'Pioneer',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10144',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-124_C.png',
+			cardType: 'support',
+			cardSubType: 'fan',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: "During your opponent's turn, if the holomem this fan is attached to is downed, reattach 1 cheer from the holomem this fan is attached to to your other holomem.\n\nYou may only attach this fan to your 〈AZKi〉, and you may attach any number of this fan per holomem."
+				}
+			],
+			officialId: 151,
+			officialName: 'Pioneers',
+			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-124_C.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hbp07',
+			setLabel: 'hBP07',
+			rarity: 'C',
+			number: 'hBP02-101',
+			isReprint: true,
+			isErrata: false,
+			name: 'ミオファ',
+			nameEn: 'Miofa',
+			talents: ['mio'],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10203',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-101_C.png',
+			cardType: 'support',
+			cardSubType: 'fan',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: "During your opponent's turn, if the holomem this fan is attached to is downed, draw 1 card.\n\nYou may only attach this fan to your 〈Ookami Mio〉, and you may attach any number of this fan per holomem."
+				}
+			],
+			officialId: 401,
+			officialName: 'Mio-fam',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-101_C.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hbp07',
+			setLabel: 'hBP07',
+			rarity: 'U',
+			number: 'hBP03-112',
+			isReprint: true,
+			isErrata: false,
+			name: 'わためいと',
+			nameEn: 'Watamates',
+			talents: ['watame'],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp03/10226',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP03/hBP03-112_U.png',
+			cardType: 'support',
+			cardSubType: 'fan',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: "During your opponent's turn, when the holomem this fan is attached to is downed, you may reattach 1~2 yellow cheers from this holomem to 1 of your other 〈Tsunomaki Watame〉.\n\nYou may only attach this fan to your 〈Tsunomaki Watame〉, and you may attach any number of this fan per holomem."
+				}
+			],
+			officialId: 691,
+			officialName: 'Watamates',
+			officialImage: '/wp-content/images/cardlist/hBP03/EN_hBP03-112_U.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hbp07',
+			setLabel: 'hBP07',
+			rarity: 'C',
+			number: 'hSD10-013',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふぐ太郎',
+			nameEn: 'Fugutarou',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd10/10013',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hSD10-013_02_C.png',
+			cardType: 'support',
+			cardSubType: 'tool',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている#FLOW GLOWを持つホロメンのアーツ+10。\n\n ◆#FLOW GLOWを持つホロメンに付いていたら能力追加\n\n 自分のエンドステップが開始する時、このターンにこのホロメンがアーツを使っていたなら使える:自分のデッキから、#FLOW GLOWを持つ[DebutホロメンかSpotホロメン]1枚を公開し、ステージに出す。そしてデッキをシャッフルする。その後、このホロメンに付いている〈ふぐ太郎〉1枚をデッキの下に戻す。\n\n ツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
+			officialId: 1468,
+			officialName: 'ふぐ太郎',
+			officialImage: '/wp-content/images/cardlist/hBP07/hSD10-013_02_C.png',
+			illustrator: 'さかなへん'
 		}
 	]
 };

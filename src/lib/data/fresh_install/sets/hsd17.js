@@ -1,4 +1,4 @@
-// Card list for set hSD17 (11 cards).
+// Card list for set hSD17 (17 cards).
 // Converted from src/lib/data/sets/hsd17.json
 
 export const cards = {
@@ -319,6 +319,157 @@ export const cards = {
 			officialName: 'ステラ',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-010_C.png',
 			illustrator: 'みゃーこ'
+		},
+		{
+			set: 'hsd17',
+			setLabel: 'hSD17',
+			rarity: 'C',
+			number: 'hBP02-077',
+			isReprint: true,
+			isErrata: false,
+			name: 'レトロパソコン',
+			nameEn: 'Retro PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10154',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-077_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if your life is 3 or less.\n\nReturn 1 holomem from your archive to hand.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 377,
+			officialName: 'Retro PC',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-077_C.png',
+			illustrator: 'はずき'
+		},
+		{
+			set: 'hsd17',
+			setLabel: 'hSD17',
+			rarity: 'U',
+			number: 'hBP02-084',
+			isReprint: true,
+			isErrata: false,
+			name: 'みっころね24',
+			nameEn: 'Mikkorone 24',
+			talents: ['korone'],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10168',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-084_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 2 cards, and roll a die once:If it is 3, 5 or 6, reveal 1 Debut holomem from your deck, and add it to hand. Then, shuffle the deck. If it is 2 or 4, draw 1 card.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 384,
+			officialName: 'Mikkorone 24',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-084_U.png',
+			illustrator: 'さまてる'
+		},
+		{
+			set: 'hsd17',
+			setLabel: 'hSD17',
+			rarity: 'C',
+			number: 'hSD01-017',
+			isReprint: true,
+			isErrata: false,
+			name: 'マネちゃん',
+			nameEn: 'Manager-chan',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10017',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-017_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 17,
+			officialName: 'Manager-chan',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-017_C.png',
+			illustrator: '株式会社HIKE / Trigono'
+		},
+		{
+			set: 'hsd17',
+			setLabel: 'hSD17',
+			rarity: 'C',
+			number: 'hSD01-019',
+			isReprint: true,
+			isErrata: false,
+			name: 'スゴイパソコン',
+			nameEn: 'Amazing PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10019',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD17/hSD01-019_C_02.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you archive 1 cheer from your stage.\n\nReveal 1 [1st holomem or 2nd holomem] other than Buzz from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 20,
+			officialName: 'Amazing PC',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-019_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd17',
+			setLabel: 'hSD17',
+			rarity: 'C',
+			number: 'hSD14-010',
+			isReprint: true,
+			isErrata: false,
+			name: 'holoAN',
+			nameEn: 'holoAN',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd14/10010',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD14/hSD14-010_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{ type: 'ability', text: '自分のデッキを３枚引く。\n\nLIMITED：ターンに1枚しか使えない。' }
+			],
+			officialId: 2074,
+			officialName: 'holoAN',
+			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-010_C.png',
+			illustrator: 'ミュシャ'
+		},
+		{
+			set: 'hsd17',
+			setLabel: 'hSD17',
+			rarity: 'C',
+			number: 'hY04-001',
+			isReprint: false,
+			isErrata: false,
+			name: '青エール',
+			nameEn: 'Blue Cheer',
+			talents: [],
+			colors: ['blue'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10004',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

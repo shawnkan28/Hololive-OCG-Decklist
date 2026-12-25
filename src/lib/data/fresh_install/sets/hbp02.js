@@ -1,4 +1,4 @@
-// Card list for set hBP02 (227 cards).
+// Card list for set hBP02 (226 cards).
 // Converted from src/lib/data/sets/hbp02.json
 
 export const cards = {
@@ -6414,24 +6414,6 @@ export const cards = {
 			colors: ['purple'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10006',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-001_C.png',
-			cardType: 'cheer',
-			cardSubType: null,
-			isLimited: false,
-			effects: []
-		},
-		{
-			set: 'hbp02',
-			setLabel: 'hBP02',
-			rarity: 'C',
-			number: 'hY06-001',
-			isReprint: false,
-			isErrata: false,
-			name: '黄エール',
-			nameEn: 'Yellow Cheer',
-			talents: [],
-			colors: ['yellow'],
-			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10012',
-			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY06-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
 			isLimited: false,

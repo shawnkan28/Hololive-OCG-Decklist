@@ -1,4 +1,4 @@
-// Card list for set hYS01 (6 cards).
+// Card list for set hYS01 (8 cards).
 // Basic Cheer cards (formerly yell01.js / cheer-basic.js)
 
 export const cards = {
@@ -89,38 +89,134 @@ export const cards = {
 		{
 			set: 'hys01',
 			setLabel: 'hYS01',
-			rarity: 'C',
-			number: 'hY05-001',
+			rarity: 'OC',
+			number: 'hYS01-001',
 			isReprint: false,
 			isErrata: false,
-			name: '紫エール',
-			nameEn: 'Purple Cheer',
-			talents: [],
-			colors: ['purple'],
-			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10006',
-			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-001_C.png',
-			cardType: 'cheer',
+			name: '七詩ムメイ',
+			nameEn: 'Nanashi Mumei',
+			talents: ['mumei'],
+			colors: ['white'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=172',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-001_OC.png',
+			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			life: 5,
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトバトン[ターンに1回]このターンの間、自分の白コラボホロメンのアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。'
+				}
+			],
+			officialId: 172,
+			officialName: '七詩ムメイ',
+			officialImage: '/wp-content/images/cardlist/hY01/hYS01-001_OC.png',
+			illustrator: '松尾 省吾'
 		},
 		{
 			set: 'hys01',
 			setLabel: 'hYS01',
-			rarity: 'C',
-			number: 'hY06-001',
+			rarity: 'OC',
+			number: 'hYS01-002',
 			isReprint: false,
 			isErrata: false,
-			name: '黄エール',
-			nameEn: 'Yellow Cheer',
-			talents: [],
-			colors: ['yellow'],
-			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10012',
-			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY06-001_C.png',
-			cardType: 'cheer',
+			name: '兎田ぺこら',
+			nameEn: 'Usada Pekora',
+			talents: ['pekora'],
+			colors: ['green'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=173',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-002_OC.png',
+			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			life: 5,
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンバトン[ターンに1回]このターンの間、自分の緑コラボホロメンのアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-1]みんな頑張ろー！[ゲームに1回]自分の緑ホロメン全員のHP20回復。'
+				}
+			],
+			officialId: 173,
+			officialName: '兎田ぺこら',
+			officialImage: '/wp-content/images/cardlist/hY01/hYS01-002_OC.png',
+			illustrator: '松尾 省吾'
+		},
+		{
+			set: 'hys01',
+			setLabel: 'hYS01',
+			rarity: 'OC',
+			number: 'hYS01-003',
+			isReprint: false,
+			isErrata: false,
+			name: '小鳥遊キアラ',
+			nameEn: 'Takanashi Kiara',
+			talents: ['kiara'],
+			colors: ['red'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=174',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-003_OC.png',
+			cardType: 'oshi',
+			cardSubType: null,
+			isLimited: false,
+			life: 5,
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドバトン[ターンに1回]このターンの間、自分の赤コラボホロメンのアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-1]さあ！もう一度！[ゲームに1回]自分のアーカイブの赤ホロメン1枚を手札に戻す。'
+				}
+			],
+			officialId: 174,
+			officialName: '小鳥遊キアラ',
+			officialImage: '/wp-content/images/cardlist/hY01/hYS01-003_OC.png',
+			illustrator: '松尾 省吾'
+		},
+		{
+			set: 'hys01',
+			setLabel: 'hYS01',
+			rarity: 'OC',
+			number: 'hYS01-004',
+			isReprint: false,
+			isErrata: false,
+			name: '星街すいせい',
+			nameEn: 'Hoshimachi Suisei',
+			talents: ['suisei'],
+			colors: ['blue'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=175',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-004_OC.png',
+			cardType: 'oshi',
+			cardSubType: null,
+			isLimited: false,
+			life: 5,
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーバトン[ターンに1回]このターンの間、自分の青コラボホロメンのアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-1]バックショット[ゲームに1回]自分のホロメンが相手のバックホロメンにダメージを与えた時に使える:その相手のバックホロメン1人に特殊ダメージ50を与える。'
+				}
+			],
+			officialId: 175,
+			officialName: '星街すいせい',
+			officialImage: '/wp-content/images/cardlist/hY01/hYS01-004_OC.png',
+			illustrator: '松尾 省吾'
 		}
 	]
 };

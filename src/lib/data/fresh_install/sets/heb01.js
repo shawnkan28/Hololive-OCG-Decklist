@@ -1,4 +1,4 @@
-// Card list for set hEB01 (205 cards).
+// Card list for set hEB01 (214 cards).
 // Converted from src/lib/data/sets/heb01.json
 
 export const cards = {
@@ -5074,6 +5074,251 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			effects: []
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'C',
+			number: 'hBP01-104',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふつうのパソコン',
+			nameEn: 'Regular PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10124',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-104_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
+			officialId: 18,
+			officialName: 'Normal PC',
+			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'C',
+			number: 'hBP01-107',
+			isReprint: true,
+			isErrata: false,
+			name: 'アンコール',
+			nameEn: 'Encore',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10127',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-107_C.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Return 1~3 cheers from your archive to the cheer deck. Then, shuffle the cheer deck.'
+				}
+			],
+			officialId: 134,
+			officialName: 'Encore',
+			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-107_C.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'C',
+			number: 'hBP01-118',
+			isReprint: true,
+			isErrata: false,
+			name: 'あん肝',
+			nameEn: 'Ankimo',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10138',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-118_C.png',
+			cardType: 'support',
+			cardSubType: 'mascot',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +10 HP.\n\n◆Additional ability if attached to 〈Tokino Sora〉\n\nIf the holomem this mascot is attached to would use Arts, this mascot is also regarded as a white cheer.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
+			officialId: 145,
+			officialName: 'Ankimo',
+			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-118_C.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'U',
+			number: 'hBP02-079',
+			isReprint: true,
+			isErrata: false,
+			name: '爆発の魔法',
+			nameEn: 'Explosion Magic',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10158',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-079_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: false,
+			tags: ['#Magic'],
+			effects: [
+				{
+					type: 'ability',
+					text: "Deal 20 special damage to your opponent's center holomem or collab holomem. However, your opponent's life does not reduce even if downed. Only 1 of your event with #Magic can be used each turn."
+				}
+			],
+			officialId: 379,
+			officialName: 'Explosion Magic',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-079_U.png',
+			illustrator: 'はずき'
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'C',
+			number: 'hBP02-095',
+			isReprint: true,
+			isErrata: false,
+			name: 'ドクロくん',
+			nameEn: 'Dokuro-kun',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10191',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-095_C.png',
+			cardType: 'support',
+			cardSubType: 'mascot',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈Houshou Marine〉\n\n[Center Position Only]When the holomem this mascot is attached to blooms, draw 1 card.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
+			officialId: 395,
+			officialName: 'Dokuro-kun',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-095_C.png',
+			illustrator: 'はずき'
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'U',
+			number: 'hBP03-088',
+			isReprint: true,
+			isErrata: false,
+			name: '凸待ち',
+			nameEn: 'Waiting for Raids',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp03/10178',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP03/hBP03-088_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: "This card can only be used if your life is less than your opponent's.\n\nIf your opponent has no collab holomem, your opponent moves 1 of their back holomem to the collab position (Moving is not regarded as collab).\n\nLIMITED：Usable only 1 per turn."
+				}
+			],
+			officialId: 667,
+			officialName: 'Totsumachi',
+			officialImage: '/wp-content/images/cardlist/hBP03/EN_hBP03-088_U.png',
+			illustrator: 'さかなへん'
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'U',
+			number: 'hBP04-105',
+			isReprint: true,
+			isErrata: false,
+			name: 'こよりの助手くん',
+			nameEn: "Koyori's Assistant",
+			talents: ['koyori'],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp04/10212',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP04/hBP04-105_U.png',
+			cardType: 'support',
+			cardSubType: 'fan',
+			isLimited: false,
+			tags: ['#KOYO', 'LABO'],
+			effects: [
+				{
+					type: 'ability',
+					text: 'When this fan is attached to holomem from hand or archive, you may reattach 1 cheer from your stage to the holomem this fan is attached to.\n\nYou may only attach this fan to your 〈Hakui Koyori〉, and you may attach any number of this fan per holomem.'
+				}
+			],
+			officialId: 976,
+			officialName: "Koyori's Assistants",
+			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-105_U.png',
+			illustrator: 'はずき'
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'C',
+			number: 'hSD01-018',
+			isReprint: true,
+			isErrata: false,
+			name: 'サブパソコン',
+			nameEn: 'Sub PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10018',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-018_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Look at the top 5 cards of your deck. Reveal 1 LIMITED support card from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.'
+				}
+			],
+			officialId: 19,
+			officialName: 'Sub PC',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-018_C.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'heb01',
+			setLabel: 'hEB01',
+			rarity: 'C',
+			number: 'hSD06-011',
+			isReprint: true,
+			isErrata: false,
+			name: 'ﾁｬｷ丸',
+			nameEn: 'Chakimaru',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd06/10011',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD06/hSD06-011_C.png',
+			cardType: 'support',
+			cardSubType: 'tool',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: "The holomem this tool is attached to gets Arts+10.\n\n ◆Additional ability if attached to a 1st or greater holomem 〈Kazama Iroha〉\n\n [1/Turn] During your opponent's turn, when this holomem takes damage, deal 20 special damage to your opponent's center holomem. However, your opponent's life does not reduce even if downed.\n\n Only 1 tool can be attached to each of your holomem."
+				}
+			],
+			officialId: 845,
+			officialName: 'Chakimaru',
+			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-011_C.png',
+			illustrator: 'なかだ絵眞'
 		}
 	]
 };

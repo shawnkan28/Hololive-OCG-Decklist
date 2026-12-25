@@ -1,4 +1,4 @@
-// Card list for set hSD13 (18 cards).
+// Card list for set hSD13 (25 cards).
 // Converted from src/lib/data/sets/hsd13.json
 
 export const cards = {
@@ -533,6 +533,178 @@ export const cards = {
 			officialName: 'Popo',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-018_C.png',
 			illustrator: '888BUN'
+		},
+		{
+			set: 'hsd13',
+			setLabel: 'hSD13',
+			rarity: 'C',
+			number: 'hBP01-104',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふつうのパソコン',
+			nameEn: 'Regular PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10124',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-104_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
+			officialId: 18,
+			officialName: 'Normal PC',
+			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd13',
+			setLabel: 'hSD13',
+			rarity: 'U',
+			number: 'hBP03-088',
+			isReprint: true,
+			isErrata: false,
+			name: '凸待ち',
+			nameEn: 'Waiting for Raids',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp03/10178',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP03/hBP03-088_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: "This card can only be used if your life is less than your opponent's.\n\nIf your opponent has no collab holomem, your opponent moves 1 of their back holomem to the collab position (Moving is not regarded as collab).\n\nLIMITED：Usable only 1 per turn."
+				}
+			],
+			officialId: 667,
+			officialName: 'Totsumachi',
+			officialImage: '/wp-content/images/cardlist/hBP03/EN_hBP03-088_U.png',
+			illustrator: 'さかなへん'
+		},
+		{
+			set: 'hsd13',
+			setLabel: 'hSD13',
+			rarity: 'C',
+			number: 'hBP05-074',
+			isReprint: true,
+			isErrata: false,
+			name: 'フレンドリーパソコン(パラレル/SD12・13)',
+			nameEn: 'Friendly PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd12/10019',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD12/hBP05-074_02_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1~2 Debut holomem with Extra "You may include any number of this holomem in the deck" from your deck, and place them on stage. Then, shuffle the deck. If 2 Debut holomem were placed, return 1 card from your hand to the bottom of the deck.'
+				}
+			],
+			officialId: 1231,
+			officialName: 'Friendly PC',
+			officialImage: '/wp-content/images/cardlist/hBP05/EN_hBP05-074_C.png',
+			illustrator: 'ナナテトラ'
+		},
+		{
+			set: 'hsd13',
+			setLabel: 'hSD13',
+			rarity: 'C',
+			number: 'hSD01-016',
+			isReprint: true,
+			isErrata: false,
+			name: '春先のどか',
+			nameEn: 'Harusaki Nodoka',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10016',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-016_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 16,
+			officialName: 'Harusaki Nodoka',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
+			illustrator: 'Yoshimo'
+		},
+		{
+			set: 'hsd13',
+			setLabel: 'hSD13',
+			rarity: 'C',
+			number: 'hSD01-019',
+			isReprint: true,
+			isErrata: false,
+			name: 'スゴイパソコン',
+			nameEn: 'Amazing PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10019',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD13/hSD01-019_C_02.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you archive 1 cheer from your stage.\n\nReveal 1 [1st holomem or 2nd holomem] other than Buzz from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 20,
+			officialName: 'Amazing PC',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-019_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd13',
+			setLabel: 'hSD13',
+			rarity: 'C',
+			number: 'hY03-001',
+			isReprint: false,
+			isErrata: false,
+			name: '赤エール',
+			nameEn: 'Red Cheer',
+			talents: [],
+			colors: ['red'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10003',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY03-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
+		},
+		{
+			set: 'hsd13',
+			setLabel: 'hSD13',
+			rarity: 'C',
+			number: 'hY06-001',
+			isReprint: false,
+			isErrata: false,
+			name: '黄エール',
+			nameEn: 'Yellow Cheer',
+			talents: [],
+			colors: ['yellow'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10012',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY06-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

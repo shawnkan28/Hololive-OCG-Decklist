@@ -1,4 +1,4 @@
-// Card list for set hSD06 (14 cards).
+// Card list for set hSD06 (20 cards).
 // Converted from src/lib/data/sets/hsd06.json
 
 export const cards = {
@@ -416,6 +416,159 @@ export const cards = {
 			officialName: 'Pokobe',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-012_C.png',
 			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hsd06',
+			setLabel: 'hSD06',
+			rarity: 'C',
+			number: 'hBP01-104',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふつうのパソコン',
+			nameEn: 'Regular PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10124',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-104_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
+			officialId: 18,
+			officialName: 'Normal PC',
+			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd06',
+			setLabel: 'hSD06',
+			rarity: 'C',
+			number: 'hBP02-076',
+			isReprint: true,
+			isErrata: false,
+			name: 'カスタムパソコン',
+			nameEn: 'Custom PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10152',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-076_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your hand, and return it to the bottom of the deck. Reveal 1 1st holomem other than Buzz from your deck with the same card name as the returned holomem, and add it to hand. Then, shuffle the deck.'
+				}
+			],
+			officialId: 376,
+			officialName: 'Custom PC',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-076_C.png',
+			illustrator: 'はずき'
+		},
+		{
+			set: 'hsd06',
+			setLabel: 'hSD06',
+			rarity: 'U',
+			number: 'hBP02-080',
+			isReprint: true,
+			isErrata: false,
+			name: '秘密結社holoX',
+			nameEn: 'Secret Society holoX',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10160',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-080_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #holoX from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 380,
+			officialName: 'holoX',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-080_U.png',
+			illustrator: '久坂んむり'
+		},
+		{
+			set: 'hsd06',
+			setLabel: 'hSD06',
+			rarity: 'C',
+			number: 'hSD01-016',
+			isReprint: true,
+			isErrata: false,
+			name: '春先のどか',
+			nameEn: 'Harusaki Nodoka',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10016',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-016_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 16,
+			officialName: 'Harusaki Nodoka',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
+			illustrator: 'Yoshimo'
+		},
+		{
+			set: 'hsd06',
+			setLabel: 'hSD06',
+			rarity: 'C',
+			number: 'hSD01-017',
+			isReprint: true,
+			isErrata: false,
+			name: 'マネちゃん',
+			nameEn: 'Manager-chan',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10017',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-017_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 17,
+			officialName: 'Manager-chan',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-017_C.png',
+			illustrator: '株式会社HIKE / Trigono'
+		},
+		{
+			set: 'hsd06',
+			setLabel: 'hSD06',
+			rarity: 'C',
+			number: 'hY02-001',
+			isReprint: false,
+			isErrata: false,
+			name: '緑エール',
+			nameEn: 'Green Cheer',
+			talents: [],
+			colors: ['green'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10002',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY02-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

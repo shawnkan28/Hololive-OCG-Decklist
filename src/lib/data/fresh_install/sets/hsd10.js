@@ -1,4 +1,4 @@
-// Card list for set hSD10 (13 cards).
+// Card list for set hSD10 (19 cards).
 // Converted from src/lib/data/sets/hsd10.json
 
 export const cards = {
@@ -398,6 +398,150 @@ export const cards = {
 			officialName: 'ふぐ太郎',
 			officialImage: '/wp-content/images/cardlist/hBP07/hSD10-013_02_C.png',
 			illustrator: 'さかなへん'
+		},
+		{
+			set: 'hsd10',
+			setLabel: 'hSD10',
+			rarity: 'C',
+			number: 'hBP01-104',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふつうのパソコン',
+			nameEn: 'Regular PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10124',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-104_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
+			officialId: 18,
+			officialName: 'Normal PC',
+			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd10',
+			setLabel: 'hSD10',
+			rarity: 'C',
+			number: 'hBP02-077',
+			isReprint: true,
+			isErrata: false,
+			name: 'レトロパソコン',
+			nameEn: 'Retro PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10154',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-077_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if your life is 3 or less.\n\nReturn 1 holomem from your archive to hand.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 377,
+			officialName: 'Retro PC',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-077_C.png',
+			illustrator: 'はずき'
+		},
+		{
+			set: 'hsd10',
+			setLabel: 'hSD10',
+			rarity: 'C',
+			number: 'hSD01-016',
+			isReprint: true,
+			isErrata: false,
+			name: '春先のどか',
+			nameEn: 'Harusaki Nodoka',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10016',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-016_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 16,
+			officialName: 'Harusaki Nodoka',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
+			illustrator: 'Yoshimo'
+		},
+		{
+			set: 'hsd10',
+			setLabel: 'hSD10',
+			rarity: 'C',
+			number: 'hSD01-017',
+			isReprint: true,
+			isErrata: false,
+			name: 'マネちゃん',
+			nameEn: 'Manager-chan',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10017',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-017_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 17,
+			officialName: 'Manager-chan',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-017_C.png',
+			illustrator: '株式会社HIKE / Trigono'
+		},
+		{
+			set: 'hsd10',
+			setLabel: 'hSD10',
+			rarity: 'C',
+			number: 'hY02-001',
+			isReprint: false,
+			isErrata: false,
+			name: '緑エール',
+			nameEn: 'Green Cheer',
+			talents: [],
+			colors: ['green'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10002',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY02-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
+		},
+		{
+			set: 'hsd10',
+			setLabel: 'hSD10',
+			rarity: 'C',
+			number: 'hY05-001',
+			isReprint: false,
+			isErrata: false,
+			name: '紫エール',
+			nameEn: 'Purple Cheer',
+			talents: [],
+			colors: ['purple'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10006',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

@@ -1,4 +1,4 @@
-// Card list for set Start Deck Tournament (17 cards).
+// Card list for set Start Deck Tournament (16 cards).
 // Cheer promo cards split out of promo.js
 
 export const cards = {
@@ -14,24 +14,6 @@ export const cards = {
 		url: null
 	},
 	cards: [
-		{
-			set: 'pr-start-deck-tournament',
-			setLabel: 'Start Deck Tournament',
-			rarity: 'S',
-			number: 'hY04-007',
-			isReprint: false,
-			isErrata: false,
-			name: '青エール(ホロナツパラダイスver.)',
-			nameEn: 'Blue Cheer (ホロナツパラダイスver.)',
-			talents: [],
-			colors: ['blue'],
-			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10033',
-			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-007_S.png',
-			cardType: 'cheer',
-			cardSubType: null,
-			isLimited: false,
-			effects: []
-		},
 		{
 			set: 'pr-start-deck-tournament',
 			setLabel: 'Start Deck Tournament',

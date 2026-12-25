@@ -1,4 +1,4 @@
-// Card list for set hBP09 (253 cards).
+// Card list for set hBP09 (255 cards).
 // Converted from src/lib/data/sets/hbp09.json
 
 export const cards = {
@@ -7367,6 +7367,61 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			effects: []
+		},
+		{
+			set: 'hbp09',
+			setLabel: 'hBP09',
+			rarity: 'U',
+			number: 'hBP04-106',
+			isReprint: true,
+			isErrata: false,
+			name: '雪民',
+			nameEn: 'Yukimin',
+			talents: ['lamy'],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp04/10214',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP04/hBP04-106_U.png',
+			cardType: 'support',
+			cardSubType: 'fan',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: "The holomem this fan is attached to deals +10 special damage to your opponent's center holomem.\n\nYou may only attach this fan to your 〈Yukihana Lamy〉, and you may attach any number of this fan per holomem."
+				}
+			],
+			officialId: 977,
+			officialName: 'Yukimin',
+			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-106_U.png',
+			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hbp09',
+			setLabel: 'hBP09',
+			rarity: 'C',
+			number: 'hBP05-075',
+			isReprint: true,
+			isErrata: false,
+			name: '牛丼',
+			nameEn: 'Gyudon',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp05/10165',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP05/hBP05-075_C.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: false,
+			tags: ['#Food'],
+			effects: [
+				{
+					type: 'ability',
+					text: 'Choose 1 of your holomem. During this turn, the chosen holomem requires -2 colorless for its baton pass. Restore 20 HP to the chosen holomem.'
+				}
+			],
+			officialId: 1232,
+			officialName: 'Beef Bowl',
+			officialImage: '/wp-content/images/cardlist/hBP05/EN_hBP05-075_C.png',
+			illustrator: 'BISAI'
 		}
 	]
 };

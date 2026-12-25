@@ -1,12 +1,12 @@
-// Card list for set Twin Wafers (28 cards).
+// Card list for set Twin Wafers (34 cards).
 // Split out of promo.js
 
 export const cards = {
 	set: {
-		id: 'pr-twin-wafers',
-		label: 'Twin Wafers',
+		id: 'hwf01',
+		label: 'hWF01',
 		category: 'promo',
-		name_en: 'Twin Wafers',
+		name_en: 'hololive OFFICIAL CARD GAME Twin Wafers',
 		name_jp: 'ツインウエハース',
 		color: '#f59e0b',
 		release_jp: null,
@@ -15,8 +15,8 @@ export const cards = {
 	},
 	cards: [
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP01',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP01-034',
 			isReprint: false,
@@ -44,8 +44,8 @@ export const cards = {
 			illustrator: '千種みのり'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP01',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP01-040',
 			isReprint: false,
@@ -70,8 +70,8 @@ export const cards = {
 			illustrator: '憂姫はぐれ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP01',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP01-058',
 			isReprint: false,
@@ -99,8 +99,8 @@ export const cards = {
 			illustrator: 'MyungYi'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP01',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP01-069',
 			isReprint: false,
@@ -127,8 +127,8 @@ export const cards = {
 			illustrator: 'スコッティ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP01',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP01-078',
 			isReprint: false,
@@ -156,8 +156,8 @@ export const cards = {
 			illustrator: 'うごんば'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP02',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP02-010',
 			isReprint: false,
@@ -185,8 +185,8 @@ export const cards = {
 			illustrator: 'あさなや'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP02',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP02-011',
 			isReprint: false,
@@ -211,8 +211,8 @@ export const cards = {
 			illustrator: 'Tam-U'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP02',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP02-015',
 			isReprint: false,
@@ -240,8 +240,8 @@ export const cards = {
 			illustrator: 'わたお'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP02',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP02-025',
 			isReprint: false,
@@ -269,8 +269,8 @@ export const cards = {
 			illustrator: '泉彩'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP02',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP02-030',
 			isReprint: false,
@@ -298,8 +298,8 @@ export const cards = {
 			illustrator: 'あかさあい'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP03',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP03-010',
 			isReprint: false,
@@ -324,8 +324,8 @@ export const cards = {
 			illustrator: 'しぐれうい'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP03',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP03-011',
 			isReprint: false,
@@ -353,8 +353,8 @@ export const cards = {
 			illustrator: 'かんざきひろ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP03',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP03-018',
 			isReprint: false,
@@ -382,8 +382,8 @@ export const cards = {
 			illustrator: 'トマリ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP03',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP03-027',
 			isReprint: false,
@@ -410,8 +410,8 @@ export const cards = {
 			illustrator: 'おるだん'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP03',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP03-053',
 			isReprint: false,
@@ -439,8 +439,8 @@ export const cards = {
 			illustrator: 'Guchico'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP03',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP03-058',
 			isReprint: false,
@@ -468,8 +468,8 @@ export const cards = {
 			illustrator: 'イコモチ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP03',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP03-063',
 			isReprint: false,
@@ -494,8 +494,8 @@ export const cards = {
 			illustrator: 'フカヒレ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP03',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP03-069',
 			isReprint: false,
@@ -523,8 +523,8 @@ export const cards = {
 			illustrator: 'ふーみ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-010',
 			isReprint: false,
@@ -552,8 +552,8 @@ export const cards = {
 			illustrator: 'ももこ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-045',
 			isReprint: false,
@@ -581,8 +581,8 @@ export const cards = {
 			illustrator: 'リン☆ユウ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-046',
 			isReprint: false,
@@ -612,8 +612,8 @@ export const cards = {
 			illustrator: '藤ちょこ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-055',
 			isReprint: false,
@@ -642,8 +642,8 @@ export const cards = {
 			illustrator: 'TAiGA'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-056',
 			isReprint: false,
@@ -671,8 +671,8 @@ export const cards = {
 			illustrator: '三嶋くろね'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-069',
 			isReprint: false,
@@ -700,8 +700,8 @@ export const cards = {
 			illustrator: 'しぐれうい'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-070',
 			isReprint: false,
@@ -726,8 +726,8 @@ export const cards = {
 			illustrator: 'しぐれうい'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-080',
 			isReprint: false,
@@ -755,8 +755,8 @@ export const cards = {
 			illustrator: '沢城あやほ'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP04',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP04-084',
 			isReprint: false,
@@ -784,8 +784,8 @@ export const cards = {
 			illustrator: '西沢5㍉'
 		},
 		{
-			set: 'pr-twin-wafers',
-			setLabel: 'hBP06',
+			set: 'hwf01',
+			setLabel: 'hWF01',
 			rarity: 'P',
 			number: 'hBP06-024',
 			isReprint: false,
@@ -808,6 +808,181 @@ export const cards = {
 			officialName: 'Kazama Iroha',
 			officialImage: '/wp-content/images/cardlist/hBP06/EN_hBP06-024_C01.png',
 			illustrator: '間明田'
+		},
+		{
+			set: 'hwf01',
+			setLabel: 'hWF01',
+			rarity: 'P',
+			number: 'hSD01-005',
+			isReprint: true,
+			isErrata: false,
+			name: 'ときのそら',
+			nameEn: 'Tokino Sora',
+			talents: ['sora'],
+			colors: ['white'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=2181',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD01-005_P.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#Gen 0', '#Singing'],
+			hp: 150,
+			bloomLevel: '1st',
+			batonPass: ['colorless'],
+			effects: [
+				{ type: 'arts_1', text: 'Noon Noon Together!　30' },
+				{ type: 'arts_2', text: 'Your Heart… Will Turn from Cloudy to Sunny!　50' }
+			],
+			officialId: 2181,
+			officialName: 'ときのそら',
+			officialImage: '/wp-content/images/cardlist/hWF01/hSD01-005_P.png',
+			illustrator: 'つなかわ'
+		},
+		{
+			set: 'hwf01',
+			setLabel: 'hWF01',
+			rarity: 'P',
+			number: 'hSD01-010',
+			isReprint: true,
+			isErrata: false,
+			name: 'AZKi',
+			nameEn: 'AZKi',
+			talents: ['azki'],
+			colors: ['green'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=2182',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD01-010_P.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#Gen 0', '#Singing'],
+			hp: 160,
+			bloomLevel: '1st',
+			batonPass: ['colorless'],
+			effects: [{ type: 'arts_1', text: 'A Journey with No Destination with You　50' }],
+			officialId: 2182,
+			officialName: 'AZKi',
+			officialImage: '/wp-content/images/cardlist/hWF01/hSD01-010_P.png',
+			illustrator: '北爪久美恵'
+		},
+		{
+			set: 'hwf01',
+			setLabel: 'hWF01',
+			rarity: 'P',
+			number: 'hSD02-005',
+			isReprint: true,
+			isErrata: false,
+			name: '百鬼あやめ',
+			nameEn: 'Nakiri Ayame',
+			talents: ['ayame'],
+			colors: ['red'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=2183',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD02-005_P.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#Gen 2', '#Shooter'],
+			hp: 140,
+			bloomLevel: '1st',
+			effects: [
+				{ type: 'arts_1', text: "I'm Gonna Sleep~　20" },
+				{ type: 'arts_2', text: 'OtsuNakiri　60' }
+			],
+			officialId: 2183,
+			officialName: '百鬼あやめ',
+			officialImage: '/wp-content/images/cardlist/hWF01/hSD02-005_P.png',
+			illustrator: 'gaha'
+		},
+		{
+			set: 'hwf01',
+			setLabel: 'hWF01',
+			rarity: 'P',
+			number: 'hSD03-005',
+			isReprint: true,
+			isErrata: false,
+			name: '猫又おかゆ',
+			nameEn: 'Nekomata Okayu',
+			talents: ['okayu'],
+			colors: ['blue'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=2184',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD03-005_P.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#GAMERS', '#Kemomimi'],
+			hp: 170,
+			bloomLevel: '1st',
+			batonPass: ['colorless'],
+			effects: [
+				{ type: 'arts_1', text: 'Gimme a Hug♡　30' },
+				{ type: 'arts_2', text: 'Hehehe, a Little Prank　50' }
+			],
+			officialId: 2184,
+			officialName: '猫又おかゆ',
+			officialImage: '/wp-content/images/cardlist/hWF01/hSD03-005_P.png',
+			illustrator: 'くへん'
+		},
+		{
+			set: 'hwf01',
+			setLabel: 'hWF01',
+			rarity: 'P',
+			number: 'hSD04-005',
+			isReprint: true,
+			isErrata: false,
+			name: '癒月ちょこ',
+			nameEn: 'Yuzuki Choco',
+			talents: ['choco'],
+			colors: ['purple'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=2185',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD04-005_P.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#Gen 2', '#Cooking'],
+			hp: 140,
+			bloomLevel: '1st',
+			effects: [
+				{ type: 'arts_1', text: 'Good Workolate……　20' },
+				{ type: 'arts_2', text: 'Nom~ (Mwah)　40' }
+			],
+			officialId: 2185,
+			officialName: '癒月ちょこ',
+			officialImage: '/wp-content/images/cardlist/hWF01/hSD04-005_P.png',
+			illustrator: 'MIGU'
+		},
+		{
+			set: 'hwf01',
+			setLabel: 'hWF01',
+			rarity: 'P',
+			number: 'hSD07-005',
+			isReprint: true,
+			isErrata: false,
+			name: '不知火フレア',
+			nameEn: 'Shiranui Flare',
+			talents: ['flare'],
+			colors: ['yellow'],
+			url: 'https://hololive-official-cardgame.com/cardlist/?id=2186',
+			image:
+				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hWF01/hSD07-005_P.png',
+			cardType: 'holomem',
+			cardSubType: null,
+			isLimited: false,
+			tags: ['#JP', '#Gen 3', '#Half-Elf'],
+			hp: 170,
+			bloomLevel: '1st',
+			batonPass: ['colorless'],
+			effects: [
+				{ type: 'arts_1', text: 'From Me To You　30' },
+				{ type: 'arts_2', text: 'Tea time with you　50' }
+			],
+			officialId: 2186,
+			officialName: '不知火フレア',
+			officialImage: '/wp-content/images/cardlist/hWF01/hSD07-005_P.png',
+			illustrator: 'カロクチトセ'
 		}
 	]
 };

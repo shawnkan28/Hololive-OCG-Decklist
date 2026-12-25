@@ -1,4 +1,4 @@
-// Card list for set hSD12 (19 cards).
+// Card list for set hSD12 (26 cards).
 // Converted from src/lib/data/sets/hsd12.json
 
 export const cards = {
@@ -563,6 +563,176 @@ export const cards = {
 			officialName: 'GEOW',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-016_C.png',
 			illustrator: 'はたほまめ'
+		},
+		{
+			set: 'hsd12',
+			setLabel: 'hSD12',
+			rarity: 'C',
+			number: 'hBP01-104',
+			isReprint: true,
+			isErrata: false,
+			name: 'ふつうのパソコン',
+			nameEn: 'Regular PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10124',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-104_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: false,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
+			officialId: 18,
+			officialName: 'Normal PC',
+			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
+			illustrator: 'JinArt KABAKURA'
+		},
+		{
+			set: 'hsd12',
+			setLabel: 'hSD12',
+			rarity: 'U',
+			number: 'hBP01-108',
+			isReprint: true,
+			isErrata: false,
+			name: 'じゃあ敵だね',
+			nameEn: "Then You're the Enemy",
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp01/10128',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-108_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: "Swap your opponent's center holomem with 1 back holomem.\n\nLIMITED：Usable only 1 per turn."
+				}
+			],
+			officialId: 135,
+			officialName: 'So, That Makes You My Enemy',
+			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-108_U.png'
+		},
+		{
+			set: 'hsd12',
+			setLabel: 'hSD12',
+			rarity: 'C',
+			number: 'hBP02-077',
+			isReprint: true,
+			isErrata: false,
+			name: 'レトロパソコン',
+			nameEn: 'Retro PC',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp02/10154',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-077_C.png',
+			cardType: 'support',
+			cardSubType: 'item',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if your life is 3 or less.\n\nReturn 1 holomem from your archive to hand.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 377,
+			officialName: 'Retro PC',
+			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-077_C.png',
+			illustrator: 'はずき'
+		},
+		{
+			set: 'hsd12',
+			setLabel: 'hSD12',
+			rarity: 'U',
+			number: 'hBP04-096',
+			isReprint: true,
+			isErrata: false,
+			name: 'Advent',
+			nameEn: 'Advent',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hbp04/10194',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP04/hBP04-096_U.png',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Advent from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 967,
+			officialName: 'Advent',
+			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-096_U.png',
+			illustrator: 'chyan'
+		},
+		{
+			set: 'hsd12',
+			setLabel: 'hSD12',
+			rarity: 'C',
+			number: 'hSD01-016',
+			isReprint: true,
+			isErrata: false,
+			name: '春先のどか',
+			nameEn: 'Harusaki Nodoka',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/hsd01/10016',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hSD01/hSD01-016_C.png',
+			cardType: 'support',
+			cardSubType: 'staff',
+			isLimited: true,
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
+			officialId: 16,
+			officialName: 'Harusaki Nodoka',
+			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
+			illustrator: 'Yoshimo'
+		},
+		{
+			set: 'hsd12',
+			setLabel: 'hSD12',
+			rarity: 'C',
+			number: 'hY04-001',
+			isReprint: false,
+			isErrata: false,
+			name: '青エール',
+			nameEn: 'Blue Cheer',
+			talents: [],
+			colors: ['blue'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10004',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
+		},
+		{
+			set: 'hsd12',
+			setLabel: 'hSD12',
+			rarity: 'C',
+			number: 'hY05-001',
+			isReprint: false,
+			isErrata: false,
+			name: '紫エール',
+			nameEn: 'Purple Cheer',
+			talents: [],
+			colors: ['purple'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10006',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };
