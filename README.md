@@ -195,3 +195,7 @@ When the server starts, the system will run ``hooks.server.ts`` first. ``hooks.s
 
 ## Import Process
 On a fresh install, the system will auto import the data from the folder ``$lib/data/fresh_install``
+
+# TODOs
+## Framework TODOs
+- [] See if want to upgrade t o sveltekit 3, there is substential change in code.
