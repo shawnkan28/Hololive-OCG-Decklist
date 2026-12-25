@@ -4,6 +4,7 @@
 	import Sidebar from './Sidebar.svelte';
 	// import { CARDS } from '$lib/data/card_data';
 	import CardModal from './CardModal.svelte';
+	import type { Resp } from './+page.server.ts';
 	import type { Card as CardData, CardType, OwnedCard, SortField } from '$lib/types';
 	import { getIdentifier, search } from '$lib/format';
 	import Gallery from './Gallery.svelte';
@@ -11,8 +12,7 @@
 
 	// INIT
 	const PAGE = 99;
-	let { data }: { data: { carddata: {cardList: OwnedCard [], ownedCards: OwnedCard []}} }  = $props();
-	const card_data = $derived(data.carddata);
+	let { data }: { data: Resp } = $props();
 
 	// FILTER
 	let q = $state(''); // Search Query
@@ -21,7 +21,7 @@
 	let s = $state([]); // Filter by Set Num
 	let ct: CardType = $state('all cards'); // Search Card Type
 	let sortBy: SortField = $state('rarity');
-	let cardLimit = $state(PAGE);
+	// let cardLimit = $state(PAGE);
 	let modalOpen = $state(false);
 
 	// States
@@ -29,16 +29,17 @@
 	let navBarComponent = $state<ReturnType<typeof Navbar> | null>(null);
 
 	// Manage Card List
-	const cardList = $derived(
-		search(card_data['cardList'], card_data['ownedCards'], { q, r, t, s, ct, sortBy })
-	);
-	const cards = $derived(cardList.slice(0, cardLimit));
-	const hasMore = $derived(cardLimit < cardList.length);
+	// const cardList = $derived(
+	// 	search(card_data['cardList'], card_data['ownedCards'], { q, r, t, s, ct, sortBy })
+	// );
+	// const cards = $derived(cardList.slice(0, cardLimit));
+	// const hasMore = $derived(cardLimit < cardList.length);
+	const hasMore = false;
 
 	$effect(() => {
-		if (q || r || t || s || ct || sortBy) {
-			cardLimit = PAGE;
-		}
+		// if (q || r || t || s || ct || sortBy) {
+		// 	cardLimit = PAGE;
+		// }
 	});
 
 	function handleKeyDown(e: KeyboardEvent) {
@@ -58,28 +59,26 @@
 	}
 	// Handle Modal when opening with Enter key press
 	function handleModal(type: 'enter' | 'esc') {
-		if (cards.length === 0) return;
-
-		// modal closed and attempt to open
-		if (!modalOpen && type === 'enter') {
-			const cardId = getIdentifier(cards[0]);
-			const ownedCard = card_data['ownedCards'].filter((d) => d.id === cardId);
-
-			selectedCard = cards[0];
-			selectedCard.owned = true;
-			selectedCard.qty = ownedCard.length > 0 ? ownedCard[0].qty : 0;
-			selectedCard.location = ownedCard.length > 0 ? ownedCard[0].location : '';
-			modalOpen = true;
-		}
-		// modal is Open and attempt to save and close
-		// modal is open and attempt to close without saving
-		else if (modalOpen) {
-			modalOpen = false;
-			// Wait for DOM to destroy CardModal completely
-			tick().then(() => {
-				navBarComponent?.focusSearch();
-			});
-		}
+		// if (cards.length === 0) return;
+		// // modal closed and attempt to open
+		// if (!modalOpen && type === 'enter') {
+		// 	const cardId = getIdentifier(cards[0]);
+		// 	const ownedCard = card_data['ownedCards'].filter((d) => d.id === cardId);
+		// 	selectedCard = cards[0];
+		// 	selectedCard.owned = true;
+		// 	selectedCard.qty = ownedCard.length > 0 ? ownedCard[0].qty : 0;
+		// 	selectedCard.location = ownedCard.length > 0 ? ownedCard[0].location : '';
+		// 	modalOpen = true;
+		// }
+		// // modal is Open and attempt to save and close
+		// // modal is open and attempt to close without saving
+		// else if (modalOpen) {
+		// 	modalOpen = false;
+		// 	// Wait for DOM to destroy CardModal completely
+		// 	tick().then(() => {
+		// 		navBarComponent?.focusSearch();
+		// 	});
+		// }
 	}
 </script>
 
@@ -97,24 +96,23 @@
 	<Sidebar bind:rarity={r} bind:talents={t} bind:setNum={s} />
 	<div class="scroll-section">
 		<DisplayFilter
-			total={card_data.cardList.length}
+			total={data.cardList.length}
 			bind:rarity={r}
-			numFiltered={cardList.length}
+			numFiltered={data.cardList.length}
 			bind:search={q}
 			bind:talents={t}
 			bind:cardType={ct}
 		/>
 		<Gallery
-			owned={card_data['ownedCards']}
-			{cards}
+			// owned={data['ownedCards']}
+			cards={data.cardList}
 			callback={(c) => {
 				const cardId = getIdentifier(c);
-				const ownedCard = card_data['ownedCards'].filter((d) => d.id === cardId);
-
-				selectedCard = c;
-				selectedCard.qty = ownedCard.length > 0 ? ownedCard[0].qty : 0;
-				selectedCard.location = ownedCard.length > 0 ? ownedCard[0].location : '';
-				modalOpen = true;
+				const ownedCard = data['ownedCards'].filter((d) => d.id === cardId);
+				// selectedCard = c;
+				// selectedCard.qty = ownedCard.length > 0 ? ownedCard[0].qty : 0;
+				// selectedCard.location = ownedCard.length > 0 ? ownedCard[0].location : '';
+				// modalOpen = true;
 			}}
 		/>
 
@@ -127,12 +125,12 @@
 
 		{#if hasMore}
 			<div class="footer">
-				<button
+				<!-- <button
 					class="button"
 					onclick={() => {
 						cardLimit += PAGE;
 					}}>Load More</button
-				>
+				> -->
 			</div>
 		{/if}
 	</div>

@@ -342,7 +342,7 @@ export const cards = {
 			name: 'フロンティアスピリット(パラレル/ベーシックPRパック vol.10)',
 			nameEn: 'Frontier Spirit (Parallel/Basic PR Pack vol.10)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10177',
 			image: 'https://card.yuyu-tei.jp/hocg/100_140/promo-hbp10/10177.jpg',
 			cardType: 'support',

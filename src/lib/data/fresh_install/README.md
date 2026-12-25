@@ -108,7 +108,7 @@ Each row is **one printing as listed in this set**. Keys use camelCase.
 | `cardSubType` | string \| null | A `sub_types.id`. Set for Support cards, and `buzz` for Buzz holomem |
 | `isLimited` | boolean | LIMITED Support card: only one LIMITED card can be used per turn |
 | `talents` | string[] | `talents.id` values. Can be empty or hold several |
-| `colors` | string[] | `colors.id` values |
+| `colors` | string[] | `colors.id` values. Never empty: cards without a color (all Support cards) use `['colorless']` |
 | `effects` | `{ type, text }[]` | All effects of the card. `type` is an `effect_types.id`. Empty for Cheer cards |
 | `url` | string | yuyu-tei listing for this printing |
 | `image` | string | Card image URL |

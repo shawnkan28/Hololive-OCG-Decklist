@@ -24,7 +24,7 @@ export const cards = {
 			name: 'カスタムパソコン(パラレル)',
 			nameEn: 'Custom PC (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=844',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-076_SR.png',
@@ -52,7 +52,7 @@ export const cards = {
 			name: 'レトロパソコン(パラレル)',
 			nameEn: 'Retro PC (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=845',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-077_SR.png',
@@ -80,7 +80,7 @@ export const cards = {
 			name: 'サブパソコン',
 			nameEn: 'Sub PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=842',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-018_SR.png',
@@ -108,7 +108,7 @@ export const cards = {
 			name: 'スゴイパソコン',
 			nameEn: 'Amazing PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=843',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-019_SR.png',
@@ -136,7 +136,7 @@ export const cards = {
 			name: 'ふつうのパソコン',
 			nameEn: 'Regular PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=841',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_SR.png',

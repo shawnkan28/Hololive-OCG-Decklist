@@ -55,7 +55,7 @@ export const cards = {
 			name: 'SorAZセレブレーション(パラレル/1st Anniversary Blooming Memories)',
 			nameEn: 'SorAZ Celebration (Parallel/Signed) (Parallel/1st Anniversary Blooming Memories)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10112',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP05/hBP05-080_P.png',
 			cardType: 'support',

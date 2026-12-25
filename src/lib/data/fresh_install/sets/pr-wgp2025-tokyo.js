@@ -24,7 +24,7 @@ export const cards = {
 			name: 'じゃあ敵だね(パラレル/WGP2025 in 東京)',
 			nameEn: "Then You're the Enemy (Parallel/WGP2025 in Tokyo)",
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10076',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP01/hBP01-108_P.png',
 			cardType: 'support',

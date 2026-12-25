@@ -24,7 +24,7 @@ export const cards = {
 			name: 'ReGLOSS(パラレル/公開録音年末スペシャル)',
 			nameEn: 'ReGLOSS (Parallel/Public Recording Year-end Special)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-100/10003',
 			image: 'https://card.yuyu-tei.jp/hocg/100_140/promo-100/10003.jpg',
 			cardType: 'support',

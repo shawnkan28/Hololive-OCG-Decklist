@@ -55,7 +55,7 @@ export const cards = {
 			name: '牛丼(パラレル/吉野家コラボ)',
 			nameEn: 'Gyudon (Parallel) (Parallel/Yoshinoya Collab)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10150',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP05/hBP05-075_P.png',
 			cardType: 'support',

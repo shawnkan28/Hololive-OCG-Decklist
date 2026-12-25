@@ -194,4 +194,7 @@ we need another table to identify which cards i already owned.
 When the server starts, the system will run ``hooks.server.ts`` first. ``hooks.server.ts`` will check if the database is empty. If it is empty, it will search for ``$lib/data/*`` for any json file to import. The system will process each set files and convert them to sql entries that is stored in ``/data`` folder.
 
 ## Import Process
-On a fresh install, the system will auto import the data from the folder ``$lib/data/fresh_install``
+On a fresh install, the system will auto import the data from the folder ``$lib/data/fresh_install``. General rule of thumb is that the ``hooks.server.ts`` will activate the functions in ``$lib/server/import.ts`` to process the data from ``fresh_install`` folder where all the pre-configured card data is in. the ``import.ts`` script will call the ``table.ts`` where all the supporting function to create data in the sqlite3 is in.
+
+## UI Process
+When the home page first loads, the front end will try to query the database for all the printing details to be shown on screen. This is done through ``+page.svelte`` for the client side request and ``+page.server.ts`` for the server side response. 

@@ -115,8 +115,8 @@ function getMainTables() {
 
 	// Get only unique cards with unique card number
 	results = [...new Map(results.map((c) => [c.number, c])).values()];
-	card_talents = [...new Map(card_talents.map((c) => [c.card_id, c])).values()];
-	card_colors = [...new Map(card_colors.map((c) => [c.card_id, c])).values()];
+	card_talents = [...new Map(card_talents.map((r) => [`${r.card_id}|${r.a_id}`, r])).values()];
+	card_colors = [...new Map(card_colors.map((r) => [`${r.card_id}|${r.a_id}`, r])).values()];
 	effects = [...new Map(effects.map((r) => [`${r.effect_text}|${r.effect_type_id}`, r])).values()];
 	card_effects = [...new Map(card_effects.map((c) => [c.card_id, c])).values()];
 	printings = [

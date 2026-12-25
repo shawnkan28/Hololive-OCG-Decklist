@@ -24,7 +24,7 @@ export const cards = {
 			name: 'ホロライブ0期生(パラレル/8th Anniversary Fireworks)',
 			nameEn: 'hololive 0th Generation (Parallel) (Parallel/8th Anniversary Fireworks)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10110',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP03/hBP03-092_P.png',
 			cardType: 'support',

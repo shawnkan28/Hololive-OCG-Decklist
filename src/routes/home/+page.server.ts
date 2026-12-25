@@ -1,33 +1,48 @@
 import type { PageServerLoad, Actions } from './$types';
-import type { OwnedCard } from '$lib/types';
+import type { OwnedCard, DisplayCard } from '$lib/types';
 // import path from 'node:path';
 // import fs from 'node:fs/promises';
-// import db from '$lib/server/db';
+import db from '$lib/server/db';
 
 // const filePath = path.resolve('data/app.json');
-
-type OUTJSON = {
-	cardList: OwnedCard [];
+export type Resp = {
+	cardList: DisplayCard[];
 	ownedCards: OwnedCard[];
-}
+};
 
-export const load: PageServerLoad = async () => {
-	// const d = db.prepare<[], OwnedCard>('select * from cards LEFT JOIN card_colors ON cards.id').all();
-	const d = [];
-	const outJSON:OUTJSON = { cardList: [], ownedCards: [] };
-	try {
-		// Empty File
-		if (d.length === 0) {
-			console.warn(`Datasource SQLite is empty.`);
-			return { carddata: outJSON };
-		} else {
-			outJSON['cardList'] = d;
-			return { carddata: outJSON };
-		}
-	} catch (err) {
-		console.error(err);
-		return { carddata: outJSON };
-	}
+export const load: PageServerLoad = async (): Promise<Resp> => {
+	const query = `
+		SELECT 
+		printings.name_en, printings.art_url, printings.rarity_id, 
+		printings.id AS printing_id, printings.ref_url, sets.label AS set_label,
+		cards.card_number, JSON_GROUP_ARRAY(cards.color_id) AS color_id_json 
+		FROM printings 
+		LEFT JOIN (
+			SELECT 
+				cards.id AS card_id, color_id, 
+				cards.card_number as card_number 
+			FROM cards 
+			INNER JOIN card_colors ON card_colors.card_id = cards.id 
+			LEFT JOIN colors ON colors.id = card_colors.color_id
+		) AS cards
+		ON cards.card_id = printings.card_id
+		LEFT JOIN printing_sets ON printing_sets.printing_id = printings.id
+		LEFT JOIN sets ON sets.id = printing_sets.set_id
+		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
+	`;
+
+	let cardData = db.prepare(query).all() as (DisplayCard & { color_id_json?: string })[];
+	cardData = cardData.map(({ color_id_json, ...c }) => ({
+		...c,
+		color_id: color_id_json ? JSON.parse(color_id_json) : []
+	}));
+
+	const rsp: Resp = {
+		cardList: cardData,
+		ownedCards: []
+	};
+
+	return rsp;
 };
 
 export const actions: Actions = {

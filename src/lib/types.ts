@@ -14,6 +14,19 @@ export type CardArt = {
 	text: string;
 };
 
+// DisplayCard is only parameters used for when you want to
+// display data on the screen. E.g. when displaying in gallery, what are the
+// values you actually need to just display the data. Don't include the filtering.
+export type DisplayCard = {
+	printing_id: number;
+	name_en: string;
+	ref_url: string;
+	art_url: string;
+	rarity_id: string;
+	card_number: string;
+	color_id: string[];
+	set_label: string;
+};
 export type Card = {
 	id: number;
 	set_id: string;

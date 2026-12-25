@@ -212,7 +212,7 @@ export const cards = {
 			name: 'ブルームステージ(パラレル)',
 			nameEn: 'Bloom Stage (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2133',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP06-090_SR.png',

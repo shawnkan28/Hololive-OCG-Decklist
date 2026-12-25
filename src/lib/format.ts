@@ -112,7 +112,7 @@ export function search(
 		}
 
 		// Layered sort, sort by Set Number then Sort by Card Number
-		if (sortBy === "number") {
+		if (sortBy === 'number') {
 			return a['set'].localeCompare(b['set']) || a['number'].localeCompare(b['number']);
 		}
 
@@ -133,6 +133,6 @@ export function search(
 	});
 }
 
-export function getIdentifier(card: Card){
-	return `${card.number.toLowerCase()}-${card.rarity.toLowerCase()}-${card.set.toLowerCase()}-${card.nameEn.toLowerCase().includes("post-errata") ? "v2" : "v1"}`;
+export function getIdentifier(card: Card) {
+	return `${card.number.toLowerCase()}-${card.rarity.toLowerCase()}-${card.set.toLowerCase()}-${card.nameEn.toLowerCase().includes('post-errata') ? 'v2' : 'v1'}`;
 }

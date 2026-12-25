@@ -24,7 +24,7 @@ export const cards = {
 			name: 'ふつうのパソコン',
 			nameEn: 'Regular PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=145',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png',
@@ -52,7 +52,7 @@ export const cards = {
 			name: 'フレンドリーパソコン(パラレル)',
 			nameEn: 'Friendly PC (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=1264',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_C.png',
@@ -80,7 +80,7 @@ export const cards = {
 			name: 'マネちゃん(パラレル/hBP04)',
 			nameEn: 'Mane-chan (Parallel/hBP04)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=17',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png',
@@ -108,7 +108,7 @@ export const cards = {
 			name: 'holoAN(パラレル/hBP08)',
 			nameEn: 'holoAN (Parallel/hBP08)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3042',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD14-010_C_03.png',
@@ -271,7 +271,7 @@ export const cards = {
 			name: 'アソビ★まわり隊！',
 			nameEn: 'Asobi Mawari Tai!',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3039',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-012_U.png',
@@ -299,7 +299,7 @@ export const cards = {
 			name: 'ぐるぐるTIME！',
 			nameEn: 'Guru Guru TIME!',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3040',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-013_U.png',
@@ -558,7 +558,7 @@ export const cards = {
 			name: '熱千めらの拍子木',
 			nameEn: "Achichi Mela's Wooden Clappers",
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3050',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD21/hSD21-008_U.png',

@@ -47,7 +47,7 @@ export const cards = {
 			name: 'ReGLOSS',
 			nameEn: 'ReGLOSS',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-100/10002',
 			image: 'https://card.yuyu-tei.jp/hocg/100_140/promo-100/10002.jpg',
 			cardType: 'support',
@@ -373,7 +373,7 @@ export const cards = {
 			name: 'アンコール',
 			nameEn: 'Encore',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2990',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-107_P.png',
@@ -401,7 +401,7 @@ export const cards = {
 			name: 'じゃあ敵だね',
 			nameEn: "Then You're the Enemy",
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=834',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-108_P.png',
@@ -429,7 +429,7 @@ export const cards = {
 			name: 'あん肝',
 			nameEn: 'Ankimo',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3077',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-118_P.png',
@@ -1702,7 +1702,7 @@ export const cards = {
 			name: 'ギリわるロボ',
 			nameEn: 'Giriwaru Robo',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2200',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP07-094_P.png',
@@ -2133,7 +2133,7 @@ export const cards = {
 			name: 'サマーパソコン',
 			nameEn: 'Summer PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3018',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-025_P.png',
@@ -2156,7 +2156,7 @@ export const cards = {
 			name: 'クマリン',
 			nameEn: 'Kumarine',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3019',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-026_P.png',
@@ -2179,7 +2179,7 @@ export const cards = {
 			name: 'サマーライブ',
 			nameEn: 'Summer Live',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3020',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-027_P.png',
@@ -2202,7 +2202,7 @@ export const cards = {
 			name: 'スイカ割り',
 			nameEn: 'Watermelon Splitting',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3021',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-028_P.png',
@@ -2225,7 +2225,7 @@ export const cards = {
 			name: 'スプラッシュシュート',
 			nameEn: 'Splash Shoot',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3022',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-029_P.png',
@@ -2248,7 +2248,7 @@ export const cards = {
 			name: 'ホロライブ・サマー',
 			nameEn: 'hololive Summer',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3023',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-030_P.png',
@@ -2271,7 +2271,7 @@ export const cards = {
 			name: '水遊び',
 			nameEn: 'Water Play',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3024',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-031_P.png',
@@ -2294,7 +2294,7 @@ export const cards = {
 			name: 'STAR STAR☆T',
 			nameEn: 'STAR STAR☆T',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3025',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-032_P.png',
@@ -2317,7 +2317,7 @@ export const cards = {
 			name: 'ビーチボール',
 			nameEn: 'Beach Ball',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3026',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-033_P.png',
@@ -2340,7 +2340,7 @@ export const cards = {
 			name: 'なんでも爆解！',
 			nameEn: 'Anything Explodes!',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3027',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hEB01-034_P.png',
@@ -2569,7 +2569,7 @@ export const cards = {
 			name: '春先のどか',
 			nameEn: 'Harusaki Nodoka',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=185',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-016_P.png',
@@ -2597,7 +2597,7 @@ export const cards = {
 			name: '春先のどか',
 			nameEn: 'Harusaki Nodoka',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=829',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-016_P_02.png',
@@ -2625,7 +2625,7 @@ export const cards = {
 			name: 'サブパソコン',
 			nameEn: 'Sub PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=506',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-018_P.png',
@@ -2751,7 +2751,7 @@ export const cards = {
 			name: 'いろはにほへっと あやふぶみ',
 			nameEn: 'Irohanihohetto AyaFubuMi',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=803',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-012_P.png',
@@ -2779,7 +2779,7 @@ export const cards = {
 			name: 'ぽよ余',
 			nameEn: 'Poyoyo',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=1727',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD02-014_P.png',
@@ -2916,7 +2916,7 @@ export const cards = {
 			name: 'おかにゃん',
 			nameEn: 'Oka-nyan',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=1410',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD03-013_P.png',
@@ -3124,7 +3124,7 @@ export const cards = {
 			name: 'ﾁｬｷ丸',
 			nameEn: 'Chakimaru',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=1728',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD06-011_P.png',
@@ -3182,7 +3182,7 @@ export const cards = {
 			name: '不知火建設',
 			nameEn: 'Shiranui Construction',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=860',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD07-014_P.png',
@@ -3656,7 +3656,7 @@ export const cards = {
 			name: 'WHAT’S UP!!!!! KEEEEEP GROWING!!!!!',
 			nameEn: 'WHAT’S UP!!!!! KEEEEEP GROWING!!!!!',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2694',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-011_P_01.png',
@@ -3684,7 +3684,7 @@ export const cards = {
 			name: 'FLOW GLOW',
 			nameEn: 'FLOW GLOW',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=1749',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD10-012_02_P.png',
@@ -4005,7 +4005,7 @@ export const cards = {
 			name: '脱獄を果たした共犯者たち',
 			nameEn: 'A Group of Criminals That Escaped from The Cell',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2695',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD12-015_P_01.png',
@@ -4294,7 +4294,7 @@ export const cards = {
 			name: 'ステラ',
 			nameEn: 'Stella',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2696',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD17-010_P_01.png',
@@ -4376,7 +4376,7 @@ export const cards = {
 			name: 'ふつうのパソコン',
 			nameEn: 'Regular PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=184',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_P.png',
@@ -4404,7 +4404,7 @@ export const cards = {
 			name: 'ふつうのパソコン',
 			nameEn: 'Regular PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2686',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_P_02.png',
@@ -4432,7 +4432,7 @@ export const cards = {
 			name: 'ふつうのパソコン',
 			nameEn: 'Regular PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2687',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_P_03.png',
@@ -4460,7 +4460,7 @@ export const cards = {
 			name: 'ふつうのパソコン',
 			nameEn: 'Regular PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2688',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_P_04.png',
@@ -4488,7 +4488,7 @@ export const cards = {
 			name: 'ふつうのパソコン',
 			nameEn: 'Regular PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2689',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_P_05.png',
@@ -4516,7 +4516,7 @@ export const cards = {
 			name: 'ふつうのパソコン',
 			nameEn: 'Regular PC',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2690',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_P_06.png',
@@ -4573,7 +4573,7 @@ export const cards = {
 			name: 'フレンドリーパソコン(パラレル)',
 			nameEn: 'Friendly PC (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=1455',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP05-074_P.png',
@@ -4601,7 +4601,7 @@ export const cards = {
 			name: 'フレンドリーパソコン(パラレル)',
 			nameEn: 'Friendly PC (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2693',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP05-074_P_02.png',
@@ -4629,7 +4629,7 @@ export const cards = {
 			name: 'フレンドリーパソコン(パラレル)',
 			nameEn: 'Friendly PC (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3014',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP05-074_P_03.png',
@@ -4657,7 +4657,7 @@ export const cards = {
 			name: 'フレンドリーパソコン(パラレル)',
 			nameEn: 'Friendly PC (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3017',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP05-074_P_04.png',
@@ -5636,7 +5636,7 @@ export const cards = {
 			name: '大空警察',
 			nameEn: 'Oozora Police',
 			talents: ['subaru'],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2991',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP09-094_P.png',
@@ -5664,7 +5664,7 @@ export const cards = {
 			name: '大空警察',
 			nameEn: 'Oozora Police',
 			talents: ['subaru'],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2992',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP09-094_P_02.png',
@@ -5692,7 +5692,7 @@ export const cards = {
 			name: 'BIG3(パラレル)',
 			nameEn: 'BIG3 (Parallel)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2846',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP09-105_P.png',
@@ -5720,7 +5720,7 @@ export const cards = {
 			name: '雪夜月',
 			nameEn: 'Yukiyozuki',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3078',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP09-110_P.png',
@@ -5816,7 +5816,7 @@ export const cards = {
 			name: 'マネちゃん(パラレル/hBP04)',
 			nameEn: 'Mane-chan (Parallel/hBP04)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=505',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-017_P.png',
@@ -5989,7 +5989,7 @@ export const cards = {
 			name: 'holoAN(パラレル/hBP08)',
 			nameEn: 'holoAN (Parallel/hBP08)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2202',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-010_P.png',
@@ -6014,7 +6014,7 @@ export const cards = {
 			name: 'holoAN(パラレル/hBP08)',
 			nameEn: 'holoAN (Parallel/hBP08)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2470',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-010_P_02.png',
@@ -6039,7 +6039,7 @@ export const cards = {
 			name: 'holoAN(パラレル/hBP08)',
 			nameEn: 'holoAN (Parallel/hBP08)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2683',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-010_P_03.png',
@@ -6064,7 +6064,7 @@ export const cards = {
 			name: 'holoAN(パラレル/hBP08)',
 			nameEn: 'holoAN (Parallel/hBP08)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=3079',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD14-010_P_04.png',

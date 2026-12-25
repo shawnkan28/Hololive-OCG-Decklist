@@ -1,19 +1,30 @@
 <script lang="ts">
 	import Card from '$lib/components/Card.svelte';
-	import type { Card as CardData, OwnedCard } from '$lib/types';
+	import type { Card as CardData, DisplayCard } from '$lib/types';
 
-	let { owned, cards, callback }: { owned: OwnedCard[], cards: CardData[]; callback?: (card: CardData) => void } = $props();
+	let {
+		owned,
+		cards,
+		callback
+	}: { owned?: DisplayCard[]; cards: DisplayCard[]; callback?: (card: CardData) => void } =
+		$props();
 </script>
 
 <div class="cards-list">
-	{#each cards as card (card.rarity + ' ' + card.nameEn + ' ' + card.number)}
+	{#each cards as card (card.printing_id)}
 		<Card
-			isOwned={owned.filter(o => o.id === `${card.number.toLowerCase()}-${card.rarity.toLowerCase()}-${card.set.toLowerCase()}-${card.nameEn.toLowerCase().includes("post-errata") ? "v2" : "v1"}`).length > 0}
+			// isOwned={owned.filter(o => o.id === `${card.number.toLowerCase()}-${card.rarity.toLowerCase()}-${card.set.toLowerCase()}-${card.nameEn.toLowerCase().includes("post-errata") ? "v2" : "v1"}`).length > 0}
+			isOwned={false}
 			data={card}
 			callback={() => {
 				if (callback) {
-					card['owned'] = owned.filter(o => o.id === `${card.number.toLowerCase()}-${card.rarity.toLowerCase()}-${card.set.toLowerCase()}-${card.nameEn.toLowerCase().includes("post-errata") ? "v2" : "v1"}`).length > 0; 
-					callback(card);
+					// card['owned'] =
+					// 	owned.filter(
+					// 		(o) =>
+					// 			o.id ===
+					// 			`${card.number.toLowerCase()}-${card.rarity.toLowerCase()}-${card.set.toLowerCase()}-${card.nameEn.toLowerCase().includes('post-errata') ? 'v2' : 'v1'}`
+					// 	).length > 0;
+					// callback(card);
 				}
 			}}
 		/>

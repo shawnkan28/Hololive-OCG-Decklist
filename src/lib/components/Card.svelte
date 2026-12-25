@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { colorToHex, lookupSet } from '$lib/format';
-	import type { Card } from '$lib/types';
+	import type { DisplayCard } from '$lib/types';
 
 	// -----------------------------------------------------------------------------------------
 	// PROPERTIES / LOCAL STATES
 	// -----------------------------------------------------------------------------------------
-	let { isOwned, data, callback }: { isOwned: boolean, data: Card; callback?: () => void } = $props();
+	let { isOwned, data, callback }: { isOwned: boolean, data: DisplayCard; callback?: () => void } = $props();
 
-	const hexColor = $derived(colorToHex(data.colors));
+	const hexColor = $derived(colorToHex(data.color_id));
 	const styleStr = $derived(
 		hexColor
 			.map((c, i) => {
@@ -16,26 +16,26 @@
 			.join(' ')
 	);
 	const wrapperClass = $derived(
-		data.colors.length > 1 ? 'dual' : data.colors.length === 0 ? '' : 'tinted'
+		data.color_id.length > 1 ? 'dual' : data.color_id.length === 0 ? '' : 'tinted'
 	);
-	const setStyle = $derived(`--color: ${lookupSet(data.set)};`);
+	const setStyle = $derived(`--color: ${lookupSet(data.set_label)};`);
 
 	function clicked() {
 		if (callback) callback();
-		else window.location.href = data.url;
+		else window.location.href = data.ref_url;
 	}
 </script>
 
 <button style={styleStr} class={`card ${wrapperClass}`} onclick={clicked}>
 	<div class="img-wrapper">
-		<img src={data.image} alt={data.number} />
+		<img src={data.art_url} alt={data.card_number} />
 		{#if isOwned}
 			<span class="owned tag active"><div>OWNED</div></span>
 		{/if}
 	</div>
 	<div class="card-details">
-		<div class="card-name">{data.nameEn}</div>
-		<div class="set" style={setStyle}><span>{data.number}</span></div>
+		<div class="card-name">{data.name_en}</div>
+		<div class="set" style={setStyle}><span>{data.card_number}</span></div>
 	</div>
 </button>
 

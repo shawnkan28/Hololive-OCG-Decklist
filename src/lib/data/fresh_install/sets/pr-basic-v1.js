@@ -250,7 +250,7 @@ export const cards = {
 			name: 'ふつうのパソコン(パラレル/ベーシックPRパック vol.1)',
 			nameEn: 'Regular PC (Parallel/Basic PR Pack vol.1)',
 			talents: [],
-			colors: [],
+			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10017',
 			image: 'https://card.yuyu-tei.jp/hocg/100_140/promo-hbp10/10017.jpg',
 			cardType: 'support',
