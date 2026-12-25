@@ -1,0 +1,260 @@
+import type { Database } from 'better-sqlite3';
+import {
+	types,
+	sub_types,
+	colors,
+	rarities,
+	talents,
+	effect_types
+} from '$lib/data/fresh_install/categories';
+
+// Files from the fresh_install files that has all the set details
+const ALL_FILES = import.meta.glob('$lib/data/fresh_install/sets/*.js', {
+	eager: true,
+	import: 'cards'
+});
+
+type TableSchema = {
+	create?: string;
+	insert?: string;
+	values?: readonly object[];
+	index?: string;
+};
+
+export type SQLCard = {
+	set: string;
+	setLabel: string;
+	rarity: string;
+	number: string;
+	name: string;
+	nameEn: string;
+	talents: string[];
+	colors: string[];
+	url: string;
+	cardType: string;
+	image: string;
+};
+export type SetFile = { set: { code: string }; cards: SQLCard[] };
+
+const SCHEMA: Record<string, TableSchema> = {
+	types: {
+		create: `
+			CREATE TABLE types (
+				id TEXT PRIMARY KEY
+			);
+		`,
+		insert: `INSERT INTO types (id) VALUES (@id)`,
+		values: types
+	},
+	sub_types: {
+		create: `
+			CREATE TABLE sub_types (
+				id TEXT PRIMARY KEY
+			);
+		`,
+		insert: `INSERT INTO sub_types (id) VALUES (@id)`,
+		values: sub_types
+	},
+	colors: {
+		create: `
+			CREATE TABLE colors (
+				id TEXT PRIMARY KEY
+			);
+		`,
+		insert: `INSERT INTO colors (id) VALUES (@id)`,
+		values: colors
+	},
+	talents: {
+		create: `
+			CREATE TABLE talents (
+				id TEXT PRIMARY KEY,
+				name TEXT NOT NULL,
+				unit TEXT NOT NULL
+			);
+		`,
+		insert: `INSERT INTO talents (id, name, unit) VALUES (@id, @name, @unit)`,
+		values: talents
+	},
+	rarities: {
+		create: `
+			CREATE TABLE rarities (
+				id TEXT PRIMARY KEY,
+				label TEXT NOT NULL,
+				sort_order INTEGER NOT NULL DEFAULT 1
+			);
+		`,
+		insert: `INSERT INTO rarities (id, label, sort_order) VALUES (@id, @label, @sort_order)`,
+		values: rarities
+	},
+	sets: {
+		create: `
+			CREATE TABLE sets (
+				id TEXT PRIMARY KEY,
+				label TEXT,
+				name_jp TEXT,
+				name_en TEXT,
+				color TEXT
+			);
+		`,
+		insert: `INSERT INTO sets (id, label, name_jp, name_en, color) VALUES (@code, @label, @name, @nameEn, @color)`
+	},
+	effect_types: {
+		create: `
+			CREATE TABLE effect_types (
+				id TEXT PRIMARY KEY,
+				label TEXT NOT NULL,
+				card_type_id TEXT NOT NULL,
+				FOREIGN KEY (card_type_id) REFERENCES types(id) ON DELETE RESTRICT
+			);
+		`,
+		insert: `INSERT INTO effect_types (id, label, card_type_id) VALUES (@id, @label, @card_type_id)`,
+		values: effect_types
+	},
+	cards: {
+		create: `
+			CREATE TABLE cards (
+				id TEXT PRIMARY KEY,
+				card_number TEXT NOT NULL,
+				name_en TEXT NOT NULL,
+				name_jp TEXT,
+				type_id TEXT NOT NULL,
+				sub_type_id TEXT,
+				FOREIGN KEY (type_id) REFERENCES types(id) ON DELETE RESTRICT,
+				FOREIGN KEY (sub_type_id) REFERENCES sub_types(id) ON DELETE RESTRICT
+			);	
+		`,
+		insert: `
+			INSERT INTO cards (id, card_number, name_en, name_jp, type_id, sub_type_id) 
+			VALUES (@id, @number, @nameEn, @name, @cardType, @cardSubType)
+		`
+	},
+	card_talents: {
+		create: `
+			CREATE TABLE card_talents (
+				card_id TEXT NOT NULL,
+				talent_id TEXT NOT NULL,
+				PRIMARY KEY (card_id, talent_id),
+				FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+				FOREIGN KEY (talent_id) REFERENCES talents(id) ON DELETE RESTRICT
+			);
+		`,
+		insert: `INSERT INTO card_talents (card_id, talent_id) VALUES (@card_id, @a_id)`
+	},
+	card_colors: {
+		create: `
+			CREATE TABLE card_colors (
+				card_id TEXT NOT NULL,
+				color_id TEXT NOT NULL,
+				PRIMARY KEY (card_id, color_id),
+				FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+				FOREIGN KEY (color_id) REFERENCES colors(id) ON DELETE RESTRICT
+			);
+		`,
+		insert: `INSERT INTO card_colors (card_id, color_id) VALUES (@card_id, @a_id)`
+	}
+};
+
+export type TableName = keyof typeof SCHEMA;
+export type DB = Database;
+export const TABLENAMES: TableName[] = Object.entries(SCHEMA).map(([name]) => name as TableName);
+
+export const tableExists = (name: string, db: DB) => {
+	return (
+		(
+			db
+				.prepare(
+					"SELECT EXISTS (SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?) AS e"
+				)
+				.get(name) as { e: 0 | 1 }
+		).e === 1
+	);
+};
+
+const indexExists = (name: string, db: DB) => {
+	return (
+		db
+			.prepare("SELECT EXISTS (SELECT 1 FROM sqlite_master WHERE type = 'index' and name = ?)")
+			.pluck()
+			.get(name) === 1
+	);
+};
+
+export function createTable(t: TableName, db: DB) {
+	const query = SCHEMA[t].create;
+	if (!query) {
+		console.log(
+			`\tTable Name: ${t}, table schema not defined. Please go to table.ts to update the schema.`
+		);
+		return;
+	}
+	db.exec(query);
+}
+
+export function isEmpty(t: TableName, db: DB) {
+	return db.prepare(`SELECT NOT EXISTS (SELECT 1 FROM ${t})`).pluck().get() === 1;
+}
+
+export function insert(t: TableName, db: DB, d?: object[]) {
+	const insertStmt = SCHEMA[t]['insert'] ?? undefined;
+	if (!insertStmt) {
+		console.error(`\tTable Name: ${t}, No Insert Statement found. Failed to insert.`);
+		return;
+	}
+
+	const data = SCHEMA[t]['values'] ?? d ?? [];
+	if (data.length === 0) {
+		console.error(
+			`\tTable Name: ${t}, No values found in Schema and no data provided into function. Failed to insert.`
+		);
+		return;
+	}
+
+	console.log(`\tTable Name: ${t}, Table Empty. Inserting Table Data ...`);
+	const query = db.prepare(insertStmt);
+	data.forEach((r) => {
+		try {
+			// Instructions to add the row to the database, the mapped value from the
+			// data to the query is through the @ mapping.
+			// Make sure that the json dataset also has the same key name
+			query.run(r);
+		} catch (e) {
+			console.error(`\tTable Name: ${t}, Insert Failed: `, query, r);
+			throw e;
+		}
+	});
+}
+
+export function createIndexing(t: TableName, db: DB) {
+	const query = SCHEMA[t].index;
+
+	if (query && !indexExists(t, db)) {
+		console.log(`\tTable Name: ${t}, Index created: ${query}`);
+		db.exec(query);
+		db.pragma(`index_list(${t})`);
+	}
+}
+
+export function getSetFiles(
+	type: 'name' | 'full_path' | 'content' = 'name',
+	searchSet: string = ''
+) {
+	if (type === 'name') {
+		return Object.entries(ALL_FILES).map((d) =>
+			d[0]
+				.split('/')
+				.pop()!
+				.replace(/\.[^.]+$/, '')
+		);
+	} else if (type === 'full_path') {
+		return Object.entries(ALL_FILES).map((d) => d[0]);
+	} else if (type === 'content') {
+		let data: SetFile[] = Object.entries(ALL_FILES).map((d) => d[1] as SetFile);
+		if (searchSet !== '') {
+			data = data.filter((d) => d.set.code?.includes(searchSet));
+		}
+		return data;
+	} else {
+		console.error(`type can either be 'name' or 'full_path'. selected type: ${type}`);
+		return [];
+	}
+}

@@ -2,16 +2,16 @@
 	import { tick } from 'svelte';
 	import Navbar from './Navbar.svelte';
 	import Sidebar from './Sidebar.svelte';
-	import { CARDS } from '$lib/data/card_data';
+	// import { CARDS } from '$lib/data/card_data';
 	import CardModal from './CardModal.svelte';
-	import type { Card as CardData, CardType, SortField, OwnedCard } from '$lib/types';
+	import type { Card as CardData, CardType, OwnedCard, SortField } from '$lib/types';
 	import { getIdentifier, search } from '$lib/format';
 	import Gallery from './Gallery.svelte';
 	import DisplayFilter from '$lib/components/DisplayFilter.svelte';
 
 	// INIT
 	const PAGE = 99;
-	let { data }: { data: { carddata: {ownedCards: OwnedCard[]} } } = $props();
+	let { data }: { data: { carddata: {cardList: OwnedCard [], ownedCards: OwnedCard []}} }  = $props();
 	const card_data = $derived(data.carddata);
 
 	// FILTER
@@ -25,11 +25,13 @@
 	let modalOpen = $state(false);
 
 	// States
-	let selectedCard: CardData | null = $state(null);
+	let selectedCard: OwnedCard | null = $state(null);
 	let navBarComponent = $state<ReturnType<typeof Navbar> | null>(null);
 
 	// Manage Card List
-	const cardList = $derived(search(CARDS, card_data['ownedCards'], { q, r, t, s, ct, sortBy }));
+	const cardList = $derived(
+		search(card_data['cardList'], card_data['ownedCards'], { q, r, t, s, ct, sortBy })
+	);
 	const cards = $derived(cardList.slice(0, cardLimit));
 	const hasMore = $derived(cardLimit < cardList.length);
 
@@ -95,7 +97,7 @@
 	<Sidebar bind:rarity={r} bind:talents={t} bind:setNum={s} />
 	<div class="scroll-section">
 		<DisplayFilter
-			total={CARDS.length}
+			total={card_data.cardList.length}
 			bind:rarity={r}
 			numFiltered={cardList.length}
 			bind:search={q}

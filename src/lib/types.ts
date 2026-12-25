@@ -1,7 +1,8 @@
-export type OwnedCard = {
+export type OwnedCard = Card & {
 	id: string;
 	qty?: number;
 	location?: string;
+	owned?: boolean;
 };
 
 export type CardSkill = {
@@ -14,41 +15,51 @@ export type CardArt = {
 };
 
 export type Card = {
-	set: string;
-	setLabel: string;
+	id: number;
+	set_id: string;
 	rarity: string;
-	number: string;
-	name: string;
-	nameEn: string;
-	talents: string[];
-	colors: string[];
-	price: string;
-	marketprice: { date: string; price: number; src: string }[];
-	stock: string;
-	stockCount: number | null;
-	inStock: boolean;
-	url: string;
-	image: string;
-	cardType?: string;
-	tags?: string[];
-	life?: number;
-	hp?: number;
-	bloomLevel?: string;
-	batonPass?: string[];
-	stageSkill?: CardSkill;
-	oshiSkill?: CardSkill;
-	spOshiSkill?: CardSkill;
-	arts?: CardArt[];
-	abilityText?: string;
-	extra?: string;
-	officialId?: number;
-	officialName?: string;
-	officialImage?: string;
-	illustrator?: string;
-	addedDate?: Date;
-	owned?: boolean;
-	location?: string;
-	qty?: number;
+	card_number: string;
+	name_jp: string;
+	name_en: string;
+	url_yyt: string;
+	url_img: string;
+	card_type: string;
+	official_name?: string;
+	// set: string;
+	// setLabel: string;
+	// rarity: string;
+	// number: string;
+	// name: string;
+	// nameEn: string;
+	// talents: string[];
+	// colors: string[];
+	// price: string;
+	// marketprice: { date: string; price: number; src: string }[];
+	// stock: string;
+	// stockCount: number | null;
+	// inStock: boolean;
+	// url: string;
+	// image: string;
+	// cardType?: string;
+	// tags?: string[];
+	// life?: number;
+	// hp?: number;
+	// bloomLevel?: string;
+	// batonPass?: string[];
+	// stageSkill?: CardSkill;
+	// oshiSkill?: CardSkill;
+	// spOshiSkill?: CardSkill;
+	// arts?: CardArt[];
+	// abilityText?: string;
+	// extra?: string;
+	// officialId?: number;
+	// officialName?: string;
+	// officialImage?: string;
+	// illustrator?: string;
+	// addedDate?: Date;
+	// owned?: boolean;
+	// location?: string;
+	// qty?: number;
 };
 
 export type SetInfo = {

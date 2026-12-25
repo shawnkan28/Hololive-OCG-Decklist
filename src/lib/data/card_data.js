@@ -72,6 +72,14 @@ export const SETS = [
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp09'
 	},
 	{
+		code: 'hbp10',
+		label: 'hBP10',
+		name: 'グローリー・エコー',
+		nameEn: 'Glory Echo',
+		color: '#e11d48',
+		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp10'
+	},
+	{
 		code: 'hsd01',
 		label: 'hSD01',
 		name: 'ときのそら＆AZKi',
@@ -368,7 +376,11 @@ export const TALENTS = [
 	{ id: 'chisato', en: 'Wado Chisato', jp: '輪堂千速' },
 	{ id: 'amelia', en: 'Watson Amelia', jp: 'ワトソン・アメリア' },
 	{ id: 'lamy', en: 'Yukihana Lamy', jp: '雪花ラミィ' },
-	{ id: 'choco', en: 'Yuzuki Choco', jp: '癒月ちょこ' }
+	{ id: 'choco', en: 'Yuzuki Choco', jp: '癒月ちょこ' },
+	{ id: 'niko', en: 'Koganei Niko', jp: '虎金妃笑虎' },
+	{ id: 'kyoko', en: 'Hyakuto Kyoko', jp: '百灯キョーコ' },
+	{ id: 'mela', en: 'Achichi Mela', jp: '熱千めら' },
+	{ id: 'tsuzuri', en: 'Suzuna Tsuzuri', jp: '鈴鳴つづり' }
 ];
 
 export const CARDS = [

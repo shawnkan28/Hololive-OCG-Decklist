@@ -1,26 +1,32 @@
 import type { PageServerLoad, Actions } from './$types';
-// import type { OwnedCard } from '$lib/types';
+import type { OwnedCard } from '$lib/types';
 // import path from 'node:path';
 // import fs from 'node:fs/promises';
-import db from '$lib/server/db';
+// import db from '$lib/server/db';
 
 // const filePath = path.resolve('data/app.json');
 
-export const load: PageServerLoad = async () => {
-	const d = db.prepare('select * from cards').all();
+type OUTJSON = {
+	cardList: OwnedCard [];
+	ownedCards: OwnedCard[];
+}
 
-	const emptyJson = { ownedCards: [] };
+export const load: PageServerLoad = async () => {
+	// const d = db.prepare<[], OwnedCard>('select * from cards LEFT JOIN card_colors ON cards.id').all();
+	const d = [];
+	const outJSON:OUTJSON = { cardList: [], ownedCards: [] };
 	try {
 		// Empty File
 		if (d.length === 0) {
 			console.warn(`Datasource SQLite is empty.`);
-			return { carddata: emptyJson };
+			return { carddata: outJSON };
 		} else {
-			return { carddata: { ownedCards: d }, users: [] };
+			outJSON['cardList'] = d;
+			return { carddata: outJSON };
 		}
 	} catch (err) {
 		console.error(err);
-		return { carddata: emptyJson };
+		return { carddata: outJSON };
 	}
 };
 

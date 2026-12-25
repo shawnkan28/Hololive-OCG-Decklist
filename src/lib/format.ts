@@ -50,7 +50,7 @@ export function withCommas(value: number | string): string {
 }
 
 export function search(
-	list: Card[],
+	list: OwnedCard[],
 	ownedList: OwnedCard[],
 	options: {
 		ct: CardType;
@@ -66,7 +66,7 @@ export function search(
 		identifier?: string;
 	}
 
-	const searchCol = options.searchCol ?? ['number', 'nameEn', 'rarity'];
+	const searchCol = options.searchCol ?? ['card_number', 'name_en', 'rarity'];
 	const sortBy = options.sortBy ?? 'number';
 
 	const q = options.q?.toLowerCase() ?? '';
@@ -76,7 +76,7 @@ export function search(
 	);
 	filtered = filtered.map((c) => ({
 		...c,
-		identifier: `${c.number.toLowerCase()}-${c.rarity.toLowerCase()}-${c.set.toLowerCase()}-${c.nameEn.toLowerCase().includes('post-errata') ? 'v2' : 'v1'}`
+		identifier: `${c['card_number'].toLowerCase()}-${c.rarity.toLowerCase()}-${c['set_id'].toLowerCase()}-${c['name_en'].toLowerCase().includes('post-errata') ? 'v2' : 'v1'}`
 	}));
 	// Card Type
 	if (options.ct !== 'all cards') {

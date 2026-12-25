@@ -73,6 +73,14 @@
 			"url": "https://yuyu-tei.jp/sell/hocg/s/hbp09"
 		},
 		{
+			"code": "hbp10",
+			"label": "hBP10",
+			"name": "グローリー・エコー",
+			"nameEn": "Glory Echo",
+			"color": "#e11d48",
+			"url": "https://yuyu-tei.jp/sell/hocg/s/hbp10"
+		},
+		{
 			"code": "hsd01",
 			"label": "hSD01",
 			"name": "ときのそら＆AZKi",
@@ -233,10 +241,362 @@
 			"url": "https://yuyu-tei.jp/sell/hocg/s/special/7/"
 		},
 		{
+			"code": "hbd24",
+			"label": "hBD24",
+			"name": "ホロライブ Birthday 24",
+			"nameEn": "Hololive Birthday 24",
+			"color": "#f472b6",
+			"url": "https://yuyu-tei.jp/sell/hocg/s/promo-hbd20"
+		},
+		{
 			"code": "P",
 			"label": "Promotional cards",
 			"name": "Promotional cards",
 			"nameEn": "Promotional cards",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-vjump",
+			"label": "Promotional cards",
+			"name": "Vジャンプ",
+			"nameEn": "V Jump",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-1st-anniv-celebration",
+			"label": "Promotional cards",
+			"name": "1st Anniversary Celebration Set",
+			"nameEn": "1st Anniversary Celebration Set",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-entry-v1",
+			"label": "Promotional cards",
+			"name": "エントリーPRパック vol.1",
+			"nameEn": "Entry PR Pack vol.1",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v2",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.2",
+			"nameEn": "Basic PR Pack vol.2",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-album2-limited",
+			"label": "Promotional cards",
+			"name": "2ndアルバム数量限定版",
+			"nameEn": "2nd Album Limited Edition",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-super-v3",
+			"label": "Promotional cards",
+			"name": "スーパーPRパック vol.3",
+			"nameEn": "Super PR Pack vol.3",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v1",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.1",
+			"nameEn": "Basic PR Pack vol.1",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-entry-v2",
+			"label": "Promotional cards",
+			"name": "エントリーPRパック vol.2",
+			"nameEn": "Entry PR Pack vol.2",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-super-v1",
+			"label": "Promotional cards",
+			"name": "スーパーPRパック vol.1",
+			"nameEn": "Super PR Pack vol.1",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-holodri-v1",
+			"label": "Promotional cards",
+			"name": "ホロドリPRパック vol.1",
+			"nameEn": "Holodri PR Pack vol.1",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-entry-v3",
+			"label": "Promotional cards",
+			"name": "エントリーPRパック vol.3",
+			"nameEn": "Entry PR Pack vol.3",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-twin-wafers",
+			"label": "Promotional cards",
+			"name": "ツインウエハース",
+			"nameEn": "Twin Wafers",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v7",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.7",
+			"nameEn": "Basic PR Pack vol.7",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v8",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.8",
+			"nameEn": "Basic PR Pack vol.8",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-azki-new-ep",
+			"label": "Promotional cards",
+			"name": "AZKi New EP 完全生産限定コンプリート盤",
+			"nameEn": "AZKi New EP Complete Production Limited Complete Edition",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-bloom-cup",
+			"label": "Promotional cards",
+			"name": "ブルームカップ",
+			"nameEn": "Bloom Cup",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-vjump-2024-11",
+			"label": "Promotional cards",
+			"name": "Vジャンプ2024年11月",
+			"nameEn": "V Jump Nov 2024",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-bloom-cup-dx-top256",
+			"label": "Promotional cards",
+			"name": "ブルームカップDX TOP256",
+			"nameEn": "Bloom Cup DX TOP256",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-wgp2025-tokyo",
+			"label": "Promotional cards",
+			"name": "WGP2025 in 東京",
+			"nameEn": "WGP2025 in Tokyo",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v6",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.6",
+			"nameEn": "Basic PR Pack vol.6",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v4",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.4",
+			"nameEn": "Basic PR Pack vol.4",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v5",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.5",
+			"nameEn": "Basic PR Pack vol.5",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-album1-limited",
+			"label": "Promotional cards",
+			"name": "1stアルバム数量限定版",
+			"nameEn": "1st Album Limited Edition",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v3",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.3",
+			"nameEn": "Basic PR Pack vol.3",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-vjump-2025-02",
+			"label": "Promotional cards",
+			"name": "Vジャンプ2025年2月",
+			"nameEn": "V Jump Feb 2025",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-album2-first-press",
+			"label": "Promotional cards",
+			"name": "2ndアルバム初回生産版",
+			"nameEn": "2nd Album First Press Edition",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-disasterpiece",
+			"label": "Promotional cards",
+			"name": "DISASTERPIECE",
+			"nameEn": "DISASTERPIECE",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v9",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.9",
+			"nameEn": "Basic PR Pack vol.9",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-summer-2025",
+			"label": "Promotional cards",
+			"name": "サマーPRパック2025",
+			"nameEn": "Summer PR Pack 2025",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-vjump-2025-05",
+			"label": "Promotional cards",
+			"name": "Vジャンプ2025年5月",
+			"nameEn": "V Jump May 2025",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-album2-complete-limited",
+			"label": "Promotional cards",
+			"name": "2ndアルバム完全生産限定版",
+			"nameEn": "2nd Album Complete Production Limited Edition",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-8th-anniv-fireworks",
+			"label": "Promotional cards",
+			"name": "8th Anniversary Fireworks",
+			"nameEn": "8th Anniversary Fireworks",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-vjump-2025-08",
+			"label": "Promotional cards",
+			"name": "Vジャンプ2025年8月",
+			"nameEn": "V Jump Aug 2025",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-extremer-cup-area-qualifier",
+			"label": "Promotional cards",
+			"name": "エクストリーマーカップ エリア予選 参加賞",
+			"nameEn": "Extremer Cup Area Qualifier Participation Prize",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-yoshinoya",
+			"label": "Promotional cards",
+			"name": "吉野家コラボ",
+			"nameEn": "Yoshinoya Collaboration",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-1st-anniv-blooming",
+			"label": "Promotional cards",
+			"name": "1st Anniversary Blooming Memories",
+			"nameEn": "1st Anniversary Blooming Memories",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-card-game-fes-2026",
+			"label": "Promotional cards",
+			"name": "カードゲーム祭2026",
+			"nameEn": "Card Game Festival 2026",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v11",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.11",
+			"nameEn": "Basic PR Pack vol.11",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v10",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.10",
+			"nameEn": "Basic PR Pack vol.10",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-basic-v12",
+			"label": "Promotional cards",
+			"name": "ベーシックPRパック vol.12",
+			"nameEn": "Basic PR Pack vol.12",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-vjump-2026-05",
+			"label": "Promotional cards",
+			"name": "Vジャンプ2026年5月",
+			"nameEn": "V Jump May 2026",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-wgp25-26-fukuoka",
+			"label": "Promotional cards",
+			"name": "WGP25-26福岡",
+			"nameEn": "WGP25-26 Fukuoka",
+			"color": "#f59e0b",
+			"url": ""
+		},
+		{
+			"code": "pr-public-recording-year-end",
+			"label": "Promotional cards",
+			"name": "公開録音年末スペシャル",
+			"nameEn": "Public Recording Year-end Special",
 			"color": "#f59e0b",
 			"url": ""
 		},
@@ -346,6 +706,10 @@
 		{ "id": "chisato", "en": "Wado Chisato", "jp": "輪堂千速" },
 		{ "id": "amelia", "en": "Watson Amelia", "jp": "ワトソン・アメリア" },
 		{ "id": "lamy", "en": "Yukihana Lamy", "jp": "雪花ラミィ" },
-		{ "id": "choco", "en": "Yuzuki Choco", "jp": "癒月ちょこ" }
+		{ "id": "choco", "en": "Yuzuki Choco", "jp": "癒月ちょこ" },
+		{ "id": "niko", "en": "Koganei Niko", "jp": "虎金妃笑虎" },
+		{ "id": "kyoko", "en": "Hyakuto Kyoko", "jp": "百灯キョーコ" },
+		{ "id": "mela", "en": "Achichi Mela", "jp": "熱千めら" },
+		{ "id": "tsuzuri", "en": "Suzuna Tsuzuri", "jp": "鈴鳴つづり" }
 	]
 }

@@ -45,8 +45,8 @@ CREATE TABLE types (
 
 --- each card will have different combinations of types and sub_types
 CREATE TABLE sub_types (
---- id is the label of the subtype event | item | staff | tool | mascot | fan
-id TEXT PRIMARY KEY
+    --- id is the label of the subtype event | item | staff | tool | mascot | fan
+    id TEXT PRIMARY KEY
 );
 
 -- a card can have multiple colors and a color belongs to multiple cards
@@ -64,19 +64,33 @@ CREATE TABLE talents (
 
 --- Rarities for Cards e.g. SR / OSR / UR / OUR
 CREATE TABLE rarities (
-    id TEXT PRIMARY KEY
-    label TEXT NOT NULL
+    id TEXT PRIMARY KEY,
+    label TEXT NOT NULL,
+    sort_order INTEGER NOT NULL DEFAULT 1
 );
 
 --- one printing can be in multiple sets and a set can have multiple printings
 CREATE TABLE sets (
     id TEXT PRIMARY KEY,
-    label TEXT
+    label TEXT,
+    name_jp TEXT,
+    name_en TEXT,
+    color TEXT
+);
+
+--- There are cards with multiple effects so to differentiate which effect you are talking about, this type is used to determined it.
+CREATE TABLE effect_types (
+    --- oshi skill / sp oshi skill /stage skill / arts_1 / arts_2 /extra / ability
+    id TEXT PRIMARY KEY,
+    label TEXT NOT NULL,
+    --- effect type is restricted to the card type as well
+    card_type_id TEXT NOT NULL,
+    FOREIGN KEY (card_type_id) REFERENCES types(id) ON DELETE RESTRICT
 );
 
 ```
 
-### Linked Categories
+### Main Tables
 ```sql
 --- a single card can have multiple effects depending on the card type. a single effect can appear in multiple cards
 CREATE TABLE effects (
@@ -89,23 +103,12 @@ CREATE TABLE effects (
     FOREIGN KEY (effect_type_id) REFERENCES effect_types(id) ON DELETE RESTRICT
 );
 
---- There are cards with multiple effects so to differentiate which effect you are talking about, this type is used to determined it.
-CREATE TABLE effect_types (
-    --- oshi skill / sp oshi skill /stage skill / arts_1 / arts_2 /extra / ability
-    id TEXT PRIMARY KEY,
-    label TEXT NOT NULL,
-    --- effect type is restricted to the card type as well
-    card_type_id TEXT NOT NULL,
-    FOREIGN KEY (card_type_id) REFERENCES types(id) ON DELETE RESTRICT
-);
-```
-
-### Main Tables
-```sql
 --- A single card can have multiple printings. E.g. HBP02-003 (OSR) and HBP02-003 (OUR). They are the same card number but different rarity and printing.
 CREATE TABLE cards (
     --- id is  the card number
     id TEXT PRIMARY KEY,
+    --- id is all lower case, card number has upper and lower but its the same as the id.
+    card_number TEXT NOT NULL,
     --- english name is a must
     name_en TEXT NOT NULL,
     --- jp name is all jp characters
@@ -192,3 +195,4 @@ we need another table to identify which cards i already owned.
 When the server starts, the system will run ``hooks.server.ts`` first. ``hooks.server.ts`` will check if the database is empty. If it is empty, it will search for ``$lib/data/*`` for any json file to import. The system will process each set files and convert them to sql entries that is stored in ``/data`` folder.
 
 ## Import Process
+On a fresh install, the system will auto import the data from the folder ``$lib/data/fresh_install``
