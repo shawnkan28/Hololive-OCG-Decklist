@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hbp09',
+		id: 'hbp09',
 		label: 'hBP09',
-		name: 'ボリュームヴォルテックス',
-		nameEn: 'Volume Vortex',
+		category: 'booster',
+		name_en: 'Volume Vortex',
+		name_jp: 'ボリュームヴォルテックス',
 		color: '#14b8a6',
+		release_jp: '2026-09-19',
+		release_en: '2027-03-19',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp09'
 	},
 	cards: [

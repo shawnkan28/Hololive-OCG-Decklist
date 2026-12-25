@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd15',
+		id: 'hsd15',
 		label: 'hSD15',
-		name: '儒烏風亭らでん',
-		nameEn: 'Juufuutei Raden',
+		category: 'start_deck',
+		name_en: 'Live Start Deck: Juufuutei Raden',
+		name_jp: '儒烏風亭らでん',
 		color: '#4caf50',
+		release_jp: '2026-04-24',
+		release_en: '2026-10-23',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd15'
 	},
 	cards: [

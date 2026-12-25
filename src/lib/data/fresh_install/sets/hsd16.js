@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd16',
+		id: 'hsd16',
 		label: 'hSD16',
-		name: 'さくらみこ',
-		nameEn: 'Sakura Miko',
+		category: 'start_deck',
+		name_en: 'Live Start Deck: Sakura Miko',
+		name_jp: 'さくらみこ',
 		color: '#e23d3d',
+		release_jp: '2026-04-24',
+		release_en: '2026-10-23',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd16'
 	},
 	cards: [

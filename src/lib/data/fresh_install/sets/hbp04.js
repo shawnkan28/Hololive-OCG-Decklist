@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hbp04',
+		id: 'hbp04',
 		label: 'hBP04',
-		name: 'キュリアスユニバース',
-		nameEn: 'Curious Universe',
+		category: 'booster',
+		name_en: 'Curious Universe',
+		name_jp: 'キュリアスユニバース',
 		color: '#06b6d4',
+		release_jp: '2025-06-20',
+		release_en: '2026-02-20',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp04'
 	},
 	cards: [

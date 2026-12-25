@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd19',
+		id: 'hsd19',
 		label: 'hSD19',
-		name: '大空スバル',
-		nameEn: 'Oozora Subaru',
+		category: 'start_deck',
+		name_en: 'Live Start Deck: Oozora Subaru',
+		name_jp: '大空スバル',
 		color: '#f2c037',
+		release_jp: '2026-04-24',
+		release_en: '2026-10-23',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd19'
 	},
 	cards: [

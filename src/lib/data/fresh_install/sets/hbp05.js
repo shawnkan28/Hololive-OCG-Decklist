@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hbp05',
+		id: 'hbp05',
 		label: 'hBP05',
-		name: 'エンチャントレガリア',
-		nameEn: 'Enchant Regalia',
+		category: 'booster',
+		name_en: 'Enchant Regalia',
+		name_jp: 'エンチャントレガリア',
 		color: '#7c5cff',
+		release_jp: '2025-09-19',
+		release_en: '2026-04-17',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp05'
 	},
 	cards: [

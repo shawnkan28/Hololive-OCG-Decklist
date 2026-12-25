@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd18',
+		id: 'hsd18',
 		label: 'hSD18',
-		name: '森カリオペ',
-		nameEn: 'Mori Calliope',
+		category: 'start_deck',
+		name_en: 'Live Start Deck: Mori Calliope',
+		name_jp: '森カリオペ',
 		color: '#9257c4',
+		release_jp: '2026-04-24',
+		release_en: '2026-10-23',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd18'
 	},
 	cards: [

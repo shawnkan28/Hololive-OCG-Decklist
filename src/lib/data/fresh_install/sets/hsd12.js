@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd12',
+		id: 'hsd12',
 		label: 'hSD12',
-		name: 'Advent',
-		nameEn: 'Advent',
+		category: 'start_deck',
+		name_en: 'Start Deck: Oshi Advent',
+		name_jp: 'Advent',
 		color: '#3c82d8',
+		release_jp: '2026-02-20',
+		release_en: '2026-07-24',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd12'
 	},
 	cards: [

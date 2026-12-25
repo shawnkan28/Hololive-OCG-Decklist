@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hbp08',
+		id: 'hbp08',
 		label: 'hBP08',
-		name: 'バウンサーバウンド',
-		nameEn: 'Bouncer Bound',
+		category: 'booster',
+		name_en: 'Bouncer Bound',
+		name_jp: 'バウンサーバウンド',
 		color: '#ff6b6b',
+		release_jp: '2026-06-19',
+		release_en: '2027-01-29',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp08'
 	},
 	cards: [

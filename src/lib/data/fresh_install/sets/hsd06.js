@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd06',
+		id: 'hsd06',
 		label: 'hSD06',
-		name: '風真いろは',
-		nameEn: 'Kazama Iroha',
+		category: 'start_deck',
+		name_en: 'Start Deck: Green Kazama Iroha',
+		name_jp: '風真いろは',
 		color: '#4caf50',
+		release_jp: '2025-02-28',
+		release_en: '2025-12-19',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd06'
 	},
 	cards: [

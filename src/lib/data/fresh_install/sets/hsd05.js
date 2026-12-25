@@ -1,13 +1,16 @@
-// Card list for set hSD05 (15 cards).
+// Card list for set hSD05 (16 cards).
 // Converted from src/lib/data/sets/hsd05.json
 
 export const cards = {
 	set: {
-		code: 'hsd05',
+		id: 'hsd05',
 		label: 'hSD05',
-		name: '轟はじめ',
-		nameEn: 'Todoki Hajime',
+		category: 'start_deck',
+		name_en: 'Start Deck: White Todoroki Hajime',
+		name_jp: '轟はじめ',
 		color: '#c9bc9c',
+		release_jp: '2025-02-28',
+		release_en: '2025-12-19',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd05'
 	},
 	cards: [
@@ -426,6 +429,24 @@ export const cards = {
 			officialName: 'Banpen',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-014_C.png',
 			illustrator: 'JinArt こばやかわやまと'
+		},
+		{
+			set: 'hsd05',
+			setLabel: 'hSD05',
+			rarity: 'C',
+			number: 'hY01-001',
+			isReprint: false,
+			isErrata: false,
+			name: '白エール',
+			nameEn: 'White Cheer',
+			talents: [],
+			colors: ['white'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10001',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY01-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

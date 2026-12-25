@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd09',
+		id: 'hsd09',
 		label: 'hSD09',
-		name: '宝鐘マリン',
-		nameEn: 'Houshou Marine',
+		category: 'start_deck',
+		name_en: 'Start Deck: Red Houshou Marine',
+		name_jp: '宝鐘マリン',
 		color: '#e23d3d',
+		release_jp: '2025-08-29',
+		release_en: null,
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd09'
 	},
 	cards: [

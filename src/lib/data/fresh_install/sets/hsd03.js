@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd03',
+		id: 'hsd03',
 		label: 'hSD03',
-		name: '猫又おかゆ',
-		nameEn: 'Nekomata Okayu',
+		category: 'start_deck',
+		name_en: 'Start Deck: Blue Nekomata Okayu',
+		name_jp: '猫又おかゆ',
 		color: '#3c82d8',
+		release_jp: '2024-12-20',
+		release_en: '2025-10-17',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd03'
 	},
 	cards: [

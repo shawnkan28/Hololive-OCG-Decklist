@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd11',
+		id: 'hsd11',
 		label: 'hSD11',
-		name: '虎金妃笑虎',
-		nameEn: 'Koganei Niko',
+		category: 'start_deck',
+		name_en: 'Start Deck: FLOW GLOW (Oshi Koganei Niko)',
+		name_jp: '虎金妃笑虎',
 		color: '#f2c037',
+		release_jp: '2025-11-21',
+		release_en: null,
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd11'
 	},
 	cards: [

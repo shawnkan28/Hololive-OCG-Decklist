@@ -1,13 +1,16 @@
-// Card list for set hSD14 (12 cards).
+// Card list for set hSD14 (13 cards).
 // Converted from src/lib/data/sets/hsd14.json
 
 export const cards = {
 	set: {
-		code: 'hsd14',
+		id: 'hsd14',
 		label: 'hSD14',
-		name: '白上フブキ',
-		nameEn: 'Shirakami Fubuki',
+		category: 'start_deck',
+		name_en: 'Live Start Deck: Shirakami Fubuki',
+		name_jp: '白上フブキ',
 		color: '#c9bc9c',
+		release_jp: '2026-04-24',
+		release_en: '2026-10-23',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd14'
 	},
 	cards: [
@@ -336,6 +339,24 @@ export const cards = {
 			officialName: 'ありよりのアリゲーター',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-011_C.png',
 			illustrator: 'イマフク'
+		},
+		{
+			set: 'hsd14',
+			setLabel: 'hSD14',
+			rarity: 'C',
+			number: 'hY01-001',
+			isReprint: false,
+			isErrata: false,
+			name: '白エール',
+			nameEn: 'White Cheer',
+			talents: [],
+			colors: ['white'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10001',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY01-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

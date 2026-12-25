@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd04',
+		id: 'hsd04',
 		label: 'hSD04',
-		name: '癒月ちょこ',
-		nameEn: 'Yuzuki Choco',
+		category: 'start_deck',
+		name_en: 'Start Deck: Purple Yuzuki Choco',
+		name_jp: '癒月ちょこ',
 		color: '#9257c4',
+		release_jp: '2024-12-20',
+		release_en: '2025-10-17',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd04'
 	},
 	cards: [

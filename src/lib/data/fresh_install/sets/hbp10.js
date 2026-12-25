@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hbp10',
+		id: 'hbp10',
 		label: 'hBP10',
-		name: 'グローリー・エコー',
-		nameEn: 'Glory Echo',
+		category: 'booster',
+		name_en: 'Glory Echo',
+		name_jp: 'グローリー・エコー',
 		color: '#e11d48',
+		release_jp: '2026-12-18',
+		release_en: null,
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp10'
 	},
 	cards: [

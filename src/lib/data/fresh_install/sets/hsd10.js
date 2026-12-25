@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd10',
+		id: 'hsd10',
 		label: 'hSD10',
-		name: '輪堂千速',
-		nameEn: 'Wado Chisato',
+		category: 'start_deck',
+		name_en: 'Start Deck: FLOW GLOW (Oshi Rindo Chihaya)',
+		name_jp: '輪堂千速',
 		color: '#4caf50',
+		release_jp: '2025-11-21',
+		release_en: null,
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd10'
 	},
 	cards: [

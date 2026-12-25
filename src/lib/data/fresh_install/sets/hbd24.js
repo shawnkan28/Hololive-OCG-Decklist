@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hbd24',
+		id: 'hbd24',
 		label: 'hBD24',
-		name: 'ホロライブ Birthday 24',
-		nameEn: 'Hololive Birthday 24',
+		category: 'other',
+		name_en: 'Hololive Birthday 24',
+		name_jp: 'ホロライブ Birthday 24',
 		color: '#f472b6',
+		release_jp: null,
+		release_en: null,
 		url: 'https://yuyu-tei.jp/sell/hocg/s/promo-hbd20'
 	},
 	cards: [

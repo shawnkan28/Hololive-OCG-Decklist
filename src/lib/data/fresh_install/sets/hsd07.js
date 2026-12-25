@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd07',
+		id: 'hsd07',
 		label: 'hSD07',
-		name: '不知火フレア',
-		nameEn: 'Shiranui Flare',
+		category: 'start_deck',
+		name_en: 'Start Deck: Yellow Shiranui Flare',
+		name_jp: '不知火フレア',
 		color: '#f2c037',
+		release_jp: '2025-02-28',
+		release_en: '2025-12-19',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd07'
 	},
 	cards: [

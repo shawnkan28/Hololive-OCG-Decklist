@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd17',
+		id: 'hsd17',
 		label: 'hSD17',
-		name: '星街すいせい',
-		nameEn: 'Hoshimachi Suisei',
+		category: 'start_deck',
+		name_en: 'Live Start Deck: Hoshimachi Suisei',
+		name_jp: '星街すいせい',
 		color: '#3c82d8',
+		release_jp: '2026-04-24',
+		release_en: '2026-10-23',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd17'
 	},
 	cards: [

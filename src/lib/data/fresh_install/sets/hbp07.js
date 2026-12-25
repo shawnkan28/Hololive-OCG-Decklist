@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hbp07',
+		id: 'hbp07',
 		label: 'hBP07',
-		name: 'ディーヴァフィーバー',
-		nameEn: 'Diva Fever',
+		category: 'booster',
+		name_en: 'Diva Fever',
+		name_jp: 'ディーヴァフィーバー',
 		color: '#f59e0b',
+		release_jp: '2026-03-13',
+		release_en: '2026-11-20',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp07'
 	},
 	cards: [

@@ -1,13 +1,16 @@
-// Card list for set hSD01 (21 cards).
+// Card list for set hSD01 (22 cards).
 // Converted from src/lib/data/sets/hsd01.json
 
 export const cards = {
 	set: {
-		code: 'hsd01',
+		id: 'hsd01',
 		label: 'hSD01',
-		name: 'ときのそら＆AZKi',
-		nameEn: 'Tokino Sora & AZKi',
+		category: 'start_deck',
+		name_en: 'Start Deck: Tokino Sora & AZKi',
+		name_jp: 'ときのそら＆AZKi',
 		color: '#c9bc9c',
+		release_jp: '2024-09-20',
+		release_en: '2025-07-11',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd01'
 	},
 	cards: [
@@ -598,6 +601,24 @@ export const cards = {
 			officialName: 'First Gravity',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-021_C.png',
 			illustrator: '© 2023 Victor Entertainment. © 2016 COVER Corp.'
+		},
+		{
+			set: 'hsd01',
+			setLabel: 'hSD01',
+			rarity: 'C',
+			number: 'hY01-001',
+			isReprint: false,
+			isErrata: false,
+			name: '白エール',
+			nameEn: 'White Cheer',
+			talents: [],
+			colors: ['white'],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10001',
+			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY01-001_C.png',
+			cardType: 'cheer',
+			cardSubType: null,
+			isLimited: false,
+			effects: []
 		}
 	]
 };

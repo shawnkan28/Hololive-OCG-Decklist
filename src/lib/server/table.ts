@@ -208,6 +208,25 @@ const SCHEMA: Record<string, TableSchema> = {
 			INSERT INTO printings (name_en, name_jp, art_url, ref_url, rarity_id, card_id)
 			VALUES (@name_en, @name_jp, @art_url, @ref_url, @rarity_id, @card_id)
 		`
+	},
+	printing_sets: {
+		create: `
+			CREATE TABLE printing_sets (
+				printing_id INTEGER NOT NULL,
+				set_id TEXT NOT NULL,
+				PRIMARY KEY (printing_id, set_id),
+				FOREIGN KEY (printing_id) REFERENCES printings(id) ON DELETE CASCADE,
+				FOREIGN KEY (set_id) REFERENCES sets(id) ON DELETE RESTRICT
+			);
+		`,
+		insert: `
+			INSERT INTO printing_sets (printing_id, set_id)
+			SELECT id, @set_id FROM printings 
+			WHERE name_en = @name_en 
+			AND art_url = @art_url
+			AND rarity_id = @rarity_id
+			AND card_id = @card_id
+		`
 	}
 };
 
@@ -292,7 +311,7 @@ export function createIndexing(t: TableName, db: DB) {
 }
 
 export function getSetFiles(
-	type: 'name' | 'full_path' | 'content' = 'name',
+	type: 'name' | 'full_path' | 'content' | 'all' = 'name',
 	searchSet: string = ''
 ) {
 	if (type === 'name') {
@@ -310,6 +329,8 @@ export function getSetFiles(
 			data = data.filter((d) => d.set.code?.includes(searchSet));
 		}
 		return data;
+	} else if (type === 'all') {
+		return Object.entries(ALL_FILES);
 	} else {
 		console.error(`type can either be 'name' or 'full_path'. selected type: ${type}`);
 		return [];

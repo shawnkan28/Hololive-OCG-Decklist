@@ -1,0 +1,37 @@
+// Card list for set Year-end Recording (1 cards).
+// Split out of promo.js
+
+export const cards = {
+	set: {
+		id: 'pr-public-recording-year-end',
+		label: 'Year-end Recording',
+		category: 'promo',
+		name_en: 'Public Recording Year-end Special',
+		name_jp: '公開収録 年末スペシャル',
+		color: '#f59e0b',
+		release_jp: null,
+		release_en: null,
+		url: null
+	},
+	cards: [
+		{
+			set: 'pr-public-recording-year-end',
+			setLabel: 'hPR',
+			rarity: 'P',
+			number: 'hPR-002',
+			isReprint: false,
+			isErrata: false,
+			name: 'ReGLOSS(パラレル/公開録音年末スペシャル)',
+			nameEn: 'ReGLOSS (Parallel/Public Recording Year-end Special)',
+			talents: [],
+			colors: [],
+			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-100/10003',
+			image: 'https://card.yuyu-tei.jp/hocg/100_140/promo-100/10003.jpg',
+			cardType: 'support',
+			cardSubType: 'event',
+			isLimited: true,
+			officialName: 'ReGLOSS',
+			effects: []
+		}
+	]
+};

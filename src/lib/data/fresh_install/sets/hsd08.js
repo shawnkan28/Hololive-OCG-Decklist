@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd08',
+		id: 'hsd08',
 		label: 'hSD08',
-		name: '天音かなた',
-		nameEn: 'Amane Kanata',
+		category: 'start_deck',
+		name_en: 'Start Deck: White Amane Kanata',
+		name_jp: '天音かなた',
 		color: '#c9bc9c',
+		release_jp: '2025-08-29',
+		release_en: null,
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd08'
 	},
 	cards: [

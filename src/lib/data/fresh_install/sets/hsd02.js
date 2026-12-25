@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd02',
+		id: 'hsd02',
 		label: 'hSD02',
-		name: '百鬼あやめ',
-		nameEn: 'Nakiri Ayame',
+		category: 'start_deck',
+		name_en: 'Start Deck: Red Nakiri Ayame',
+		name_jp: '百鬼あやめ',
 		color: '#e23d3d',
+		release_jp: '2024-12-20',
+		release_en: '2025-10-17',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd02'
 	},
 	cards: [

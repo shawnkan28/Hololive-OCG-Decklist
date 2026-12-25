@@ -27,7 +27,6 @@ export function importIfEmpty(db: DB) {
 function process(db: DB) {
 	console.log('Importing Data to Database ...');
 	importCategories(db);
-	// getMainTables();
 	console.log('Importing Database Completed.');
 }
 
@@ -52,6 +51,7 @@ function importCategories(db: DB) {
 				t === 'printings'
 			)
 				insert(t, db, mainData[t]);
+			else if (t === 'printing_sets') insert(t, db, mainData['printings']);
 			// Generic Import statement
 			else insert(t, db);
 		} else {
@@ -95,13 +95,14 @@ function getMainTables() {
 			effect_type_id: e.effect_type_id,
 			effect_text: e.effect_text
 		}));
-		const printingData: Printing[] = data.cards.map((d) => ({
+		const printingData: (Printing & { set_id: string })[] = data.cards.map((d) => ({
 			name_en: d.nameEn,
 			name_jp: d.name,
 			art_url: d.image,
 			ref_url: d.url,
 			rarity_id: d.rarity,
-			card_id: d.number.toLowerCase()
+			card_id: d.number.toLowerCase(),
+			set_id: d.set
 		}));
 
 		results = [...results, ...cards];

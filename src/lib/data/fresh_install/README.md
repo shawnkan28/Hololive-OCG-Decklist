@@ -1,0 +1,197 @@
+# fresh_install: seed data for the card database
+
+This folder holds the data that is imported into SQLite on a **fresh install** (an empty database).
+The server reads it once at startup, through `src/hooks.server.ts` → `src/lib/server/import.v2.ts`, and
+fills the tables defined in `src/lib/server/table.ts`. After that, the database is the source of truth.
+
+```
+fresh_install/
+├── README.md          ← this file
+├── categories.js      ← lookup values (types, colors, rarities, talents, …)
+└── sets/              ← one file per set, holding the set's details and every card printed in it
+    ├── hbp01.js … hbp10.js           main boosters
+    ├── heb01.js                      extra booster
+    ├── hsd01.js … hsd19.js           start decks / live start decks
+    ├── hys01.js                      Start Cheer Set (basic Cheer cards)
+    ├── hbd24.js                      Birthday 24
+    ├── hpr.js                        promo cards with hPR card numbers
+    └── pr-*.js                       one file per promo product (PR packs, magazines, events, …)
+```
+
+## Why the data is split this way
+
+A single card number does **not** identify a single physical card. The data has to handle all of the following:
+
+| Situation | Example |
+|---|---|
+| One card number, several rarities in the same set | hBP02-003 Houshou Marine: OSR, OUR (Parallel), SEC (Parallel/Signed) |
+| One card number, reprinted in other sets | hBP01-104 appears in hbp01, hsd14–hsd19 and pr-basic-v1 |
+| Reprints with new art | hBP02-084 Mikkorone 24: hBP04 reprint has a different illustration |
+| Errata (the effect text was changed) | hBP02-003 has Pre-errata and Post-errata listings |
+| Several talents, or none | hSD01-013 SorAZ = sora + azki; generic Support cards have none |
+| Several effects on one card | Oshi: Oshi Skill + SP Oshi Skill; holomem: up to 2 Arts + Extra |
+
+So the files keep one **row per printing per set**, and the import turns these rows into the
+normalized tables (`cards`, `printings`, `printing_sets`, `effects`, and the link tables).
+
+## categories.js
+
+Lookup values for the small reference tables. Each export is an array of objects whose keys match
+the table columns.
+
+| Export | Table | Values |
+|---|---|---|
+| `types` | `types` | `oshi`, `holomem`, `cheer`, `support` |
+| `sub_types` | `sub_types` | `event`, `item`, `staff`, `tool`, `mascot`, `fan`, `buzz` |
+| `colors` | `colors` | `white`, `green`, `red`, `blue`, `purple`, `yellow`, `colorless` |
+| `rarities` | `rarities` | `SEC` … `P`, with `label` and `sort_order` (1 = rarest) |
+| `talents` | `talents` | `{ id, name, unit }`, e.g. `{ id: 'pekora', name: 'Usada Pekora', unit: 'Gen 3' }` |
+| `effect_types` | `effect_types` | `oshi_skill`, `sp_oshi_skill`, `stage_skill` (oshi), `arts_1`, `arts_2`, `extra` (holomem), `ability` (support) |
+
+Every value used in the set files must exist here, or the foreign keys will reject the import.
+
+Sets are **not** listed here. Each set's details live in its own file (see below).
+
+## Set files (sets/*.js)
+
+Every file exports one object named `cards` with two keys:
+
+```js
+export const cards = {
+	set: { ... },     // the set itself, one row in the `sets` table
+	cards: [ ... ]    // every card printed in this set
+};
+```
+
+Load all of them with Vite's glob import:
+
+```ts
+const files = import.meta.glob('$lib/data/fresh_install/sets/*.js', { eager: true, import: 'cards' });
+```
+
+### The `set` object
+
+| Key | Type | Notes |
+|---|---|---|
+| `id` | string | Lowercase set code, used as the primary key. Matches the file name (`hbp01` → `hbp01.js`) |
+| `label` | string | Display code, e.g. `hBP01`, `hSD12`, `Basic PR vol.7` |
+| `category` | string | `booster`, `extra`, `start_deck`, `cheer`, `promo` or `other` |
+| `name_en` / `name_jp` | string | Product name |
+| `color` | string | Hex color for the UI |
+| `release_jp` / `release_en` | string \| null | ISO date `YYYY-MM-DD`. `null` = unknown or not released in that region |
+| `url` | string \| null | yuyu-tei set page, if there is one |
+
+### A card row
+
+Each row is **one printing as listed in this set**. Keys use camelCase.
+
+| Key | Type | Notes |
+|---|---|---|
+| `set` | string | The set this row belongs to. Always equal to the file's `set.id` |
+| `setLabel` | string | Display code of that set |
+| `number` | string | Card number, e.g. `hBP02-003`. **Not unique on its own** |
+| `rarity` | string | A `rarities.id` |
+| `name` / `nameEn` | string | Listing name. The part in brackets describes the printing, not the card (see below) |
+| `isReprint` | boolean | Scraped flag. Not reliable for finding reprints (see "Known data issues") |
+| `isErrata` | boolean | `true` only on **Post-errata** listings |
+| `cardType` | string | A `types.id` |
+| `cardSubType` | string \| null | A `sub_types.id`. Set for Support cards, and `buzz` for Buzz holomem |
+| `isLimited` | boolean | LIMITED Support card: only one LIMITED card can be used per turn |
+| `talents` | string[] | `talents.id` values. Can be empty or hold several |
+| `colors` | string[] | `colors.id` values |
+| `effects` | `{ type, text }[]` | All effects of the card. `type` is an `effect_types.id`. Empty for Cheer cards |
+| `url` | string | yuyu-tei listing for this printing |
+| `image` | string | Card image URL |
+| `life` | number | Oshi only |
+| `hp`, `bloomLevel`, `batonPass`, `tags` | | holomem only |
+| `officialId`, `officialName`, `officialImage`, `illustrator` | | From the official card list, when it could be matched |
+| `specialText` | string | On one card only. Not mapped to an effect type yet |
+
+Removed on purpose: shop price and stock fields (`price`, `stock`, `stockCount`, `inStock`,
+`marketprice`), and the separate effect fields (`oshiSkill`, `spOshiSkill`, `stageSkill`, `arts`,
+`extra`, `abilityText`), which are now all inside `effects`.
+
+#### Card name vs. printing name
+
+`nameEn: 'Mikkorone 24 (Parallel/hBP04)'` = card name `Mikkorone 24` + printing note `Parallel/hBP04`.
+Remove the bracket to get the card name. Across all rows of a card number the Japanese base name is
+always the same. The bracket text is useful as the printing's variant label (Parallel, Signed,
+Hot stamp, a promo pack's version).
+
+```ts
+const baseName = (s: string) => s.replace(/\s*[(（].*$/, '').trim();
+```
+
+#### Effects
+
+```js
+effects: [
+	{ type: 'oshi_skill',    text: '[holo Power：-2]Phoenix Tail[1/Turn]…' },
+	{ type: 'sp_oshi_skill', text: '[holo Power：-2]Rise from the ashes[1/Game]…' }
+]
+```
+
+The skill or Arts name is part of `text`, so there is no separate name field. A card has at most one
+effect of each `type`. A second Arts is `arts_2`, never another `arts_1`.
+
+## Conventions
+
+- **One file per set.** The file name is the set `id`. Every row in a file has `set` equal to that `id`.
+- **A card printed in several sets appears in each of those files.** For example, the basic White
+  Cheer `hY01-001 C` is a row in hys01, hbp01, hbp02, hbp03, hsd01, hsd05 and hsd14. Rows for the
+  same physical card share `number`, `rarity` and `image`. The import merges them into one
+  printing linked to several sets.
+- **IDs are lowercase** (`hbp01`, `hpr`, `pr-basic-v7`). Card numbers in the database are
+  lowercased too (`hbp02-003`).
+- **Card-level values are the same on every row of a card number.** `talents`, `colors`,
+  `cardType`, `cardSubType` and `isLimited` describe the card, not the printing. When you fix one
+  row, fix them all.
+- **Promo products get their own set**, named `pr-<product>`: `pr-basic-v1` … `pr-basic-v12`,
+  `pr-entry-v*`, `pr-super-v*`, `pr-holodri-v1`, `pr-vjump-*`, `pr-twin-wafers`, event prizes, and so
+  on. Cards with `hPR` numbers that have no known product are in `hpr`.
+- **Cheer cards:** basic Cheers (C) → `hys01` (Start Cheer Set), also copied into the boosters and
+  decks that include them. Cheer (S Spec) → `heb01`. SY Cheers → the booster they come from.
+  Cheer promos → `pr-start-deck-tournament`.
+
+## How the import uses this data
+
+| Table | Built from |
+|---|---|
+| `types`, `sub_types`, `colors`, `rarities`, `talents`, `effect_types` | `categories.js` |
+| `sets` | the `set` object of every file |
+| `cards` | one row per unique `number` (≈1,489) |
+| `card_talents`, `card_colors` | `talents` / `colors`, unique per (card, value) |
+| `effects`, `card_effects` | `effects`, unique per (type, text), linked to each card |
+| `printings` | rows merged by number + rarity + image (+ variant) |
+| `printing_sets` | **every** row, linking its printing to `set` |
+
+Insert in dependency order: lookup tables → `sets` → `cards` → `effects` / `printings` → link tables.
+
+## Adding or changing data
+
+- **New set:** add `sets/<id>.js` with a `set` object and its `cards`. The glob picks it up
+  automatically. Make sure every rarity, color, talent, type and effect type it uses exists in
+  `categories.js`.
+- **New talent, rarity, …:** add it to the matching export in `categories.js`.
+- **Re-importing:** the import only fills empty tables. Delete `data/data.sqlite` (plus `-wal` and
+  `-shm`) to import from scratch. Back up owned-card data first.
+
+## Known data issues
+
+These were found while cleaning the data and are not fixed yet:
+
+- **Missing effects:** some rows have `effects: []` even though the card has effects, mostly
+  parallel and promo printings that were not matched to the official card list. Cheer cards have
+  no effects by design.
+- **Errata text:** Pre-errata and Post-errata rows have **identical** effect text, so the old text
+  is not in the data. Some cards (e.g. hBP04-056, hBP06-039) only have a Pre-errata listing.
+- **Missing talents:** unit cards such as hBP05-040 miComet and hBP06-083 Lamduck have no talents.
+  Talents on Support cards (fans, mascots, events) are incomplete.
+- **`isReprint` is unreliable:** cards in a set other than their number's set are often still
+  `false`. Find reprints by checking whether a printing is linked to more than one set.
+- **Mixed languages:** some English fields are in Japanese (or one in Chinese), e.g. `specialText`
+  and some `officialName` values.
+- **Name typos:** "Todoki Hajime" should be "Todoroki Hajime" (hSD05 cards and the `hajime`
+  talent). hY03-011's English name leaves out Ichijou Ririka and its Japanese name contains `&amp;`.
+- **Guessed values:** some Japanese set names (promo packs, hYS01, the tournament set) and the set
+  placement of the Cheer (S) and Cheer promo cards were not confirmed from an official source.

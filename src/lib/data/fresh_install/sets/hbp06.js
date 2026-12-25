@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hbp06',
+		id: 'hbp06',
 		label: 'hBP06',
-		name: 'アヤカシヴァーミリオン',
-		nameEn: 'Ayakashi Vermillion',
+		category: 'booster',
+		name_en: 'Ayakashi Vermilion',
+		name_jp: 'アヤカシヴァーミリオン',
 		color: '#22c55e',
+		release_jp: '2025-12-19',
+		release_en: '2026-06-19',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hbp06'
 	},
 	cards: [

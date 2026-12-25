@@ -3,11 +3,14 @@
 
 export const cards = {
 	set: {
-		code: 'hsd13',
+		id: 'hsd13',
 		label: 'hSD13',
-		name: 'Justice',
-		nameEn: 'Justice',
+		category: 'start_deck',
+		name_en: 'Start Deck: Oshi Justice',
+		name_jp: 'Justice',
 		color: '#f2c037',
+		release_jp: '2026-02-20',
+		release_en: '2026-07-24',
 		url: 'https://yuyu-tei.jp/sell/hocg/s/hsd13'
 	},
 	cards: [
