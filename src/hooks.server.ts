@@ -1,4 +1,4 @@
-import type { ServerInit } from '@sveltejs/kit/hooks';
+import type { ServerInit } from '@sveltejs/kit';
 import { importIfEmpty } from '$lib/server/import';
 import db from '$lib/server/db';
 

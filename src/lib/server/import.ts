@@ -1,4 +1,4 @@
-import { dev } from '$app/env';
+import { dev } from '$app/environment';
 
 import type { DB, TableName, SetFile, SQLCard, Effects } from './table';
 import { isEmpty, insert, TABLENAMES, tableExists, getSetFiles } from './table';
