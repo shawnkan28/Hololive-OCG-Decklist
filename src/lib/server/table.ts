@@ -189,6 +189,25 @@ const SCHEMA: Record<string, TableSchema> = {
 			INSERT INTO card_effects (card_id, effect_id)
 			SELECT @card_id, id FROM effects WHERE effect_type_id = @effect_type_id AND effect_text = @effect_text
 		`
+	},
+	printings: {
+		create: `
+			CREATE TABLE printings (
+				id INTEGER PRIMARY KEY AUTOINCREMENT,
+				name_en TEXT NOT NULL,
+				name_jp TEXT NOT NULL,
+				art_url TEXT,
+				ref_url TEXT NOT NULL,
+				rarity_id TEXT NOT NULL,
+				card_id TEXT NOT NULL,
+				FOREIGN KEY (rarity_id) REFERENCES rarities(id) ON DELETE RESTRICT,
+				FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE RESTRICT
+			);
+		`,
+		insert: `
+			INSERT INTO printings (name_en, name_jp, art_url, ref_url, rarity_id, card_id)
+			VALUES (@name_en, @name_jp, @art_url, @ref_url, @rarity_id, @card_id)
+		`
 	}
 };
 

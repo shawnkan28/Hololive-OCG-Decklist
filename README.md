@@ -123,7 +123,8 @@ CREATE TABLE cards (
 CREATE TABLE printings (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     --- same card numbers might have differernt card names. Pre-errata and post-errata is an example.
-    name TEXT NOT NULL,
+    name_en TEXT NOT NULL,
+    name_jp TEXT NOT NULL,
     --- the url to the cover image or art of the card
     art_url TEXT,
     --- the URL of the card, can be yyt url or can be official website url

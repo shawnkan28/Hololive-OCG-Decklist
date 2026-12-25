@@ -5,6 +5,14 @@ import { isEmpty, insert, TABLENAMES, tableExists, getSetFiles } from './table';
 
 type CardAttribute = { card_id: string; a_id: string };
 type CardEffect = { card_id: string; effect_type_id: string; effect_text: string };
+type Printing = {
+	name_en: string;
+	name_jp: string;
+	art_url: string;
+	ref_url: string;
+	rarity_id: string;
+	card_id: string;
+};
 
 export function importIfEmpty(db: DB) {
 	if (dev) {
@@ -40,7 +48,8 @@ function importCategories(db: DB) {
 				t === 'card_talents' ||
 				t === 'card_colors' ||
 				t === 'card_effects' ||
-				t === 'effects'
+				t === 'effects' ||
+				t === 'printings'
 			)
 				insert(t, db, mainData[t]);
 			// Generic Import statement
@@ -67,6 +76,7 @@ function getMainTables() {
 	let card_colors: CardAttribute[] = [];
 	let effects: Effects[] = [];
 	let card_effects: CardEffect[] = [];
+	let printings: Printing[] = [];
 
 	// Get Card Table Data
 	const setContent: SetFile[] = getSetFiles('content') as SetFile[];
@@ -85,12 +95,21 @@ function getMainTables() {
 			effect_type_id: e.effect_type_id,
 			effect_text: e.effect_text
 		}));
+		const printingData: Printing[] = data.cards.map((d) => ({
+			name_en: d.nameEn,
+			name_jp: d.name,
+			art_url: d.image,
+			ref_url: d.url,
+			rarity_id: d.rarity,
+			card_id: d.number.toLowerCase()
+		}));
 
 		results = [...results, ...cards];
 		card_talents = [...card_talents, ...talentData];
 		card_colors = [...card_colors, ...cardColors];
 		effects = [...effects, ...effectData];
 		card_effects = [...card_effects, ...cardEffect];
+		printings = [...printings, ...printingData];
 	}
 
 	// Get only unique cards with unique card number
@@ -99,13 +118,19 @@ function getMainTables() {
 	card_colors = [...new Map(card_colors.map((c) => [c.card_id, c])).values()];
 	effects = [...new Map(effects.map((r) => [`${r.effect_text}|${r.effect_type_id}`, r])).values()];
 	card_effects = [...new Map(card_effects.map((c) => [c.card_id, c])).values()];
-	console.log(card_effects);
+	printings = [
+		...new Map(
+			printings.map((r) => [`${r.name_en}|${r.art_url}|${r.rarity_id}|${r.card_id}`, r])
+		).values()
+	];
+
 	return {
 		cards: results,
 		card_talents,
 		card_colors,
 		effects,
-		card_effects
+		card_effects,
+		printings
 	};
 }
 
