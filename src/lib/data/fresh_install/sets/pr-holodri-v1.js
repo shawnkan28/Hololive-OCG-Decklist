@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-022',
 			isReprint: false,
@@ -41,7 +41,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP02',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP02-019',
 			isReprint: false,
@@ -67,7 +67,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP02',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP02-067',
 			isReprint: false,
@@ -93,7 +93,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP03',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP03-020',
 			isReprint: false,
@@ -119,7 +119,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP03',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP03-036',
 			isReprint: false,
@@ -145,7 +145,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP03',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP03-054',
 			isReprint: false,
@@ -176,7 +176,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP03',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP03-076',
 			isReprint: false,
@@ -202,7 +202,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP04',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP04-058',
 			isReprint: false,
@@ -227,7 +227,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP04',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP04-081',
 			isReprint: false,
@@ -253,7 +253,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP05',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP05-014',
 			isReprint: false,
@@ -284,7 +284,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP05',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP05-044',
 			isReprint: false,
@@ -315,7 +315,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP05',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP05-048',
 			isReprint: false,
@@ -346,7 +346,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP06',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP06-033',
 			isReprint: false,
@@ -377,7 +377,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-holodri-v1',
-			setLabel: 'hBP06',
+			setLabel: 'Holodri PR vol.1',
 			rarity: 'P',
 			number: 'hBP06-043',
 			isReprint: false,

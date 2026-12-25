@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-bloom-cup-dx-top256',
-			setLabel: 'hBP01',
+			setLabel: 'Bloom Cup DX TOP256',
 			rarity: 'P',
 			number: 'hBP01-077',
 			isReprint: false,

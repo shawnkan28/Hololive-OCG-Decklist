@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-vjump-2025-08',
-			setLabel: 'hBP04',
+			setLabel: 'V Jump 2025/08',
 			rarity: 'P',
 			number: 'hBP04-009',
 			isReprint: false,

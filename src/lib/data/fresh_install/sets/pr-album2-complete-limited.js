@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-album2-complete-limited',
-			setLabel: 'hBP03',
+			setLabel: '2nd Album Complete Ltd.',
 			rarity: 'P',
 			number: 'hBP03-051',
 			isReprint: false,

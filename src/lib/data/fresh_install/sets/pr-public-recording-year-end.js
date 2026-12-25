@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-public-recording-year-end',
-			setLabel: 'hPR',
+			setLabel: 'Year-end Recording',
 			rarity: 'P',
 			number: 'hPR-002',
 			isReprint: false,

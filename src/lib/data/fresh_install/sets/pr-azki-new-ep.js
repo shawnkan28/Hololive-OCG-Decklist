@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-azki-new-ep',
-			setLabel: 'hBP01',
+			setLabel: 'AZKi New EP',
 			rarity: 'P',
 			number: 'hBP01-044',
 			isReprint: false,

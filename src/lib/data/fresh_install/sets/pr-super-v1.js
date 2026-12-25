@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-super-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-020',
 			isReprint: false,
@@ -47,7 +47,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-031',
 			isReprint: false,
@@ -78,7 +78,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-037',
 			isReprint: false,
@@ -109,7 +109,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-055',
 			isReprint: false,
@@ -140,7 +140,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-061',
 			isReprint: false,
@@ -171,7 +171,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-075',
 			isReprint: false,
@@ -197,7 +197,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-087',
 			isReprint: false,
@@ -232,7 +232,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v1',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.1',
 			rarity: 'P',
 			number: 'hBP01-095',
 			isReprint: false,

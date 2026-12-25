@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-bloom-cup',
-			setLabel: 'hBP01',
+			setLabel: 'Bloom Cup',
 			rarity: 'P',
 			number: 'hBP01-050',
 			isReprint: false,
@@ -47,7 +47,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-bloom-cup',
-			setLabel: 'hBP01',
+			setLabel: 'Bloom Cup',
 			rarity: 'P',
 			number: 'hBP01-070',
 			isReprint: false,
@@ -78,7 +78,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-bloom-cup',
-			setLabel: 'hBP02',
+			setLabel: 'Bloom Cup',
 			rarity: 'P',
 			number: 'hBP02-011',
 			isReprint: false,

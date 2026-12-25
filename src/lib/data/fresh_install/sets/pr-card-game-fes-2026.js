@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-card-game-fes-2026',
-			setLabel: 'hBP05',
+			setLabel: 'Card Game Fes 2026',
 			rarity: 'P',
 			number: 'hBP05-040',
 			isReprint: false,

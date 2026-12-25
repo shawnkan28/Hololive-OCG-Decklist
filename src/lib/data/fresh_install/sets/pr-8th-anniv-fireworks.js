@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-8th-anniv-fireworks',
-			setLabel: 'hBP03',
+			setLabel: '8th Anniv. Fireworks',
 			rarity: 'P',
 			number: 'hBP03-092',
 			isReprint: false,

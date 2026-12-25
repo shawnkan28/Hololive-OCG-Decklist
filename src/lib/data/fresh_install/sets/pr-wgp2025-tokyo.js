@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-wgp2025-tokyo',
-			setLabel: 'hBP01',
+			setLabel: 'WGP2025 Tokyo',
 			rarity: 'P',
 			number: 'hBP01-108',
 			isReprint: false,

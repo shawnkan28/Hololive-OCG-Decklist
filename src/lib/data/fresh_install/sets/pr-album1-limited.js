@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-album1-limited',
-			setLabel: 'hBP02',
+			setLabel: '1st Album Ltd.',
 			rarity: 'P',
 			number: 'hBP02-008',
 			isReprint: false,
@@ -42,7 +42,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-album1-limited',
-			setLabel: 'hBP02',
+			setLabel: '1st Album Ltd.',
 			rarity: 'P',
 			number: 'hBP02-028',
 			isReprint: false,

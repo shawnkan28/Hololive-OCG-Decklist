@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-summer-2025',
-			setLabel: 'hBP02',
+			setLabel: 'Summer PR 2025',
 			rarity: 'P',
 			number: 'hBP02-085',
 			isReprint: false,
@@ -43,7 +43,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-summer-2025',
-			setLabel: 'hBP03',
+			setLabel: 'Summer PR 2025',
 			rarity: 'P',
 			number: 'hBP03-093',
 			isReprint: false,

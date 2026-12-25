@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-yoshinoya',
-			setLabel: 'hBP05',
+			setLabel: 'Yoshinoya',
 			rarity: 'P',
 			number: 'hBP05-010',
 			isReprint: false,
@@ -47,7 +47,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-yoshinoya',
-			setLabel: 'hBP05',
+			setLabel: 'Yoshinoya',
 			rarity: 'P',
 			number: 'hBP05-075',
 			isReprint: false,

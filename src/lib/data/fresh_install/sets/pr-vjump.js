@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-vjump',
-			setLabel: 'hEB01',
+			setLabel: 'V Jump',
 			rarity: 'P',
 			number: 'hEB01-012',
 			isReprint: false,
@@ -37,7 +37,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-vjump',
-			setLabel: 'hBP05',
+			setLabel: 'V Jump',
 			rarity: 'P',
 			number: 'hBP05-031',
 			isReprint: false,
@@ -68,7 +68,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-vjump',
-			setLabel: 'hBP06',
+			setLabel: 'V Jump',
 			rarity: 'P',
 			number: 'hBP06-022',
 			isReprint: false,
@@ -94,7 +94,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-vjump',
-			setLabel: 'hBP08',
+			setLabel: 'V Jump',
 			rarity: 'P',
 			number: 'hBP08-060',
 			isReprint: false,

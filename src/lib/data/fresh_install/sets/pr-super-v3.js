@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-super-v3',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.3',
 			rarity: 'P',
 			number: 'hBP01-013',
 			isReprint: false,
@@ -42,7 +42,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v3',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.3',
 			rarity: 'P',
 			number: 'hBP01-066',
 			isReprint: false,
@@ -74,7 +74,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-super-v3',
-			setLabel: 'hBP01',
+			setLabel: 'Super PR vol.3',
 			rarity: 'P',
 			number: 'hBP01-080',
 			isReprint: false,

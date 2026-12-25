@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-disasterpiece',
-			setLabel: 'hBP02',
+			setLabel: 'DISASTERPIECE',
 			rarity: 'P',
 			number: 'hBP02-054',
 			isReprint: false,

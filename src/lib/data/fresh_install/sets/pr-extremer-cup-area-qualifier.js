@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-extremer-cup-area-qualifier',
-			setLabel: 'hBP04',
+			setLabel: 'Extremer Cup Qualifier',
 			rarity: 'P',
 			number: 'hBP04-062',
 			isReprint: false,

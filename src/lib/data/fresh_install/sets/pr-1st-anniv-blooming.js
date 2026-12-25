@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-1st-anniv-blooming',
-			setLabel: 'hBP05',
+			setLabel: '1st Anniv. Blooming',
 			rarity: 'P',
 			number: 'hBP05-011',
 			isReprint: false,
@@ -47,7 +47,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-1st-anniv-blooming',
-			setLabel: 'hBP05',
+			setLabel: '1st Anniv. Blooming',
 			rarity: 'P',
 			number: 'hBP05-080',
 			isReprint: false,

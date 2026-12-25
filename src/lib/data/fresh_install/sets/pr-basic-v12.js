@@ -16,7 +16,7 @@ export const cards = {
 	cards: [
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP06',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP06-072',
 			isReprint: false,
@@ -42,7 +42,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-008',
 			isReprint: false,
@@ -68,7 +68,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-034',
 			isReprint: false,
@@ -93,7 +93,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-041',
 			isReprint: false,
@@ -124,7 +124,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-049',
 			isReprint: false,
@@ -150,7 +150,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-061',
 			isReprint: false,
@@ -176,7 +176,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-068',
 			isReprint: false,
@@ -207,7 +207,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-077',
 			isReprint: false,
@@ -233,7 +233,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-092',
 			isReprint: false,
@@ -260,7 +260,7 @@ export const cards = {
 		},
 		{
 			set: 'pr-basic-v12',
-			setLabel: 'hBP08',
+			setLabel: 'Basic PR vol.12',
 			rarity: 'P',
 			number: 'hBP08-094',
 			isReprint: false,
