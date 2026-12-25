@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hSD12-001',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'The Archiver',
-				text: '[holo Power：-1]The Archiver[1/Turn] Look at the top 3 cards of your deck. Reveal 1 support card from among them, and add it to hand. Then, return the remaining cards to the bottom of the deck in any order.'
-			},
-			spOshiSkill: {
-				name: 'Rebellion',
-				text: "[holo Power：-3]Rebellion[1/Game] Deal 10 special damage to 1 of your opponent's back holomem other than Debut for each support card in your archive."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-1]The Archiver[1/Turn] Look at the top 3 cards of your deck. Reveal 1 support card from among them, and add it to hand. Then, return the remaining cards to the bottom of the deck in any order.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-3]Rebellion[1/Game] Deal 10 special damage to 1 of your opponent's back holomem other than Debut for each support card in your archive."
+				}
+			],
 			officialId: 1684,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-001_OSR.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hSD12-002',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -56,14 +60,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Biboo Tax',
-				text: "[holo Power：-2]Biboo Tax[1/Turn] Archive the top card of both players' cheer decks. Draw 1 card for each color among cheers archived this way."
-			},
-			spOshiSkill: {
-				name: 'Ancient, Mystic Brilliance',
-				text: "[holo Power：-2]Ancient, Mystic Brilliance[1/Game] Deal 10 special damage to your opponent's center holomem for each [holomem with #Advent and cheer] in your archive."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]Biboo Tax[1/Turn] Archive the top card of both players' cheer decks. Draw 1 card for each color among cheers archived this way."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-2]Ancient, Mystic Brilliance[1/Game] Deal 10 special damage to your opponent's center holomem for each [holomem with #Advent and cheer] in your archive."
+				}
+			],
 			officialId: 1685,
 			officialName: 'Koseki Bijou',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-002_OSR.png',
@@ -75,6 +81,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD12-007',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -88,8 +95,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Could You Refrain from Underestimating Us?　110\nDeal 10 special damage to 1 of your opponent's holomem other than Debut for each holomem with #Advent on your stage."
 				}
 			],
@@ -104,6 +112,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD12-011',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -117,8 +126,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Behold the Sparkle!　110\nThis Arts requires -1 colorless for each different color among cheers in both players' archives."
 				}
 			],
@@ -133,6 +143,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD12-006',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -146,8 +157,13 @@ export const cards = {
 			hp: 250,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: "Elementary　40\nDeal 20 special damage to 1 of your opponent's holomem." }],
-			extra: 'If this holomem is downed, you get life-2',
+			effects: [
+				{
+					type: 'arts_1',
+					text: "Elementary　40\nDeal 20 special damage to 1 of your opponent's holomem."
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
+			],
 			officialId: 1689,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-006_R.png',
@@ -159,6 +175,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD12-005',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -172,7 +189,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Look Out the Window, the Stars Are Beautiful　40' }],
+			effects: [{ type: 'arts_1', text: 'Look Out the Window, the Stars Are Beautiful　40' }],
 			officialId: 1688,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-005_U.png',
@@ -184,6 +201,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD12-010',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -197,9 +215,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'The Fading Radiance　30' },
+			effects: [
+				{ type: 'arts_1', text: 'The Fading Radiance　30' },
 				{
+					type: 'arts_2',
 					text: 'Your Princess AWAKENS!　50\nYou may archive 1 cheer other than purple from this holomem: Return 1 holomem from your archive to hand.'
 				}
 			],
@@ -214,6 +233,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD12-015',
 			isReprint: false,
+			isErrata: false,
 			name: '脱獄を果たした共犯者たち',
 			nameEn: 'A Group of Criminals That Escaped from The Cell',
 			talents: [],
@@ -223,8 +243,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				"This card can only be used if all holomem on your stage are holomem with #Advent.\n\nDeal 20 special damage to your opponent's center holomem. Then, send 1 cheer from your archive to your holomem.\n\nYou may only use 〈A Group of Criminals That Escaped from The Cell〉 once per turn.",
+			effects: [
+				{
+					type: 'ability',
+					text: "This card can only be used if all holomem on your stage are holomem with #Advent.\n\nDeal 20 special damage to your opponent's center holomem. Then, send 1 cheer from your archive to your holomem.\n\nYou may only use 〈A Group of Criminals That Escaped from The Cell〉 once per turn."
+				}
+			],
 			officialId: 1700,
 			officialName: 'A Group of Criminals That Escaped from The Cell',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-015_U.png',
@@ -236,6 +260,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-050',
 			isReprint: true,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ(パラレル/SD12)',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -249,8 +274,10 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Shiori~n!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Shiori~n!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 913,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-050_C.png',
@@ -262,6 +289,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-063',
 			isReprint: true,
+			isErrata: false,
 			name: '古石ビジュー(パラレル/SD12)',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -275,8 +303,10 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Bon-Bijou!　20' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Bon-Bijou!　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 926,
 			officialName: 'Koseki Bijou',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-063_C.png',
@@ -288,6 +318,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP05-074',
 			isReprint: true,
+			isErrata: false,
 			name: 'フレンドリーパソコン(パラレル/SD12・13)',
 			nameEn: 'Friendly PC',
 			talents: [],
@@ -297,8 +328,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'Reveal 1~2 Debut holomem with Extra "You may include any number of this holomem in the deck" from your deck, and place them on stage. Then, shuffle the deck. If 2 Debut holomem were placed, return 1 card from your hand to the bottom of the deck.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1~2 Debut holomem with Extra "You may include any number of this holomem in the deck" from your deck, and place them on stage. Then, shuffle the deck. If 2 Debut holomem were placed, return 1 card from your hand to the bottom of the deck.'
+				}
+			],
 			officialId: 1231,
 			officialName: 'Friendly PC',
 			officialImage: '/wp-content/images/cardlist/hBP05/EN_hBP05-074_C.png',
@@ -310,6 +345,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD12-003',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -323,7 +359,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Adieu, Dear Listener　20' }],
+			effects: [{ type: 'arts_1', text: 'Adieu, Dear Listener　20' }],
 			officialId: 1686,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-003_C.png',
@@ -335,6 +371,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD12-004',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -348,9 +385,13 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: "Unsettling Warning　20\nThis Arts can target your opponent's back holomem too." },
+			effects: [
 				{
+					type: 'arts_1',
+					text: "Unsettling Warning　20\nThis Arts can target your opponent's back holomem too."
+				},
+				{
+					type: 'arts_2',
 					text: 'Just a Humble, Kind Witch　30\nIf you have 4 or more support cards in your archive, send the top card of your cheer deck to your holomem with #Advent.'
 				}
 			],
@@ -365,6 +406,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD12-008',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -378,7 +420,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "I've... Been Dreaming a Lot Lately.　30" }],
+			effects: [{ type: 'arts_1', text: "I've... Been Dreaming a Lot Lately.　30" }],
 			officialId: 1691,
 			officialName: 'Koseki Bijou',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-008_C.png',
@@ -390,6 +432,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD12-009',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -403,7 +446,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'That Is What I Am Grateful For　30' }],
+			effects: [{ type: 'arts_1', text: 'That Is What I Am Grateful For　30' }],
 			officialId: 1692,
 			officialName: 'Koseki Bijou',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-009_C.png',
@@ -415,6 +458,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD12-012',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト',
 			nameEn: 'Nerissa Ravencroft',
 			talents: ['nerissa'],
@@ -428,8 +472,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'The Transient Blues　80\nIf your life is 3 or less, this Arts requires -2 colorless.'
 				}
 			],
@@ -444,6 +489,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD12-013',
 			isReprint: false,
+			isErrata: false,
 			name: 'モココ・アビスガード',
 			nameEn: 'Mococo Abyssgard',
 			talents: ['mococo'],
@@ -457,7 +503,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'I Totally Totally Mean It!!　30' }],
+			effects: [{ type: 'arts_1', text: 'I Totally Totally Mean It!!　30' }],
 			officialId: 1696,
 			officialName: 'Mococo Abyssgard',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-013_C.png',
@@ -469,6 +515,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD12-014',
 			isReprint: false,
+			isErrata: false,
 			name: 'フワワ・アビスガード',
 			nameEn: 'Fuwawa Abyssgard',
 			talents: ['fuwawa'],
@@ -481,7 +528,7 @@ export const cards = {
 			tags: ['#EN', '#Advent', '#Kemomimi'],
 			hp: 100,
 			bloomLevel: 'Debut',
-			arts: [{ text: 'I Totally Totally Mean It!　30' }],
+			effects: [{ type: 'arts_1', text: 'I Totally Totally Mean It!　30' }],
 			officialId: 1697,
 			officialName: 'Fuwawa Abyssgard',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-014_C.png',
@@ -493,6 +540,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD12-016',
 			isReprint: false,
+			isErrata: false,
 			name: 'GEOW',
 			nameEn: 'GEOW',
 			talents: [],
@@ -502,8 +550,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets +20 HP.\n\nWhen this mascot is attached from hand to 1st or greater 〈Koseki Bijou〉, you may archive 1 cheer from your stage: Reveal 1 cheer from your cheer deck, and send it to your holomem. Then, shuffle the cheer deck.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +20 HP.\n\nWhen this mascot is attached from hand to 1st or greater 〈Koseki Bijou〉, you may archive 1 cheer from your stage: Reveal 1 cheer from your cheer deck, and send it to your holomem. Then, shuffle the cheer deck.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 1701,
 			officialName: 'GEOW',
 			officialImage: '/wp-content/images/cardlist/hSD12/EN_hSD12-016_C.png',

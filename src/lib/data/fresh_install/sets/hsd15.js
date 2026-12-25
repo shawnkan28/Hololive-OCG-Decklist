@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD15-001',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 4,
-			oshiSkill: {
-				name: 'ちょっとまつたけ～♪',
-				text: '[ホロパワー:-2]ちょっとまつたけ～♪[ターンに1回]自分のデッキから#きのこを持つイベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
-			},
-			spOshiSkill: {
-				name: 'あなたの世界を広げに行こう',
-				text: '[ホロパワー:-2]あなたの世界を広げに行こう[ゲームに1回]自分のエールデッキの上から1枚を自分の〈儒烏風亭らでん〉に送る。その後、自分のアーカイブの#きのこを持つイベント1枚を手札に戻す。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ちょっとまつたけ～♪[ターンに1回]自分のデッキから#きのこを持つイベント1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]あなたの世界を広げに行こう[ゲームに1回]自分のエールデッキの上から1枚を自分の〈儒烏風亭らでん〉に送る。その後、自分のアーカイブの#きのこを持つイベント1枚を手札に戻す。'
+				}
+			],
 			officialId: 2077,
 			officialName: '儒烏風亭らでん',
 			officialImage: '/wp-content/images/cardlist/hSD15/hSD15-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD15-009',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -59,7 +63,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: '伝統と革新をあなたに　90' }],
+			effects: [{ type: 'arts_1', text: '伝統と革新をあなたに　90' }],
 			officialId: 2085,
 			officialName: '儒烏風亭らでん',
 			officialImage: '/wp-content/images/cardlist/hSD15/hSD15-009_RR.png',
@@ -71,6 +75,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD15-008',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -84,8 +89,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'きのこ狩り　40+\nこのターンに自分が#きのこを持つイベントを使っていたなら、このアーツ+10。'
 				}
 			],
@@ -100,6 +106,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD15-005',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -113,7 +120,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'そろそろ始めちゃいますか　20' }],
+			effects: [{ type: 'arts_1', text: 'そろそろ始めちゃいますか　20' }],
 			officialId: 2081,
 			officialName: '儒烏風亭らでん',
 			officialImage: '/wp-content/images/cardlist/hSD15/hSD15-005_U.png',
@@ -125,6 +132,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD15-007',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -138,7 +146,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'この博物館おもしろそう！　30' }],
+			effects: [{ type: 'arts_1', text: 'この博物館おもしろそう！　30' }],
 			officialId: 2083,
 			officialName: '儒烏風亭らでん',
 			officialImage: '/wp-content/images/cardlist/hSD15/hSD15-007_U.png',
@@ -150,6 +158,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-104',
 			isReprint: true,
+			isErrata: false,
 			name: 'ふつうのパソコン(パラレル/hSD15 儒烏風亭らでん)',
 			nameEn: 'Regular PC',
 			talents: [],
@@ -159,8 +168,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
 			officialId: 18,
 			officialName: 'Normal PC',
 			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
@@ -172,6 +185,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD15-002',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -185,7 +199,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '寄ってらっしゃい見てらっしゃい　20' }],
+			effects: [{ type: 'arts_1', text: '寄ってらっしゃい見てらっしゃい　20' }],
 			officialId: 2078,
 			officialName: '儒烏風亭らでん',
 			officialImage: '/wp-content/images/cardlist/hSD15/hSD15-002_C.png',
@@ -197,6 +211,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD15-003',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -210,7 +225,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '今日もあなたのそばに -らでん-　30' }],
+			effects: [{ type: 'arts_1', text: '今日もあなたのそばに -らでん-　30' }],
 			officialId: 2079,
 			officialName: '儒烏風亭らでん',
 			officialImage: '/wp-content/images/cardlist/hSD15/hSD15-003_C.png'
@@ -221,6 +236,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD15-004',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -234,7 +250,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '散歩でもいかがですかな？　20' }],
+			effects: [{ type: 'arts_1', text: '散歩でもいかがですかな？　20' }],
 			officialId: 2080,
 			officialName: '儒烏風亭らでん',
 			officialImage: '/wp-content/images/cardlist/hSD15/hSD15-004_C.png',
@@ -246,6 +262,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD15-006',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -259,9 +276,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '世界を彩る -らでん-　40' },
-				{ text: 'ちょいと一席付き合ってみませんか？　60' }
+			effects: [
+				{ type: 'arts_1', text: '世界を彩る -らでん-　40' },
+				{ type: 'arts_2', text: 'ちょいと一席付き合ってみませんか？　60' }
 			],
 			officialId: 2082,
 			officialName: '儒烏風亭らでん',
@@ -274,6 +291,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD15-010',
 			isReprint: false,
+			isErrata: false,
 			name: 'まつたけダンス',
 			nameEn: 'Matsutake Dance',
 			talents: [],
@@ -284,8 +302,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#きのこ'],
-			abilityText:
-				'自分のステージの〈儒烏風亭らでん〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。そのホロメンに、エールが3枚以上付いているなら、かわりに、そのホロメンのアーツ+20。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージの〈儒烏風亭らでん〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。そのホロメンに、エールが3枚以上付いているなら、かわりに、そのホロメンのアーツ+20。'
+				}
+			],
 			officialId: 2086,
 			officialName: 'まつたけダンス',
 			officialImage: '/wp-content/images/cardlist/hSD15/hSD15-010_C.png',

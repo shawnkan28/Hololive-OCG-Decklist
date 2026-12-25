@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD03-001',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Blue Microphone',
-				text: '[holo Power：-2]Blue Microphone[1/Turn]During this turn, your blue center holomem gets Arts+20.'
-			},
-			spOshiSkill: {
-				name: 'Strike Back',
-				text: "[holo Power：-1]Strike Back[1/Game]Usable when your holomem deals damage to your opponent's back holomem:Deal 50 special damage to 1 of that opponent's back holomem."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Blue Microphone[1/Turn]During this turn, your blue center holomem gets Arts+20.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-1]Strike Back[1/Game]Usable when your holomem deals damage to your opponent's back holomem:Deal 50 special damage to 1 of that opponent's back holomem."
+				}
+			],
 			officialId: 530,
 			officialName: 'Nekomata Okayu',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD03-009',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -59,9 +63,10 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'NOM NOM　60' },
+			effects: [
+				{ type: 'arts_1', text: 'NOM NOM　60' },
 				{
+					type: 'arts_2',
 					text: "Okayu~　100\nYou may archive 2 blue cheers from this holomem:Deal 30 special damage to your opponent's center holomem and 1 of their back holomem."
 				}
 			],
@@ -76,6 +81,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD03-008',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -89,8 +95,10 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'The Greatest Nekomata Okayu~　60' }],
-			extra: 'If this holomem is downed, you get life-2',
+			effects: [
+				{ type: 'arts_1', text: 'The Greatest Nekomata Okayu~　60' },
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
+			],
 			officialId: 537,
 			officialName: 'Nekomata Okayu',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-008_R.png',
@@ -102,6 +110,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD03-004',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -115,7 +124,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Cat Student　20' }],
+			effects: [{ type: 'arts_1', text: 'Cat Student　20' }],
 			officialId: 533,
 			officialName: 'Nekomata Okayu',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-004_U.png',
@@ -127,6 +136,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD03-007',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -140,7 +150,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Singing with My Whole Heart　20' }],
+			effects: [{ type: 'arts_1', text: 'Singing with My Whole Heart　20' }],
 			officialId: 536,
 			officialName: 'Nekomata Okayu',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-007_U.png'
@@ -151,6 +161,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD03-010',
 			isReprint: false,
+			isErrata: false,
 			name: '戌神ころね',
 			nameEn: 'Inugami Korone',
 			talents: ['korone'],
@@ -164,8 +175,10 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Ere ya Go~　30' }],
-			extra: 'This holomem cannot bloom',
+			effects: [
+				{ type: 'arts_1', text: 'Ere ya Go~　30' },
+				{ type: 'extra', text: 'This holomem cannot bloom' }
+			],
 			officialId: 539,
 			officialName: 'Inugami Korone',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-010_U.png'
@@ -176,6 +189,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD03-011',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -189,13 +203,14 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: "Dorobo Construction's Minister of Agriculture　10" },
+			effects: [
+				{ type: 'arts_1', text: "Dorobo Construction's Minister of Agriculture　10" },
 				{
+					type: 'arts_2',
 					text: "I'll Definitely Make You Eat It　20\nIf your hand has 2 or less cards, draw cards until your hand has 3 cards."
-				}
+				},
+				{ type: 'extra', text: 'This holomem cannot bloom' }
 			],
-			extra: 'This holomem cannot bloom',
 			officialId: 540,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-011_U.png'
@@ -206,6 +221,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD03-012',
 			isReprint: false,
+			isErrata: false,
 			name: '泥棒建設',
 			nameEn: 'Dorobo Construction',
 			talents: [],
@@ -215,8 +231,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Nekomata Okayu〉, 〈Takane Lui〉, 〈Ookami Mio〉, 〈Shirakami Fubuki〉, 〈La+ Darknesss〉 and 〈Inugami Korone〉 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Nekomata Okayu〉, 〈Takane Lui〉, 〈Ookami Mio〉, 〈Shirakami Fubuki〉, 〈La+ Darknesss〉 and 〈Inugami Korone〉 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 541,
 			officialName: 'Dorobo Construction',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-012_U.png',
@@ -228,6 +248,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD03-002',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -241,8 +262,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Nom Nom Okayu~　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Nom Nom Okayu~　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 531,
 			officialName: 'Nekomata Okayu',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-002_C.png'
@@ -253,6 +276,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD03-003',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -266,7 +290,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Please Allow me Into Your Home　10' }],
+			effects: [{ type: 'arts_1', text: 'Please Allow me Into Your Home　10' }],
 			officialId: 532,
 			officialName: 'Nekomata Okayu',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-003_C.png',
@@ -278,6 +302,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD03-005',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -291,7 +316,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Gimme a Hug♡　30' }, { text: 'Hehehe, a Little Prank　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'Gimme a Hug♡　30' },
+				{ type: 'arts_2', text: 'Hehehe, a Little Prank　50' }
+			],
 			officialId: 534,
 			officialName: 'Nekomata Okayu',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-005_C.png',
@@ -303,6 +331,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD03-006',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -316,9 +345,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'The Cat That Swallowed the Canary　30' },
+			effects: [
+				{ type: 'arts_1', text: 'The Cat That Swallowed the Canary　30' },
 				{
+					type: 'arts_2',
 					text: "Shaaa　40\nYou may archive 1 blue cheer from this holomem:Deal 10 special damage to your opponent's center holomem and 1 of their back holomem."
 				}
 			],
@@ -333,6 +363,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD03-013',
 			isReprint: false,
+			isErrata: false,
 			name: 'おかにゃん',
 			nameEn: 'Oka-nyan',
 			talents: [],
@@ -342,8 +373,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to in the center position or collab position takes -10 damage.\n\n◆Additional ability if attached to 〈Nekomata Okayu〉\n\nIf the ability of the holomem this mascot is attached to would archive a cheer, you may archive this mascot instead of archiving a blue cheer.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to in the center position or collab position takes -10 damage.\n\n◆Additional ability if attached to 〈Nekomata Okayu〉\n\nIf the ability of the holomem this mascot is attached to would archive a cheer, you may archive this mascot instead of archiving a blue cheer.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 542,
 			officialName: 'Oka-nyan',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-013_C.png',
@@ -355,6 +390,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD03-014',
 			isReprint: false,
+			isErrata: false,
 			name: 'おにぎりゃー',
 			nameEn: 'Onigiryaa',
 			talents: [],
@@ -364,8 +400,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'fan',
 			isLimited: false,
-			abilityText:
-				'The holomem this fan is attached to gets +10 HP.\n\nYou may only attach this fan to your 〈Nekomata Okayu〉, and you may attach any number of this fan per holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this fan is attached to gets +10 HP.\n\nYou may only attach this fan to your 〈Nekomata Okayu〉, and you may attach any number of this fan per holomem.'
+				}
+			],
 			officialId: 543,
 			officialName: 'Onigiryaa',
 			officialImage: '/wp-content/images/cardlist/hSD03/EN_hSD03-014_C.png',

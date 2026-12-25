@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hSD11-001',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎',
 			nameEn: 'Koganei Niko',
 			talents: [],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: '虎視眈々',
-				text: '[ホロパワー:-2]虎視眈々[ターンに1回]自分のアーカイブのエール1～2枚を自分のエールが付いていない#FLOW GLOWを持つホロメン1人に送る。'
-			},
-			spOshiSkill: {
-				name: 'ニコたんの名を呼ぶがいいさ！',
-				text: '[ホロパワー:-2]ニコたんの名を呼ぶがいいさ！[ゲームに1回]自分の#FLOW GLOWを持つホロメンの能力でエールをアーカイブした時に使える:相手のセンターホロメンかコラボホロメンどちらかに、アーカイブしたエール1枚につき、特殊ダメージ30を与える。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]虎視眈々[ターンに1回]自分のアーカイブのエール1～2枚を自分のエールが付いていない#FLOW GLOWを持つホロメン1人に送る。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]ニコたんの名を呼ぶがいいさ！[ゲームに1回]自分の#FLOW GLOWを持つホロメンの能力でエールをアーカイブした時に使える:相手のセンターホロメンかコラボホロメンどちらかに、アーカイブしたエール1枚につき、特殊ダメージ30を与える。'
+				}
+			],
 			officialId: 1469,
 			officialName: '虎金妃笑虎',
 			officialImage: '/wp-content/images/cardlist/hSD11/hSD11-001_OSR.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD11-006',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎',
 			nameEn: 'Koganei Niko',
 			talents: [],
@@ -59,8 +63,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '虎嘯風生　40+\nこのホロメンのエールを好きな枚数アーカイブできる:アーカイブしたエール1枚につき、このアーツ+40。'
 				}
 			],
@@ -75,6 +80,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD11-009',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢',
 			nameEn: 'Mizumiya Su',
 			talents: ['su'],
@@ -88,8 +94,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'スゥイートオブセッション　100\nこのアーツの対象のホロメンに、そのホロメンのバトンタッチに必要な無色1つにつき、特殊ダメージ10を与える。'
 				}
 			],
@@ -104,6 +111,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD11-004',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎(エラッタ前)',
 			nameEn: 'Koganei Niko (Pre-errata)',
 			talents: [],
@@ -117,8 +125,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '自分の人生すらも捧げられる　30\n自分のエールデッキの上から1枚を自分の〈虎金妃笑虎〉に送れる。'
 				}
 			],
@@ -133,6 +142,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD11-005',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎',
 			nameEn: 'Koganei Niko',
 			talents: [],
@@ -146,7 +156,12 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '百折不撓　30+\n自分のステージにエールが5枚以上あるなら、このアーツ+20。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: '百折不撓　30+\n自分のステージにエールが5枚以上あるなら、このアーツ+20。'
+				}
+			],
 			officialId: 1473,
 			officialName: '虎金妃笑虎',
 			officialImage: '/wp-content/images/cardlist/hSD11/hSD11-005_U.png',
@@ -158,6 +173,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD11-002',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎',
 			nameEn: 'Koganei Niko',
 			talents: ['niko'],
@@ -171,8 +187,10 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ニコたんが～来たァー！　20' }],
-			extra: 'このホロメンはデッキに何枚でも入れられる',
+			effects: [
+				{ type: 'arts_1', text: 'ニコたんが～来たァー！　20' },
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			],
 			officialId: 1470,
 			officialName: '虎金妃笑虎',
 			officialImage: '/wp-content/images/cardlist/hSD11/hSD11-002_C.png',
@@ -184,6 +202,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD11-003',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎(エラッタ前)',
 			nameEn: 'Koganei Niko (Pre-errata)',
 			talents: [],
@@ -197,9 +216,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'にこと出会えたの何かのキセキ　50' },
-				{ text: '期待せよ 牙で噛まれちゃうシゲキ　80' }
+			effects: [
+				{ type: 'arts_1', text: 'にこと出会えたの何かのキセキ　50' },
+				{ type: 'arts_2', text: '期待せよ 牙で噛まれちゃうシゲキ　80' }
 			],
 			officialId: 1471,
 			officialName: '虎金妃笑虎',
@@ -212,6 +231,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD11-007',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢',
 			nameEn: 'Mizumiya Su',
 			talents: ['su'],
@@ -225,12 +245,13 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'しゅぴしゅわー　20\n相手のセンターポジションのホロメン1人は、次の相手のターンが終了するまでバトンタッチに必要な無色+1。'
-				}
+				},
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
 			],
-			extra: 'このホロメンはデッキに何枚でも入れられる',
 			officialId: 1475,
 			officialName: '水宮枢',
 			officialImage: '/wp-content/images/cardlist/hSD11/hSD11-007_C.png',
@@ -242,6 +263,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD11-008',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢',
 			nameEn: 'Mizumiya Su',
 			talents: ['su'],
@@ -255,8 +277,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '愛は時間ですよ　30\nこのアーツの対象が相手のバトンタッチに必要な無色が2つ以上のホロメンなら、自分のエールデッキの上から1枚を自分のバックホロメンに送る。'
 				}
 			],

@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD02-001',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Red Microphone',
-				text: '[holo Power：-2]Red Microphone[1/Turn]During this turn, your red center holomem gets Arts+20.'
-			},
-			spOshiSkill: {
-				name: 'Now! Once More!',
-				text: '[holo Power：-1]Now! Once More![1/Game]Return 1 red holomem from your archive to hand.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Red Microphone[1/Turn]During this turn, your red center holomem gets Arts+20.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-1]Now! Once More![1/Game]Return 1 red holomem from your archive to hand.'
+				}
+			],
 			officialId: 516,
 			officialName: 'Nakiri Ayame',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD02-009',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -59,9 +63,10 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'AyaFubuMi\'s "Aya"　60' },
+			effects: [
+				{ type: 'arts_1', text: 'AyaFubuMi\'s "Aya"　60' },
 				{
+					type: 'arts_2',
 					text: "Tis I!　40\nYou may archive 1~3 cards from your hand:Deal 40 special damage to your opponent's center holomem for each card archived."
 				}
 			],
@@ -76,6 +81,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD02-008',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -89,13 +95,14 @@ export const cards = {
 			hp: 230,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Fancy Birthday　40' },
+			effects: [
+				{ type: 'arts_1', text: 'Fancy Birthday　40' },
 				{
+					type: 'arts_2',
 					text: "I Wonder what's Inside the Present?　50\nYou may archive 1 card from your hand:Deal 50 special damage to your opponent's center holomem or collab holomem."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 523,
 			officialName: 'Nakiri Ayame',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-008_R.png',
@@ -107,6 +114,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD02-004',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -119,7 +127,7 @@ export const cards = {
 			tags: ['#JP', '#Gen 2', '#Shooter'],
 			hp: 60,
 			bloomLevel: 'Debut',
-			arts: [{ text: 'Dango Tastes So Good　30' }],
+			effects: [{ type: 'arts_1', text: 'Dango Tastes So Good　30' }],
 			officialId: 519,
 			officialName: 'Nakiri Ayame',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-004_U.png',
@@ -131,6 +139,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD02-007',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -144,7 +153,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: "Don't Look Away when I Shine~~!!　30" }],
+			effects: [{ type: 'arts_1', text: "Don't Look Away when I Shine~~!!　30" }],
 			officialId: 522,
 			officialName: 'Nakiri Ayame',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-007_U.png'
@@ -155,6 +164,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD02-010',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -168,12 +178,13 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'AyaFubuMi\'s "Fubu"　20\nYou may archive 1~3 cards from your hand:Deal 40 special damage to your opponent\'s center holomem for each card archived.'
-				}
+				},
+				{ type: 'extra', text: 'This holomem cannot bloom' }
 			],
-			extra: 'This holomem cannot bloom',
 			officialId: 525,
 			officialName: 'Shirakami Fubuki',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-010_U.png'
@@ -184,6 +195,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD02-011',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ',
 			nameEn: 'Ookami Mio',
 			talents: ['mio'],
@@ -197,8 +209,10 @@ export const cards = {
 			hp: 50,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [{ text: 'AyaFubuMi\'s "Mi"　10' }],
-			extra: 'This holomem cannot bloom',
+			effects: [
+				{ type: 'arts_1', text: 'AyaFubuMi\'s "Mi"　10' },
+				{ type: 'extra', text: 'This holomem cannot bloom' }
+			],
 			officialId: 526,
 			officialName: 'Ookami Mio',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-011_U.png'
@@ -209,6 +223,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD02-012',
 			isReprint: false,
+			isErrata: false,
 			name: 'いろはにほへっと あやふぶみ',
 			nameEn: 'Irohanihohetto AyaFubuMi',
 			talents: [],
@@ -218,8 +233,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Shirakami Fubuki〉, 〈Ookami Mio〉 and 〈Nakiri Ayame〉 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Shirakami Fubuki〉, 〈Ookami Mio〉 and 〈Nakiri Ayame〉 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 527,
 			officialName: 'Irohanihohetto AyaFubuMi',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-012_U.png',
@@ -231,6 +250,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD02-002',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -243,8 +263,10 @@ export const cards = {
 			tags: ['#JP', '#Gen 2', '#Shooter'],
 			hp: 90,
 			bloomLevel: 'Debut',
-			arts: [{ text: 'Kon-Nakiri~　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Kon-Nakiri~　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 517,
 			officialName: 'Nakiri Ayame',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-002_C.png'
@@ -255,6 +277,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD02-003',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -267,7 +290,7 @@ export const cards = {
 			tags: ['#JP', '#Gen 2', '#Shooter'],
 			hp: 70,
 			bloomLevel: 'Debut',
-			arts: [{ text: 'Shiranui　30' }],
+			effects: [{ type: 'arts_1', text: 'Shiranui　30' }],
 			officialId: 518,
 			officialName: 'Nakiri Ayame',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-003_C.png',
@@ -279,6 +302,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD02-005',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -291,7 +315,10 @@ export const cards = {
 			tags: ['#JP', '#Gen 2', '#Shooter'],
 			hp: 140,
 			bloomLevel: '1st',
-			arts: [{ text: "I'm Gonna Sleep~　20" }, { text: 'OtsuNakiri　60' }],
+			effects: [
+				{ type: 'arts_1', text: "I'm Gonna Sleep~　20" },
+				{ type: 'arts_2', text: 'OtsuNakiri　60' }
+			],
 			officialId: 520,
 			officialName: 'Nakiri Ayame',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-005_C.png',
@@ -303,6 +330,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD02-006',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -316,7 +344,7 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: "Let's Celebrate Together　30" }],
+			effects: [{ type: 'arts_1', text: "Let's Celebrate Together　30" }],
 			officialId: 521,
 			officialName: 'Nakiri Ayame',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-006_C.png',
@@ -328,6 +356,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD02-013',
 			isReprint: false,
+			isErrata: false,
 			name: '阿修羅＆羅刹',
 			nameEn: 'Asura & Rakshasa',
 			talents: [],
@@ -337,8 +366,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			abilityText:
-				'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater 〈Nakiri Ayame〉\n\nThe holomem this tool is attached to gets Arts+10.\n\nOnly 1 tool can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater 〈Nakiri Ayame〉\n\nThe holomem this tool is attached to gets Arts+10.\n\nOnly 1 tool can be attached to each of your holomem.'
+				}
+			],
 			officialId: 528,
 			officialName: 'Asura & Rakshasa',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-013_C.png',
@@ -350,6 +383,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD02-014',
 			isReprint: false,
+			isErrata: false,
 			name: 'ぽよ余',
 			nameEn: 'Poyoyo',
 			talents: [],
@@ -360,8 +394,12 @@ export const cards = {
 			cardSubType: 'mascot',
 			isLimited: false,
 			tags: ["#Shirakami's Character"],
-			abilityText:
-				'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Nakiri Ayame〉\n\nWhen the holomem this mascot is attached to blooms, draw 1 card.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Nakiri Ayame〉\n\nWhen the holomem this mascot is attached to blooms, draw 1 card.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 529,
 			officialName: 'Poyoyo',
 			officialImage: '/wp-content/images/cardlist/hSD02/EN_hSD02-014_C.png',

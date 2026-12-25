@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hSD01-001',
 			isReprint: false,
+			isErrata: false,
 			name: 'ときのそら',
 			nameEn: 'Tokino Sora',
 			talents: ['sora'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Replacement',
-				text: '[holo Power：-1]Replacement[1/Turn]Reattach 1 cheer from your stage to 1 of your holomem.'
-			},
-			spOshiSkill: {
-				name: 'So, that Makes You My Enemy?',
-				text: "[holo Power：-2]So, that Makes You My Enemy?[1/Game]Swap your opponent's center holomem with 1 back holomem. During this turn, your white center holomem gets Arts+50."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-1]Replacement[1/Turn]Reattach 1 cheer from your stage to 1 of your holomem.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-2]So, that Makes You My Enemy?[1/Game]Swap your opponent's center holomem with 1 back holomem. During this turn, your white center holomem gets Arts+50."
+				}
+			],
 			officialId: 1,
 			officialName: 'Tokino Sora',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-001_OSR.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hSD01-002',
 			isReprint: false,
+			isErrata: false,
 			name: 'AZKi',
 			nameEn: 'AZKi',
 			talents: ['azki'],
@@ -56,14 +60,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 6,
-			oshiSkill: {
-				name: 'A Map in My Left Hand',
-				text: "[holo Power：-3]A Map in My Left Hand[1/Turn]Usable if your holomem's ability would roll a die：Declare 1 of the face numbers of the die, and regard the next result as the declared number."
-			},
-			spOshiSkill: {
-				name: 'A Mic in My Right Hand',
-				text: '[holo Power：-3]A Mic in My Right Hand[1/Game]Send any number of cheers from your archive to 1 of your green holomem.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-3]A Map in My Left Hand[1/Turn]Usable if your holomem's ability would roll a die：Declare 1 of the face numbers of the die, and regard the next result as the declared number."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-3]A Mic in My Right Hand[1/Game]Send any number of cheers from your archive to 1 of your green holomem.'
+				}
+			],
 			officialId: 2,
 			officialName: 'AZKi',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-002_OSR_02.png',
@@ -75,6 +81,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD01-006',
 			isReprint: false,
+			isErrata: false,
 			name: 'ときのそら',
 			nameEn: 'Tokino Sora',
 			talents: ['sora'],
@@ -88,11 +95,11 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Dream Live　50' },
-				{ text: 'SorAZ Sympathy　60+\nIf an  holomem is on your stage, Arts +50.' }
+			effects: [
+				{ type: 'arts_1', text: 'Dream Live　50' },
+				{ type: 'arts_2', text: 'SorAZ Sympathy　60+\nIf an  holomem is on your stage, Arts +50.' },
+				{ type: 'extra', text: 'If this holomem is downed, you get Life-2' }
 			],
-			extra: 'If this holomem is downed, you get Life-2',
 			officialId: 6,
 			officialName: 'Tokino Sora',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-006_RR.png',
@@ -104,6 +111,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD01-011',
 			isReprint: false,
+			isErrata: false,
 			name: 'AZKi',
 			nameEn: 'AZKi',
 			talents: ['azki'],
@@ -117,11 +125,13 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'SorAZ Gravity　60\nIf a 〈Tokino Sora〉 holomem is on your stage, send the top card of your cheer deck to your holomem.'
 				},
 				{
+					type: 'arts_2',
 					text: 'Destiny Song　100+\nYou may roll a die once：If it is odd, this Arts gets +50. Then, if it is 1, this Arts gets +50.'
 				}
 			],
@@ -136,6 +146,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD01-004',
 			isReprint: false,
+			isErrata: false,
 			name: 'ときのそら',
 			nameEn: 'Tokino Sora',
 			talents: ['sora'],
@@ -149,7 +160,7 @@ export const cards = {
 			hp: 50,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'On Stage!　20' }],
+			effects: [{ type: 'arts_1', text: 'On Stage!　20' }],
 			officialId: 4,
 			officialName: 'Tokino Sora',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-004_R.png',
@@ -161,6 +172,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD01-009',
 			isReprint: false,
+			isErrata: false,
 			name: 'AZKi',
 			nameEn: 'AZKi',
 			talents: ['azki'],
@@ -174,7 +186,7 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'And then and then　10' }],
+			effects: [{ type: 'arts_1', text: 'And then and then　10' }],
 			officialId: 9,
 			officialName: 'AZKi',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-009_R_02.png',
@@ -186,6 +198,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD01-013',
 			isReprint: false,
+			isErrata: false,
 			name: 'SorAZ',
 			nameEn: 'SorAZ',
 			talents: ['sora', 'azki'],
@@ -199,12 +212,13 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'A Future I Want to Surpass　50\nYou may roll a die once：If it is odd, send the top card of your cheer deck to this holomem. If it is even, draw 1 card from your deck.'
-				}
+				},
+				{ type: 'extra', text: 'This holomem is also regarded as 〈Tokino Sora〉〈AZKi〉' }
 			],
-			extra: 'This holomem is also regarded as 〈Tokino Sora〉〈AZKi〉',
 			officialId: 13,
 			officialName: 'SorAZ',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-013_R_02.png',
@@ -216,6 +230,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD01-005',
 			isReprint: false,
+			isErrata: false,
 			name: 'ときのそら',
 			nameEn: 'Tokino Sora',
 			talents: ['sora'],
@@ -229,9 +244,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Noon Noon Together!　30' },
-				{ text: 'Your Heart… Will Turn from Cloudy to Sunny!　50' }
+			effects: [
+				{ type: 'arts_1', text: 'Noon Noon Together!　30' },
+				{ type: 'arts_2', text: 'Your Heart… Will Turn from Cloudy to Sunny!　50' }
 			],
 			officialId: 5,
 			officialName: 'Tokino Sora',
@@ -244,6 +259,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD01-010',
 			isReprint: false,
+			isErrata: false,
 			name: 'AZKi',
 			nameEn: 'AZKi',
 			talents: ['azki'],
@@ -257,7 +273,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'A Journey with No Destination with You　50' }],
+			effects: [{ type: 'arts_1', text: 'A Journey with No Destination with You　50' }],
 			officialId: 10,
 			officialName: 'AZKi',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-010_U.png',
@@ -269,6 +285,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD01-014',
 			isReprint: false,
+			isErrata: false,
 			name: '天音かなた',
 			nameEn: 'Amane Kanata',
 			talents: ['kanata'],
@@ -282,8 +299,10 @@ export const cards = {
 			hp: 150,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Hey　30' }],
-			extra: 'This holomem cannot Bloom',
+			effects: [
+				{ type: 'arts_1', text: 'Hey　30' },
+				{ type: 'extra', text: 'This holomem cannot Bloom' }
+			],
 			officialId: 14,
 			officialName: 'Amane Kanata',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-014_U.png'
@@ -294,6 +313,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD01-015',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -307,8 +327,10 @@ export const cards = {
 			hp: 50,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Pure Pure Pure~　10' }],
-			extra: 'This holomem cannot Bloom',
+			effects: [
+				{ type: 'arts_1', text: 'Pure Pure Pure~　10' },
+				{ type: 'extra', text: 'This holomem cannot Bloom' }
+			],
 			officialId: 15,
 			officialName: 'Hakui Koyori',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-015_U.png'
@@ -319,6 +341,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-003',
 			isReprint: false,
+			isErrata: false,
 			name: 'ときのそら',
 			nameEn: 'Tokino Sora',
 			talents: ['sora'],
@@ -332,7 +355,7 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '(๑╹ᆺ╹)ぬんぬん　30' }],
+			effects: [{ type: 'arts_1', text: '(๑╹ᆺ╹)ぬんぬん　30' }],
 			officialId: 3,
 			officialName: 'ときのそら',
 			officialImage: '/wp-content/images/cardlist/hSD01/hSD01-003_C.png',
@@ -344,6 +367,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-007',
 			isReprint: false,
+			isErrata: false,
 			name: 'IRyS',
 			nameEn: 'IRyS',
 			talents: ['irys'],
@@ -357,7 +381,7 @@ export const cards = {
 			hp: 50,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Embodiment of Hope　20' }],
+			effects: [{ type: 'arts_1', text: 'Embodiment of Hope　20' }],
 			officialId: 7,
 			officialName: 'IRyS',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-007_C.png'
@@ -368,6 +392,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-008',
 			isReprint: false,
+			isErrata: false,
 			name: 'AZKi',
 			nameEn: 'AZKi',
 			talents: ['azki'],
@@ -381,7 +406,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'がんばれてえらい！　20' }],
+			effects: [{ type: 'arts_1', text: 'がんばれてえらい！　20' }],
 			officialId: 8,
 			officialName: 'AZKi',
 			officialImage: '/wp-content/images/cardlist/hSD01/hSD01-008_C.png',
@@ -393,6 +418,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-012',
 			isReprint: false,
+			isErrata: false,
 			name: 'アイラニ・イオフィフティーン',
 			nameEn: 'Airani Iofifteen',
 			talents: ['iofi'],
@@ -406,7 +432,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Drawing is so fun!　20' }],
+			effects: [{ type: 'arts_1', text: 'Drawing is so fun!　20' }],
 			officialId: 12,
 			officialName: 'Airani Iofifteen',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-012_C.png'
@@ -417,6 +443,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-016',
 			isReprint: false,
+			isErrata: false,
 			name: '春先のどか',
 			nameEn: 'Harusaki Nodoka',
 			talents: [],
@@ -426,7 +453,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'staff',
 			isLimited: true,
-			abilityText: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 16,
 			officialName: 'Harusaki Nodoka',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
@@ -438,6 +470,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-017',
 			isReprint: false,
+			isErrata: false,
 			name: 'マネちゃん',
 			nameEn: 'Manager-chan',
 			talents: [],
@@ -447,8 +480,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'staff',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards from your deck.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 17,
 			officialName: 'Manager-chan',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-017_C.png',
@@ -460,6 +497,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-018',
 			isReprint: false,
+			isErrata: false,
 			name: 'サブパソコン',
 			nameEn: 'Sub PC',
 			talents: [],
@@ -469,8 +507,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'Look at the top 5 cards of your deck. Reveal 1 LIMITED support card from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Look at the top 5 cards of your deck. Reveal 1 LIMITED support card from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.'
+				}
+			],
 			officialId: 19,
 			officialName: 'Sub PC',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-018_C.png',
@@ -482,6 +524,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-019',
 			isReprint: false,
+			isErrata: false,
 			name: 'スゴイパソコン',
 			nameEn: 'Amazing PC',
 			talents: [],
@@ -491,8 +534,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you archive 1 cheer from your stage.\n\nReveal 1 [1st holomem or 2nd holomem] other than Buzz from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you archive 1 cheer from your stage.\n\nReveal 1 [1st holomem or 2nd holomem] other than Buzz from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 20,
 			officialName: 'Amazing PC',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-019_C.png',
@@ -504,6 +551,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-020',
 			isReprint: false,
+			isErrata: false,
 			name: 'ホロリスの輪',
 			nameEn: 'Circle of hololive Listeners',
 			talents: [],
@@ -513,8 +561,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				'Roll a die once：If it is 3 or greater, send 1 cheer from your archive to your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Roll a die once：If it is 3 or greater, send 1 cheer from your archive to your holomem.'
+				}
+			],
 			officialId: 21,
 			officialName: 'Circle of hololive Listeners',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-020_C_02.png',
@@ -526,6 +578,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-021',
 			isReprint: false,
+			isErrata: false,
 			name: 'First Gravity',
 			nameEn: 'First Gravity',
 			talents: [],
@@ -535,8 +588,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Tokino Sora〉 and/or 〈AZKi〉 from among them, and put the revealed holomem into hand. Then, return the rest to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Tokino Sora〉 and/or 〈AZKi〉 from among them, and put the revealed holomem into hand. Then, return the rest to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 22,
 			officialName: 'First Gravity',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-021_C.png',

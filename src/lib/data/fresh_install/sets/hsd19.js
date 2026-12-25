@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD19-001',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 4,
-			oshiSkill: {
-				name: 'ごめんｹﾄﾞ',
-				text: '[ホロパワー:-3]ごめんｹﾄﾞ[ターンに1回]自分のアーカイブのホロメン1枚を手札に戻す。'
-			},
-			spOshiSkill: {
-				name: 'おさんぽスバル',
-				text: '[ホロパワー:-2]おさんぽスバル[ゲームに1回]自分のアーカイブのエールを自分の〈大空スバル〉1～2人に1枚ずつ送る。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-3]ごめんｹﾄﾞ[ターンに1回]自分のアーカイブのホロメン1枚を手札に戻す。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]おさんぽスバル[ゲームに1回]自分のアーカイブのエールを自分の〈大空スバル〉1～2人に1枚ずつ送る。'
+				}
+			],
 			officialId: 2119,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hSD19/hSD19-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD19-009',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -59,7 +63,12 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ダンシング・プレアデス　80+\n自分のライフが2以下なら、このアーツ+10。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'ダンシング・プレアデス　80+\n自分のライフが2以下なら、このアーツ+10。'
+				}
+			],
 			officialId: 2127,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hSD19/hSD19-009_RR.png',
@@ -71,6 +80,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD19-008',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -84,8 +94,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '萌え萌えギュン　20+\n[コラボポジション限定]相手のステージに2ndホロメンがいるなら、このアーツ+20。'
 				}
 			],
@@ -100,6 +111,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD19-005',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -113,7 +125,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'いっちにー、ホワッ、ホワッ！　20' }],
+			effects: [{ type: 'arts_1', text: 'いっちにー、ホワッ、ホワッ！　20' }],
 			officialId: 2123,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hSD19/hSD19-005_U.png',
@@ -125,6 +137,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD19-007',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -138,8 +151,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '忘れてなんかやるもんか　30+\nこのホロメンにエールが2枚以上付いているなら、このアーツ+20。'
 				}
 			],
@@ -154,6 +168,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-104',
 			isReprint: true,
+			isErrata: false,
 			name: 'ふつうのパソコン(パラレル/hSD19 大空スバル)',
 			nameEn: 'Regular PC',
 			talents: [],
@@ -163,8 +178,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
 			officialId: 18,
 			officialName: 'Normal PC',
 			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
@@ -176,6 +195,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD19-002',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -189,7 +209,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'あじまるあじまる～　10' }],
+			effects: [{ type: 'arts_1', text: 'あじまるあじまる～　10' }],
 			officialId: 2120,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hSD19/hSD19-002_C.png',
@@ -201,6 +221,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD19-003',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -214,8 +235,11 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '今日もあなたのそばに -スバル-　20+\n自分のライフが2以下なら、このアーツ+10。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: '今日もあなたのそばに -スバル-　20+\n自分のライフが2以下なら、このアーツ+10。'
+				}
 			],
 			officialId: 2121,
 			officialName: '大空スバル',
@@ -227,6 +251,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD19-004',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -240,7 +265,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'しゅばぁ　20' }],
+			effects: [{ type: 'arts_1', text: 'しゅばぁ　20' }],
 			officialId: 2122,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hSD19/hSD19-004_C.png',
@@ -252,6 +277,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD19-006',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -265,7 +291,10 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'いっぱい頑張る！　20' }, { text: 'いっぱい楽しむ！　40' }],
+			effects: [
+				{ type: 'arts_1', text: 'いっぱい頑張る！　20' },
+				{ type: 'arts_2', text: 'いっぱい楽しむ！　40' }
+			],
 			officialId: 2124,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hSD19/hSD19-006_C.png',
@@ -277,6 +306,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD19-010',
 			isReprint: false,
+			isErrata: false,
 			name: 'ごきげんカレー',
 			nameEn: 'Gokigen Curry',
 			talents: [],
@@ -287,7 +317,7 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#食べ物'],
-			abilityText: '自分のホロメンのHP30回復。',
+			effects: [{ type: 'ability', text: '自分のホロメンのHP30回復。' }],
 			officialId: 2128,
 			officialName: 'ごきげんカレー',
 			officialImage: '/wp-content/images/cardlist/hSD19/hSD19-010_C.png',

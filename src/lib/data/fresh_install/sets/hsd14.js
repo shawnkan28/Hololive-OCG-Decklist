@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD14-001',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 4,
-			oshiSkill: {
-				name: 'みんな一緒にいくぞぉおっ',
-				text: '[ホロパワー:-2]みんな一緒にいくぞぉおっ[ターンに1回]自分のマスコットが付いている〈白上フブキ〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。'
-			},
-			spOshiSkill: {
-				name: 'マスコッツ、アッセンブル!!',
-				text: '[ホロパワー:-2]マスコッツ、アッセンブル!![ゲームに1回]自分のデッキから、マスコット1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]みんな一緒にいくぞぉおっ[ターンに1回]自分のマスコットが付いている〈白上フブキ〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]マスコッツ、アッセンブル!![ゲームに1回]自分のデッキから、マスコット1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			],
 			officialId: 2065,
 			officialName: '白上フブキ',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD14-009',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -59,7 +63,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: '胸を張って歌い続けるよ　90' }],
+			effects: [{ type: 'arts_1', text: '胸を張って歌い続けるよ　90' }],
 			officialId: 2073,
 			officialName: '白上フブキ',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-009_RR.png',
@@ -71,6 +75,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD14-008',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -84,8 +89,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '一緒に行こう(๑•̀ㅂ•́)و✧　20+\n[コラボポジション限定]このホロメンにマスコットが付いているなら、このアーツ+20。'
 				}
 			],
@@ -100,6 +106,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD14-005',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -113,7 +120,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'いつでもいけるよ！　20' }],
+			effects: [{ type: 'arts_1', text: 'いつでもいけるよ！　20' }],
 			officialId: 2069,
 			officialName: '白上フブキ',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-005_U.png',
@@ -125,6 +132,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD14-007',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -138,7 +146,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'あーまいーこのきーもちー　20' }],
+			effects: [{ type: 'arts_1', text: 'あーまいーこのきーもちー　20' }],
 			officialId: 2071,
 			officialName: '白上フブキ',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-007_U.png',
@@ -150,6 +158,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-104',
 			isReprint: true,
+			isErrata: false,
 			name: 'ふつうのパソコン(パラレル/hSD14 白上フブキ)',
 			nameEn: 'Regular PC',
 			talents: [],
@@ -159,8 +168,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
 			officialId: 18,
 			officialName: 'Normal PC',
 			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
@@ -172,6 +185,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD14-002',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -185,7 +199,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'はじまんぼう！　20' }],
+			effects: [{ type: 'arts_1', text: 'はじまんぼう！　20' }],
 			officialId: 2066,
 			officialName: '白上フブキ',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-002_C.png',
@@ -197,6 +211,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD14-003',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -210,7 +225,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '今日もあなたのそばに -フブキ-　30' }],
+			effects: [{ type: 'arts_1', text: '今日もあなたのそばに -フブキ-　30' }],
 			officialId: 2067,
 			officialName: '白上フブキ',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-003_C.png'
@@ -221,6 +236,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD14-004',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -234,7 +250,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ハイ　フレンズ！　20' }],
+			effects: [{ type: 'arts_1', text: 'ハイ　フレンズ！　20' }],
 			officialId: 2068,
 			officialName: '白上フブキ',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-004_C.png',
@@ -246,6 +262,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD14-006',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -259,7 +276,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ようやくキミに会えた！！！　30' }, { text: 'キラキラなきーつね！　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'ようやくキミに会えた！！！　30' },
+				{ type: 'arts_2', text: 'キラキラなきーつね！　50' }
+			],
 			officialId: 2070,
 			officialName: '白上フブキ',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-006_C.png',
@@ -271,6 +291,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD14-010',
 			isReprint: false,
+			isErrata: false,
 			name: 'holoAN',
 			nameEn: 'holoAN',
 			talents: [],
@@ -280,7 +301,9 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'staff',
 			isLimited: true,
-			abilityText: '自分のデッキを３枚引く。\n\nLIMITED：ターンに1枚しか使えない。',
+			effects: [
+				{ type: 'ability', text: '自分のデッキを３枚引く。\n\nLIMITED：ターンに1枚しか使えない。' }
+			],
 			officialId: 2074,
 			officialName: 'holoAN',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-010_C.png',
@@ -292,6 +315,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD14-011',
 			isReprint: false,
+			isErrata: false,
 			name: 'ありよりのアリゲーター',
 			nameEn: 'Ariyori no Alligator',
 			talents: [],
@@ -302,8 +326,12 @@ export const cards = {
 			cardSubType: 'mascot',
 			isLimited: false,
 			tags: ["#白上'sキャラクター"],
-			abilityText:
-				'このマスコットが付いているホロメンのHP+10。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\nこのホロメンが相手のホロメンをダウンさせた時、自分のエールデッキの上から1枚を自分のホロメンに送る。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このマスコットが付いているホロメンのHP+10。\n\n◆〈白上フブキ〉に付いていたら能力追加\n\nこのホロメンが相手のホロメンをダウンさせた時、自分のエールデッキの上から1枚を自分のホロメンに送る。\n\nマスコットは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2075,
 			officialName: 'ありよりのアリゲーター',
 			officialImage: '/wp-content/images/cardlist/hSD14/hSD14-011_C.png',

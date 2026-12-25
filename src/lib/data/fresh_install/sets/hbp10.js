@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP10-002',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル/サイン)',
 			nameEn: 'Ayunda Risu (Parallel/Signed)',
 			talents: ['risu'],
@@ -25,7 +26,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-002_SEC.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -33,6 +35,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP10-003',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル/サイン)',
 			nameEn: 'Aki Rosenthal (Parallel/Signed)',
 			talents: ['aki'],
@@ -41,7 +44,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-003_SEC.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -49,6 +53,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP10-004',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル/サイン)',
 			nameEn: 'Juufuutei Raden (Parallel/Signed)',
 			talents: ['raden'],
@@ -57,7 +62,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-004_SEC.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -65,6 +71,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP10-005',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル/サイン)',
 			nameEn: 'Ichijou Ririka (Parallel/Signed)',
 			talents: ['ririka'],
@@ -73,7 +80,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-005_SEC.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -81,6 +89,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP03-016',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル/HR)',
 			nameEn: 'Shishiro Botan (Parallel/HR)',
 			talents: ['botan'],
@@ -89,7 +98,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP03-016_HR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -97,6 +107,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP04-020',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル/HR)',
 			nameEn: 'Juufuutei Raden (Parallel/HR)',
 			talents: ['raden'],
@@ -105,7 +116,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-020_HR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -113,6 +125,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP04-032',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル/HR)',
 			nameEn: 'Ichijou Ririka (Parallel/HR)',
 			talents: ['ririka'],
@@ -121,7 +134,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-032_HR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -129,6 +143,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP04-050',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ(パラレル/HR)',
 			nameEn: 'Shiori Novella (Parallel/HR)',
 			talents: ['novella'],
@@ -137,7 +152,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-050_HR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -145,6 +161,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hSD10-007',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル/HR)',
 			nameEn: 'Kikirara Vivi (Parallel/HR)',
 			talents: ['vivi'],
@@ -153,7 +170,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hSD10-007_HR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -161,6 +179,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hSD13-008',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン(パラレル/HR)',
 			nameEn: 'Gigi Murin (Parallel/HR)',
 			talents: ['gigi'],
@@ -169,7 +188,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hSD13-008_HR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -177,6 +197,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP10-001',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル)',
 			nameEn: 'Shishiro Botan (Parallel)',
 			talents: ['botan'],
@@ -185,7 +206,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-001_OUR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -193,6 +215,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP10-002',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -201,7 +224,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-002_OUR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -209,6 +233,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP10-003',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル)',
 			nameEn: 'Aki Rosenthal (Parallel)',
 			talents: ['aki'],
@@ -217,7 +242,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-003_OUR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -225,6 +251,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP10-004',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -233,7 +260,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-004_OUR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -241,6 +269,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP10-005',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -249,7 +278,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-005_OUR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -257,6 +287,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP10-006',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり(パラレル)',
 			nameEn: 'Suzuna Tsuzuri (Parallel)',
 			talents: ['tsuzuri'],
@@ -265,7 +296,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-006_OUR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -273,6 +305,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-013',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル)',
 			nameEn: 'Shishiro Botan (Parallel)',
 			talents: ['botan'],
@@ -281,7 +314,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-013_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -289,6 +323,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-017',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら(パラレル)',
 			nameEn: 'Usada Pekora (Parallel)',
 			talents: ['pekora'],
@@ -297,7 +332,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-017_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -305,6 +341,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-026',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -313,7 +350,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-026_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -321,6 +359,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-030',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ(パラレル)',
 			nameEn: 'Himemori Luna (Parallel)',
 			talents: ['luna'],
@@ -329,7 +368,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-030_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -337,6 +377,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-039',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル)',
 			nameEn: 'Aki Rosenthal (Parallel)',
 			talents: ['aki'],
@@ -345,7 +386,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-039_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -353,6 +395,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-045',
 			isReprint: false,
+			isErrata: false,
 			name: '百灯キョーコ(パラレル)',
 			nameEn: 'Hyakuto Kyoko (Parallel)',
 			talents: ['kyoko'],
@@ -361,7 +404,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-045_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -369,6 +413,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-052',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -377,7 +422,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-052_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -385,6 +431,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-058',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢(パラレル)',
 			nameEn: 'Mizumiya Su (Parallel)',
 			talents: ['su'],
@@ -393,7 +440,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-058_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -401,6 +449,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-065',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -409,7 +458,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-065_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -417,6 +467,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-071',
 			isReprint: false,
+			isErrata: false,
 			name: '熱千めら(パラレル)',
 			nameEn: 'Achichi Mela (Parallel)',
 			talents: ['mela'],
@@ -425,7 +476,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-071_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -433,6 +485,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-078',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり(パラレル)',
 			nameEn: 'Suzuna Tsuzuri (Parallel)',
 			talents: ['tsuzuri'],
@@ -441,7 +494,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-078_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -449,6 +503,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP10-084',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎(パラレル)',
 			nameEn: 'Koganei Niko (Parallel)',
 			talents: ['niko'],
@@ -457,7 +512,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-084_UR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -465,6 +521,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP08-101',
 			isReprint: true,
+			isErrata: false,
 			name: 'We are ReGLOSS(パラレル/hBP10)',
 			nameEn: 'We are ReGLOSS (Parallel/hBP10)',
 			talents: [],
@@ -473,7 +530,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP08-101_SR.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -481,6 +539,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-011',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル)',
 			nameEn: 'Shishiro Botan (Parallel)',
 			talents: ['botan'],
@@ -489,7 +548,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-011_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -497,6 +557,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-013',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル)',
 			nameEn: 'Shishiro Botan (Parallel)',
 			talents: ['botan'],
@@ -505,7 +566,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-013_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -513,6 +575,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-016',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら(パラレル)',
 			nameEn: 'Usada Pekora (Parallel)',
 			talents: ['pekora'],
@@ -521,7 +584,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-016_SR.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -529,6 +593,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-017',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら(パラレル)',
 			nameEn: 'Usada Pekora (Parallel)',
 			talents: ['pekora'],
@@ -537,7 +602,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-017_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -545,6 +611,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-018',
 			isReprint: false,
+			isErrata: false,
 			name: 'IRyS(パラレル)',
 			nameEn: 'IRyS (Parallel)',
 			talents: ['irys'],
@@ -553,7 +620,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-018_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -561,6 +629,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-019',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -569,7 +638,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-019_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -577,6 +647,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-024',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -585,7 +656,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-024_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -593,6 +665,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-026',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -601,7 +674,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-026_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -609,6 +683,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-029',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ(パラレル)',
 			nameEn: 'Himemori Luna (Parallel)',
 			talents: ['luna'],
@@ -617,7 +692,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-029_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -625,6 +701,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-030',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ(パラレル)',
 			nameEn: 'Himemori Luna (Parallel)',
 			talents: ['luna'],
@@ -633,7 +710,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-030_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -641,6 +719,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-031',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン(パラレル)',
 			nameEn: 'Cecilia Immergreen (Parallel)',
 			talents: ['cecilia'],
@@ -649,7 +728,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-031_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -657,6 +737,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-032',
 			isReprint: false,
+			isErrata: false,
 			name: '輪堂千速(パラレル)',
 			nameEn: 'Wado Chisato (Parallel)',
 			talents: ['chisato'],
@@ -665,7 +746,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-032_SR.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -673,6 +755,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-037',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル)',
 			nameEn: 'Aki Rosenthal (Parallel)',
 			talents: ['aki'],
@@ -681,7 +764,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-037_SR.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -689,6 +773,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-039',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル)',
 			nameEn: 'Aki Rosenthal (Parallel)',
 			talents: ['aki'],
@@ -697,7 +782,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-039_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -705,6 +791,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-040',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ(パラレル)',
 			nameEn: 'Sakura Miko (Parallel)',
 			talents: ['miko'],
@@ -713,7 +800,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-040_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -721,6 +809,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-042',
 			isReprint: false,
+			isErrata: false,
 			name: 'モココ・アビスガード(パラレル)',
 			nameEn: 'Mococo Abyssgard (Parallel)',
 			talents: ['mococo'],
@@ -729,7 +818,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-042_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -737,6 +827,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-044',
 			isReprint: false,
+			isErrata: false,
 			name: '百灯キョーコ(パラレル)',
 			nameEn: 'Hyakuto Kyoko (Parallel)',
 			talents: ['kyoko'],
@@ -745,7 +836,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-044_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -753,6 +845,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-045',
 			isReprint: false,
+			isErrata: false,
 			name: '百灯キョーコ(パラレル)',
 			nameEn: 'Hyakuto Kyoko (Parallel)',
 			talents: ['kyoko'],
@@ -761,7 +854,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-045_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -769,6 +863,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-050',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -777,7 +872,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-050_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -785,6 +881,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-052',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -793,7 +890,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-052_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -801,6 +899,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-054',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ(パラレル)',
 			nameEn: 'Shiori Novella (Parallel)',
 			talents: ['novella'],
@@ -809,7 +908,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-054_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -817,6 +917,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-055',
 			isReprint: false,
+			isErrata: false,
 			name: 'フワワ・アビスガード(パラレル)',
 			nameEn: 'Fuwawa Abyssgard (Parallel)',
 			talents: ['fuwawa'],
@@ -825,7 +926,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-055_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -833,6 +935,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-057',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢(パラレル)',
 			nameEn: 'Mizumiya Su (Parallel)',
 			talents: ['su'],
@@ -841,7 +944,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-057_SR.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -849,6 +953,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-058',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢(パラレル)',
 			nameEn: 'Mizumiya Su (Parallel)',
 			talents: ['su'],
@@ -857,7 +962,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-058_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -865,6 +971,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-063',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -873,7 +980,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-063_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -881,6 +989,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-065',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -889,7 +998,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-065_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -897,6 +1007,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-066',
 			isReprint: false,
+			isErrata: false,
 			name: '鷹嶺ルイ(パラレル)',
 			nameEn: 'Takane Lui (Parallel)',
 			talents: ['lui'],
@@ -905,7 +1016,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-066_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -913,6 +1025,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-067',
 			isReprint: false,
+			isErrata: false,
 			name: '一伊那尓栖(パラレル)',
 			nameEn: "Ninomae Ina'nis (Parallel)",
 			talents: ['inanis'],
@@ -921,7 +1034,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-067_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -929,6 +1043,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-070',
 			isReprint: false,
+			isErrata: false,
 			name: '熱千めら(パラレル)',
 			nameEn: 'Achichi Mela (Parallel)',
 			talents: ['mela'],
@@ -937,7 +1052,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-070_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -945,6 +1061,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-071',
 			isReprint: false,
+			isErrata: false,
 			name: '熱千めら(パラレル)',
 			nameEn: 'Achichi Mela (Parallel)',
 			talents: ['mela'],
@@ -953,7 +1070,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-071_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -961,6 +1079,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-076',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり(パラレル)',
 			nameEn: 'Suzuna Tsuzuri (Parallel)',
 			talents: ['tsuzuri'],
@@ -969,7 +1088,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-076_SR.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -977,6 +1097,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-078',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり(パラレル)',
 			nameEn: 'Suzuna Tsuzuri (Parallel)',
 			talents: ['tsuzuri'],
@@ -985,7 +1106,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-078_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -993,6 +1115,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-080',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン(パラレル)',
 			nameEn: 'Gigi Murin (Parallel)',
 			talents: ['gigi'],
@@ -1001,7 +1124,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-080_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1009,6 +1133,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-081',
 			isReprint: false,
+			isErrata: false,
 			name: '音乃瀬奏(パラレル)',
 			nameEn: 'Otonose Kanade (Parallel)',
 			talents: ['kanade'],
@@ -1017,7 +1142,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-081_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1025,6 +1151,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-083',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎(パラレル)',
 			nameEn: 'Koganei Niko (Parallel)',
 			talents: ['niko'],
@@ -1033,7 +1160,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-083_SR.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1041,6 +1169,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP10-084',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎(パラレル)',
 			nameEn: 'Koganei Niko (Parallel)',
 			talents: ['niko'],
@@ -1049,7 +1178,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-084_SR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1057,6 +1187,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-091',
 			isReprint: true,
+			isErrata: false,
 			name: '限界飯(パラレル/hBP10)',
 			nameEn: 'Struggle Meal (Parallel/hBP10)',
 			talents: [],
@@ -1065,7 +1196,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-091_S_02.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1073,6 +1205,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-007',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル)',
 			nameEn: 'Shishiro Botan (Parallel)',
 			talents: ['botan'],
@@ -1081,7 +1214,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-007_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1089,6 +1223,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-009',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル)',
 			nameEn: 'Shishiro Botan (Parallel)',
 			talents: ['botan'],
@@ -1097,7 +1232,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-009_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1105,6 +1241,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-010',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル)',
 			nameEn: 'Shishiro Botan (Parallel)',
 			talents: ['botan'],
@@ -1113,7 +1250,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-010_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1121,6 +1259,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-012',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル)',
 			nameEn: 'Shishiro Botan (Parallel)',
 			talents: ['botan'],
@@ -1129,7 +1268,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-012_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1137,6 +1277,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-014',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -1145,7 +1286,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-014_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1153,6 +1295,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-015',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら(パラレル)',
 			nameEn: 'Usada Pekora (Parallel)',
 			talents: ['pekora'],
@@ -1161,7 +1304,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-015_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1169,6 +1313,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-020',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -1177,7 +1322,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-020_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1185,6 +1331,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-022',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -1193,7 +1340,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-022_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1201,6 +1349,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-023',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -1209,7 +1358,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-023_U.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1217,6 +1367,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-025',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -1225,7 +1376,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-025_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1233,6 +1385,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-027',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -1241,7 +1394,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-027_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1249,6 +1403,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-028',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ(パラレル)',
 			nameEn: 'Himemori Luna (Parallel)',
 			talents: ['luna'],
@@ -1257,7 +1412,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-028_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1265,6 +1421,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-033',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル)',
 			nameEn: 'Aki Rosenthal (Parallel)',
 			talents: ['aki'],
@@ -1273,7 +1430,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-033_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1281,6 +1439,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-035',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル)',
 			nameEn: 'Aki Rosenthal (Parallel)',
 			talents: ['aki'],
@@ -1289,7 +1448,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-035_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1297,6 +1457,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-036',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル)',
 			nameEn: 'Aki Rosenthal (Parallel)',
 			talents: ['aki'],
@@ -1305,7 +1466,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-036_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1313,6 +1475,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-038',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル)',
 			nameEn: 'Aki Rosenthal (Parallel)',
 			talents: ['aki'],
@@ -1321,7 +1484,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-038_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1329,6 +1493,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-041',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -1337,7 +1502,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-041_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1345,6 +1511,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-043',
 			isReprint: false,
+			isErrata: false,
 			name: '百灯キョーコ(パラレル)',
 			nameEn: 'Hyakuto Kyoko (Parallel)',
 			talents: ['kyoko'],
@@ -1353,7 +1520,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-043_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1361,6 +1529,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-046',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -1369,7 +1538,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-046_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1377,6 +1547,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-048',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -1385,7 +1556,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-048_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1393,6 +1565,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-049',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -1401,7 +1574,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-049_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1409,6 +1583,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-051',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -1417,7 +1592,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-051_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1425,6 +1601,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-053',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -1433,7 +1610,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-053_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1441,6 +1619,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-056',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢(パラレル)',
 			nameEn: 'Mizumiya Su (Parallel)',
 			talents: ['su'],
@@ -1449,7 +1628,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-056_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1457,6 +1637,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-059',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1465,7 +1646,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-059_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1473,6 +1655,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-061',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1481,7 +1664,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-061_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1489,6 +1673,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-062',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1497,7 +1682,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-062_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1505,6 +1691,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-064',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1513,7 +1700,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-064_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1521,6 +1709,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-068',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -1529,7 +1718,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-068_U.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1537,6 +1727,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-069',
 			isReprint: false,
+			isErrata: false,
 			name: '熱千めら(パラレル)',
 			nameEn: 'Achichi Mela (Parallel)',
 			talents: ['mela'],
@@ -1545,7 +1736,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-069_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1553,6 +1745,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-072',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり(パラレル)',
 			nameEn: 'Suzuna Tsuzuri (Parallel)',
 			talents: ['tsuzuri'],
@@ -1561,7 +1754,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-072_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1569,6 +1763,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-074',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり(パラレル)',
 			nameEn: 'Suzuna Tsuzuri (Parallel)',
 			talents: ['tsuzuri'],
@@ -1577,7 +1772,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-074_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1585,6 +1781,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-075',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり(パラレル)',
 			nameEn: 'Suzuna Tsuzuri (Parallel)',
 			talents: ['tsuzuri'],
@@ -1593,7 +1790,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-075_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1601,6 +1799,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-077',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり(パラレル)',
 			nameEn: 'Suzuna Tsuzuri (Parallel)',
 			talents: ['tsuzuri'],
@@ -1609,7 +1808,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-077_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1617,6 +1817,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-079',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -1625,7 +1826,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-079_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1633,6 +1835,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-082',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎(パラレル)',
 			nameEn: 'Koganei Niko (Parallel)',
 			talents: ['niko'],
@@ -1641,7 +1844,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-082_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1649,6 +1853,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-085',
 			isReprint: false,
+			isErrata: false,
 			name: 'バトルパソコン(パラレル)',
 			nameEn: 'Battle PC (Parallel)',
 			talents: [],
@@ -1657,7 +1862,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-085_C.png',
 			cardType: 'support',
 			cardSubType: 'item',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1665,6 +1871,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-086',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダモード(パラレル)',
 			nameEn: 'Ayunda Mode (Parallel)',
 			talents: [],
@@ -1673,7 +1880,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-086_B_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1681,6 +1889,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-087',
 			isReprint: false,
+			isErrata: false,
 			name: '言えぬ(パラレル)',
 			nameEn: 'Cannot Say (Parallel)',
 			talents: [],
@@ -1689,7 +1898,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-087_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1697,6 +1907,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-088',
 			isReprint: false,
+			isErrata: false,
 			name: 'お届け先（ターゲット）はーあなた、ですね？(パラレル)',
 			nameEn: 'Your Delivery Target Is... You, Right? (Parallel)',
 			talents: [],
@@ -1705,7 +1916,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-088_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1713,6 +1925,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-089',
 			isReprint: false,
+			isErrata: false,
 			name: '皆勤賞(パラレル)',
 			nameEn: 'Perfect Attendance Award (Parallel)',
 			talents: [],
@@ -1721,7 +1934,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-089_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1729,6 +1943,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-091',
 			isReprint: false,
+			isErrata: false,
 			name: '月曜日ちゃん(パラレル)',
 			nameEn: 'Monday-chan (Parallel)',
 			talents: [],
@@ -1737,7 +1952,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-091_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1745,6 +1961,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-092',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白杯(パラレル)',
 			nameEn: 'Shishiro Cup (Parallel)',
 			talents: [],
@@ -1753,7 +1970,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-092_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1761,6 +1979,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-094',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでんの美術館巡り(パラレル)',
 			nameEn: "Juufuutei Raden's Art Museum Tour (Parallel)",
 			talents: ['raden'],
@@ -1769,7 +1988,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-094_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1777,6 +1997,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-095',
 			isReprint: false,
+			isErrata: false,
 			name: 'チキン温め会場(パラレル)',
 			nameEn: 'Chicken Warming Venue (Parallel)',
 			talents: [],
@@ -1785,7 +2006,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-095_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1793,6 +2015,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-096',
 			isReprint: false,
+			isErrata: false,
 			name: '貯金箱籠城ASMR(パラレル)',
 			nameEn: 'Piggy Bank Siege ASMR (Parallel)',
 			talents: [],
@@ -1801,7 +2024,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-096_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1809,6 +2033,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-097',
 			isReprint: false,
+			isErrata: false,
 			name: '莉々華が作ったご飯食べられるよね？(パラレル)',
 			nameEn: 'You Can Eat the Food Ririka Made, Right? (Parallel)',
 			talents: [],
@@ -1817,7 +2042,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-097_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1825,6 +2051,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-098',
 			isReprint: false,
+			isErrata: false,
 			name: 'Ririka’s Kitchen(パラレル)',
 			nameEn: "Ririka's Kitchen (Parallel)",
 			talents: [],
@@ -1833,7 +2060,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-098_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1841,6 +2069,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-099',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたんのアケコン(パラレル)',
 			nameEn: "Shishiro Botan's Arcade Stick (Parallel)",
 			talents: ['botan'],
@@ -1849,7 +2078,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-099_C.png',
 			cardType: 'support',
 			cardSubType: 'tool',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1857,6 +2087,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-100',
 			isReprint: false,
+			isErrata: false,
 			name: 'ティラノサウルス(パラレル)',
 			nameEn: 'Tyrannosaurus (Parallel)',
 			talents: ['aki'],
@@ -1865,7 +2096,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-100_C.png',
 			cardType: 'support',
 			cardSubType: 'tool',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1873,6 +2105,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-101',
 			isReprint: false,
+			isErrata: false,
 			name: 'プテラノドン(パラレル)',
 			nameEn: 'Pteranodon (Parallel)',
 			talents: ['aki'],
@@ -1881,7 +2114,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-101_U.png',
 			cardType: 'support',
 			cardSubType: 'tool',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1889,6 +2123,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP10-102',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづりのライフル(パラレル)',
 			nameEn: "Suzuna Tsuzuri's Rifle (Parallel)",
 			talents: ['tsuzuri'],
@@ -1897,7 +2132,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-102_C.png',
 			cardType: 'support',
 			cardSubType: 'tool',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1905,6 +2141,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP10-001',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -1913,7 +2150,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-001_OSR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1921,6 +2159,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP10-002',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -1929,7 +2168,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-002_OSR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1937,6 +2177,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP10-003',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -1945,7 +2186,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-003_OSR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1953,6 +2195,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP10-004',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -1961,7 +2204,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-004_OSR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1969,6 +2213,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP10-005',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -1977,7 +2222,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-005_OSR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -1985,6 +2231,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP10-006',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり',
 			nameEn: 'Suzuna Tsuzuri',
 			talents: ['tsuzuri'],
@@ -1993,7 +2240,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-006_OSR.png',
 			cardType: 'oshi',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2001,6 +2249,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-013',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -2009,7 +2258,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-013_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2017,6 +2267,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-017',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら',
 			nameEn: 'Usada Pekora',
 			talents: ['pekora'],
@@ -2025,7 +2276,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-017_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2033,6 +2285,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-026',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -2041,7 +2294,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-026_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2049,6 +2303,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-030',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ',
 			nameEn: 'Himemori Luna',
 			talents: ['luna'],
@@ -2057,7 +2312,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-030_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2065,6 +2321,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-039',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -2073,7 +2330,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-039_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2081,6 +2339,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-045',
 			isReprint: false,
+			isErrata: false,
 			name: '百灯キョーコ',
 			nameEn: 'Hyakuto Kyoko',
 			talents: ['kyoko'],
@@ -2089,7 +2348,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-045_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2097,6 +2357,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-052',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -2105,7 +2366,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-052_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2113,6 +2375,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-058',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢',
 			nameEn: 'Mizumiya Su',
 			talents: ['su'],
@@ -2121,7 +2384,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-058_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2129,6 +2393,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-065',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -2137,7 +2402,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-065_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2145,6 +2411,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-071',
 			isReprint: false,
+			isErrata: false,
 			name: '熱千めら',
 			nameEn: 'Achichi Mela',
 			talents: ['mela'],
@@ -2153,7 +2420,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-071_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2161,6 +2429,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-078',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり',
 			nameEn: 'Suzuna Tsuzuri',
 			talents: ['tsuzuri'],
@@ -2169,7 +2438,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-078_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2177,6 +2447,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP10-084',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎',
 			nameEn: 'Koganei Niko',
 			talents: ['niko'],
@@ -2185,7 +2456,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-084_RR.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2193,6 +2465,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-011',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -2201,7 +2474,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-011_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2209,6 +2483,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-016',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら',
 			nameEn: 'Usada Pekora',
 			talents: ['pekora'],
@@ -2217,7 +2492,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-016_R.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2225,6 +2501,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-018',
 			isReprint: false,
+			isErrata: false,
 			name: 'IRyS',
 			nameEn: 'IRyS',
 			talents: ['irys'],
@@ -2233,7 +2510,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-018_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2241,6 +2519,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-019',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -2249,7 +2528,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-019_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2257,6 +2537,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-024',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -2265,7 +2546,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-024_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2273,6 +2555,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-029',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ',
 			nameEn: 'Himemori Luna',
 			talents: ['luna'],
@@ -2281,7 +2564,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-029_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2289,6 +2573,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-031',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン',
 			nameEn: 'Cecilia Immergreen',
 			talents: ['cecilia'],
@@ -2297,7 +2582,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-031_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2305,6 +2591,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-032',
 			isReprint: false,
+			isErrata: false,
 			name: '輪堂千速',
 			nameEn: 'Wado Chisato',
 			talents: ['chisato'],
@@ -2313,7 +2600,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-032_R.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2321,6 +2609,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-037',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -2329,7 +2618,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-037_R.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2337,6 +2627,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-040',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -2345,7 +2636,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-040_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2353,6 +2645,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-042',
 			isReprint: false,
+			isErrata: false,
 			name: 'モココ・アビスガード',
 			nameEn: 'Mococo Abyssgard',
 			talents: ['mococo'],
@@ -2361,7 +2654,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-042_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2369,6 +2663,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-044',
 			isReprint: false,
+			isErrata: false,
 			name: '百灯キョーコ',
 			nameEn: 'Hyakuto Kyoko',
 			talents: ['kyoko'],
@@ -2377,7 +2672,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-044_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2385,6 +2681,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-050',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -2393,7 +2690,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-050_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2401,6 +2699,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-054',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -2409,7 +2708,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-054_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2417,6 +2717,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-055',
 			isReprint: false,
+			isErrata: false,
 			name: 'フワワ・アビスガード',
 			nameEn: 'Fuwawa Abyssgard',
 			talents: ['fuwawa'],
@@ -2425,7 +2726,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-055_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2433,6 +2735,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-057',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢',
 			nameEn: 'Mizumiya Su',
 			talents: ['su'],
@@ -2441,7 +2744,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-057_R.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2449,6 +2753,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-063',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -2457,7 +2762,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-063_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2465,6 +2771,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-066',
 			isReprint: false,
+			isErrata: false,
 			name: '鷹嶺ルイ',
 			nameEn: 'Takane Lui',
 			talents: ['lui'],
@@ -2473,7 +2780,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-066_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2481,6 +2789,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-067',
 			isReprint: false,
+			isErrata: false,
 			name: '一伊那尓栖',
 			nameEn: "Ninomae Ina'nis",
 			talents: ['inanis'],
@@ -2489,7 +2798,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-067_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2497,6 +2807,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-070',
 			isReprint: false,
+			isErrata: false,
 			name: '熱千めら',
 			nameEn: 'Achichi Mela',
 			talents: ['mela'],
@@ -2505,7 +2816,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-070_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2513,6 +2825,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-076',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり',
 			nameEn: 'Suzuna Tsuzuri',
 			talents: ['tsuzuri'],
@@ -2521,7 +2834,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-076_R.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2529,6 +2843,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-080',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -2537,7 +2852,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-080_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2545,6 +2861,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-081',
 			isReprint: false,
+			isErrata: false,
 			name: '音乃瀬奏',
 			nameEn: 'Otonose Kanade',
 			talents: ['kanade'],
@@ -2553,7 +2870,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-081_R.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2561,6 +2879,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP10-083',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎',
 			nameEn: 'Koganei Niko',
 			talents: ['niko'],
@@ -2569,7 +2888,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-083_R.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2577,6 +2897,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-008',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -2585,7 +2906,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-008_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2593,6 +2915,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-010',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -2601,7 +2924,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-010_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2609,6 +2933,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-012',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -2617,7 +2942,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-012_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2625,6 +2951,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-014',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -2633,7 +2960,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-014_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2641,6 +2969,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-021',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -2649,7 +2978,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-021_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2657,6 +2987,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-023',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -2665,7 +2996,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-023_U.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2673,6 +3005,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-025',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -2681,7 +3014,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-025_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2689,6 +3023,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-027',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -2697,7 +3032,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-027_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2705,6 +3041,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-034',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -2713,7 +3050,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-034_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2721,6 +3059,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-036',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -2729,7 +3068,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-036_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2737,6 +3077,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-038',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -2745,7 +3086,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-038_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2753,6 +3095,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-041',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -2761,7 +3104,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-041_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2769,6 +3113,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-047',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -2777,7 +3122,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-047_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2785,6 +3131,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-049',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -2793,7 +3140,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-049_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2801,6 +3149,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-051',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -2809,7 +3158,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-051_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2817,6 +3167,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-053',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -2825,7 +3176,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-053_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2833,6 +3185,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-060',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -2841,7 +3194,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-060_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2849,6 +3203,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-062',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -2857,7 +3212,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-062_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2865,6 +3221,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-064',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -2873,7 +3230,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-064_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2881,6 +3239,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-068',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -2889,7 +3248,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-068_U.png',
 			cardType: 'holomem',
 			cardSubType: 'buzz',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2897,6 +3257,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-073',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり',
 			nameEn: 'Suzuna Tsuzuri',
 			talents: ['tsuzuri'],
@@ -2905,7 +3266,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-073_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2913,6 +3275,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-075',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり',
 			nameEn: 'Suzuna Tsuzuri',
 			talents: ['tsuzuri'],
@@ -2921,7 +3284,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-075_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2929,6 +3293,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-077',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり',
 			nameEn: 'Suzuna Tsuzuri',
 			talents: ['tsuzuri'],
@@ -2937,7 +3302,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-077_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2945,6 +3311,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-079',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -2953,7 +3320,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-079_U.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2961,6 +3329,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-086',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダモード',
 			nameEn: 'Ayunda Mode',
 			talents: [],
@@ -2969,7 +3338,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-086_B_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2977,6 +3347,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-088',
 			isReprint: false,
+			isErrata: false,
 			name: 'お届け先（ターゲット）はーあなた、ですねっ？',
 			nameEn: 'Your Delivery Target Is... You, Right?',
 			talents: [],
@@ -2985,7 +3356,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-088_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -2993,6 +3365,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-092',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白杯',
 			nameEn: 'Shishiro Cup',
 			talents: [],
@@ -3001,7 +3374,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-092_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3009,6 +3383,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-093',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでんの博物館巡り',
 			nameEn: "Juufuutei Raden's Museum Tour",
 			talents: ['raden'],
@@ -3017,7 +3392,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-093_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3025,6 +3401,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-097',
 			isReprint: false,
+			isErrata: false,
 			name: '莉々華が作ったご飯食べられるよね？',
 			nameEn: 'You Can Eat the Food Ririka Made, Right?',
 			talents: [],
@@ -3033,7 +3410,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-097_U.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3041,6 +3419,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP10-101',
 			isReprint: false,
+			isErrata: false,
 			name: 'プテラノドン',
 			nameEn: 'Pteranodon',
 			talents: ['aki'],
@@ -3049,7 +3428,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-101_U.png',
 			cardType: 'support',
 			cardSubType: 'tool',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3057,6 +3437,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-032',
 			isReprint: true,
+			isErrata: false,
 			name: 'アキ・ローゼンタール(パラレル/hBP10)',
 			nameEn: 'Aki Rosenthal (Parallel/hBP10)',
 			talents: ['aki'],
@@ -3065,7 +3446,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP01-032_C_03.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3073,6 +3455,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-038',
 			isReprint: true,
+			isErrata: false,
 			name: '兎田ぺこら(パラレル/hBP10)',
 			nameEn: 'Usada Pekora (Parallel/hBP10)',
 			talents: ['pekora'],
@@ -3081,7 +3464,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP01-038_C_03.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3089,6 +3473,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP03-009',
 			isReprint: true,
+			isErrata: false,
 			name: '姫森ルーナ(パラレル/hBP10)',
 			nameEn: 'Himemori Luna (Parallel/hBP10)',
 			talents: ['luna'],
@@ -3097,7 +3482,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP03-009_C_03.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3105,6 +3491,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP03-016',
 			isReprint: true,
+			isErrata: false,
 			name: '獅白ぼたん(パラレル/hBP10)',
 			nameEn: 'Shishiro Botan (Parallel/hBP10)',
 			talents: ['botan'],
@@ -3113,7 +3500,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP03-016_C_02.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3121,6 +3509,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP03-073',
 			isReprint: true,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル/hBP10)',
 			nameEn: 'Ayunda Risu (Parallel/hBP10)',
 			talents: ['risu'],
@@ -3129,7 +3518,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP03-073_C_02.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3137,6 +3527,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-020',
 			isReprint: true,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル/hBP10)',
 			nameEn: 'Juufuutei Raden (Parallel/hBP10)',
 			talents: ['raden'],
@@ -3145,7 +3536,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-020_C_02.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3153,6 +3545,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-032',
 			isReprint: true,
+			isErrata: false,
 			name: '一条莉々華(パラレル/hBP10)',
 			nameEn: 'Ichijou Ririka (Parallel/hBP10)',
 			talents: ['ririka'],
@@ -3161,7 +3554,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-032_C_02.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3169,6 +3563,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-007',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -3177,7 +3572,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-007_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3185,6 +3581,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-009',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -3193,7 +3590,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-009_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3201,6 +3599,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-015',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら',
 			nameEn: 'Usada Pekora',
 			talents: ['pekora'],
@@ -3209,7 +3608,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-015_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3217,6 +3617,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-020',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -3225,7 +3626,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-020_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3233,6 +3635,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-022',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -3241,7 +3644,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-022_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3249,6 +3653,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-028',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ',
 			nameEn: 'Himemori Luna',
 			talents: ['luna'],
@@ -3257,7 +3662,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-028_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3265,6 +3671,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-033',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -3273,7 +3680,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-033_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3281,6 +3689,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-035',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -3289,7 +3698,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-035_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3297,6 +3707,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-043',
 			isReprint: false,
+			isErrata: false,
 			name: '百灯キョーコ',
 			nameEn: 'Hyakuto Kyoko',
 			talents: ['kyoko'],
@@ -3305,7 +3716,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-043_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3313,6 +3725,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-046',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -3321,7 +3734,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-046_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3329,6 +3743,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-048',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -3337,7 +3752,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-048_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3345,6 +3761,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-056',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢',
 			nameEn: 'Mizumiya Su',
 			talents: ['su'],
@@ -3353,7 +3770,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-056_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3361,6 +3779,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-059',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -3369,7 +3788,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-059_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3377,6 +3797,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-061',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -3385,7 +3806,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-061_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3393,6 +3815,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-069',
 			isReprint: false,
+			isErrata: false,
 			name: '熱千めら',
 			nameEn: 'Achichi Mela',
 			talents: ['mela'],
@@ -3401,7 +3824,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-069_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3409,6 +3833,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-072',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり',
 			nameEn: 'Suzuna Tsuzuri',
 			talents: ['tsuzuri'],
@@ -3417,7 +3842,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-072_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3425,6 +3851,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-074',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづり',
 			nameEn: 'Suzuna Tsuzuri',
 			talents: ['tsuzuri'],
@@ -3433,7 +3860,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-074_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3441,6 +3869,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-082',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎',
 			nameEn: 'Koganei Niko',
 			talents: ['niko'],
@@ -3449,7 +3878,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-082_C.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3457,6 +3887,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-085',
 			isReprint: false,
+			isErrata: false,
 			name: 'バトルパソコン',
 			nameEn: 'Battle PC',
 			talents: [],
@@ -3465,7 +3896,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-085_C.png',
 			cardType: 'support',
 			cardSubType: 'item',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3473,6 +3905,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-087',
 			isReprint: false,
+			isErrata: false,
 			name: '言えぬ',
 			nameEn: 'Cannot Say',
 			talents: [],
@@ -3481,7 +3914,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-087_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3489,6 +3923,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-089',
 			isReprint: false,
+			isErrata: false,
 			name: '皆勤賞',
 			nameEn: 'Perfect Attendance Award',
 			talents: [],
@@ -3497,7 +3932,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-089_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3505,6 +3941,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-090',
 			isReprint: false,
+			isErrata: false,
 			name: '狐族密会',
 			nameEn: 'Fox Clan Secret Meeting',
 			talents: [],
@@ -3513,7 +3950,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-090_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3521,6 +3959,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-091',
 			isReprint: false,
+			isErrata: false,
 			name: '月曜日ちゃん',
 			nameEn: 'Monday-chan',
 			talents: [],
@@ -3529,7 +3968,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-091_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3537,6 +3977,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-094',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでんの美術館巡り',
 			nameEn: "Juufuutei Raden's Art Museum Tour",
 			talents: ['raden'],
@@ -3545,7 +3986,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-094_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3553,6 +3995,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-095',
 			isReprint: false,
+			isErrata: false,
 			name: 'チキン温め会場',
 			nameEn: 'Chicken Warming Venue',
 			talents: [],
@@ -3561,7 +4004,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-095_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3569,6 +4013,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-096',
 			isReprint: false,
+			isErrata: false,
 			name: '貯金箱籠城ASMR',
 			nameEn: 'Piggy Bank Siege ASMR',
 			talents: [],
@@ -3577,7 +4022,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-096_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3585,6 +4031,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-098',
 			isReprint: false,
+			isErrata: false,
 			name: 'Ririka’s Kitchen',
 			nameEn: "Ririka's Kitchen",
 			talents: [],
@@ -3593,7 +4040,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-098_C.png',
 			cardType: 'support',
 			cardSubType: 'event',
-			isLimited: true
+			isLimited: true,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3601,6 +4049,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-099',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたんのアケコン',
 			nameEn: "Shishiro Botan's Arcade Stick",
 			talents: ['botan'],
@@ -3609,7 +4058,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-099_C.png',
 			cardType: 'support',
 			cardSubType: 'tool',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3617,6 +4067,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-100',
 			isReprint: false,
+			isErrata: false,
 			name: 'ティラノサウルス',
 			nameEn: 'Tyrannosaurus',
 			talents: ['aki'],
@@ -3625,7 +4076,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-100_C.png',
 			cardType: 'support',
 			cardSubType: 'tool',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3633,6 +4085,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP10-102',
 			isReprint: false,
+			isErrata: false,
 			name: '鈴鳴つづりのライフル',
 			nameEn: "Suzuna Tsuzuri's Rifle",
 			talents: ['tsuzuri'],
@@ -3641,7 +4094,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-102_C.png',
 			cardType: 'support',
 			cardSubType: 'tool',
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3649,6 +4103,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD11-002',
 			isReprint: true,
+			isErrata: false,
 			name: '虎金妃笑虎(パラレル/hBP10)',
 			nameEn: 'Koganei Niko (Parallel/hBP10)',
 			talents: ['niko'],
@@ -3657,7 +4112,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hSD11-002_C_03.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3665,6 +4121,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD11-007',
 			isReprint: true,
+			isErrata: false,
 			name: '水宮枢(パラレル/hBP10)',
 			nameEn: 'Mizumiya Su (Parallel/hBP10)',
 			talents: ['su'],
@@ -3673,7 +4130,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hSD11-007_C_03.png',
 			cardType: 'holomem',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3681,6 +4139,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY01-016',
 			isReprint: false,
+			isErrata: false,
 			name: '白エール(獅白ぼたん)',
 			nameEn: 'White Cheer (Shishiro Botan)',
 			talents: ['botan'],
@@ -3689,7 +4148,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY01-016_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3697,6 +4157,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY02-014',
 			isReprint: false,
+			isErrata: false,
 			name: '緑エール(アユンダ・リス)',
 			nameEn: 'Green Cheer (Ayunda Risu)',
 			talents: ['risu'],
@@ -3705,7 +4166,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY02-014_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3713,6 +4175,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY03-019',
 			isReprint: false,
+			isErrata: false,
 			name: '赤エール(赤井はあと)',
 			nameEn: 'Red Cheer (Akai Haato)',
 			talents: ['haato'],
@@ -3721,7 +4184,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY03-019_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3729,6 +4193,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY04-016',
 			isReprint: false,
+			isErrata: false,
 			name: '青エール(シオリ・ノヴェラ)',
 			nameEn: 'Blue Cheer (Shiori Novella)',
 			talents: ['novella'],
@@ -3737,7 +4202,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY04-016_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3745,6 +4211,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY05-013',
 			isReprint: false,
+			isErrata: false,
 			name: '紫エール(一伊那尓栖)',
 			nameEn: "Purple Cheer (Ninomae Ina'nis)",
 			talents: ['inanis'],
@@ -3753,7 +4220,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY05-013_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp10',
@@ -3761,6 +4229,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY06-013',
 			isReprint: false,
+			isErrata: false,
 			name: '黄エール(音乃瀬奏)',
 			nameEn: 'Yellow Cheer (Otonose Kanade)',
 			talents: ['kanade'],
@@ -3769,7 +4238,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY06-013_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		}
 	]
 };

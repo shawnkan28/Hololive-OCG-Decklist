@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD05-001',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'White Microphone',
-				text: '[holo Power：-2]White Microphone[1/Turn]During this turn, your white center holomem gets Arts+20.'
-			},
-			spOshiSkill: {
-				name: 'Quick Guard',
-				text: "[holo Power：-1]Quick Guard[1/Game]During your opponent's turn, usable if your white holomem would take damage from your opponent:That holomem takes -20 damage."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]White Microphone[1/Turn]During this turn, your white center holomem gets Arts+20.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-1]Quick Guard[1/Game]During your opponent's turn, usable if your white holomem would take damage from your opponent:That holomem takes -20 damage."
+				}
+			],
 			officialId: 818,
 			officialName: 'Todoroki Hajime',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD05-009',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -59,8 +63,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Thunder of Deep Purple　80+\nIf your stage has a holomem with #ReGLOSS other than 〈Todoroki Hajime〉, this Arts gets+30.'
 				}
 			],
@@ -75,6 +80,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD05-008',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -88,12 +94,13 @@ export const cards = {
 			hp: 230,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "……I'm Starting to Look Like a Real Badass!　50\nDuring this turn, 1 Debut holomem with #ReGLOSS on your stage gets Arts+40."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 825,
 			officialName: 'Todoroki Hajime',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-008_R.png',
@@ -105,6 +112,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hPR-002',
 			isReprint: false,
+			isErrata: false,
 			name: 'ReGLOSS(パラレル/hSD05)',
 			nameEn: 'ReGLOSS',
 			talents: [],
@@ -114,7 +122,8 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			officialName: 'ReGLOSS'
+			officialName: 'ReGLOSS',
+			effects: []
 		},
 		{
 			set: 'hsd05',
@@ -122,6 +131,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD05-004',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -135,7 +145,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "ReGLOSS's resident badass　40" }],
+			effects: [{ type: 'arts_1', text: "ReGLOSS's resident badass　40" }],
 			officialId: 821,
 			officialName: 'Todoroki Hajime',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-004_U.png',
@@ -147,6 +157,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD05-007',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -160,7 +171,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Guts, Charm, and Being the Best　20' }],
+			effects: [{ type: 'arts_1', text: 'Guts, Charm, and Being the Best　20' }],
 			officialId: 824,
 			officialName: 'Todoroki Hajime',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-007_U.png'
@@ -171,6 +182,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD05-010',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -184,8 +196,9 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Lemme have a word　20\nYou may send 1 cheer from your archive to your holomem with #ReGLOSS.'
 				}
 			],
@@ -200,6 +213,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD05-011',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -213,7 +227,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "President's Oshi Duties　20" }],
+			effects: [{ type: 'arts_1', text: "President's Oshi Duties　20" }],
 			officialId: 828,
 			officialName: 'Ichijou Ririka',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-011_U.png',
@@ -225,6 +239,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD05-012',
 			isReprint: false,
+			isErrata: false,
 			name: '火威青',
 			nameEn: 'Hiodoshi Ao',
 			talents: ['ao'],
@@ -238,7 +253,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "You're the cutest in the world　20" }],
+			effects: [{ type: 'arts_1', text: "You're the cutest in the world　20" }],
 			officialId: 829,
 			officialName: 'Hiodoshi Ao',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-012_U.png',
@@ -250,6 +265,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD05-013',
 			isReprint: false,
+			isErrata: false,
 			name: '音乃瀬奏',
 			nameEn: 'Otonose Kanade',
 			talents: ['kanade'],
@@ -263,7 +279,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Gahaha　20' }],
+			effects: [{ type: 'arts_1', text: 'Gahaha　20' }],
 			officialId: 830,
 			officialName: 'Otonose Kanade',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-013_U.png',
@@ -275,6 +291,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD05-002',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -288,8 +305,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Vroom, vroom, vroom!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Vroom, vroom, vroom!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 819,
 			officialName: 'Todoroki Hajime',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-002_C.png'
@@ -300,6 +319,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD05-003',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -313,7 +333,7 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Stylish Badass　30' }],
+			effects: [{ type: 'arts_1', text: 'Stylish Badass　30' }],
 			officialId: 820,
 			officialName: 'Todoroki Hajime',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-003_C.png',
@@ -325,6 +345,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD05-005',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -338,7 +359,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'YOROSHIKU!　40' }, { text: 'Yus!　60' }],
+			effects: [
+				{ type: 'arts_1', text: 'YOROSHIKU!　40' },
+				{ type: 'arts_2', text: 'Yus!　60' }
+			],
 			officialId: 822,
 			officialName: 'Todoroki Hajime',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-005_C.png',
@@ -350,6 +374,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD05-006',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoroki Hajime',
 			talents: ['hajime'],
@@ -363,9 +388,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'The Light-Footed Todoroki Hajime　30' },
+			effects: [
+				{ type: 'arts_1', text: 'The Light-Footed Todoroki Hajime　30' },
 				{
+					type: 'arts_2',
 					text: 'Thaaank youuu　50+\nIf your stage has 3 or more holomem with #ReGLOSS and with different card names, this Arts gets +20.'
 				}
 			],
@@ -380,6 +406,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD05-014',
 			isReprint: false,
+			isErrata: false,
 			name: 'ばんぺん',
 			nameEn: 'Banpen',
 			talents: [],
@@ -389,8 +416,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈Todoroki Hajime〉\n\nThe holomem this mascot is attached to gets +20 HP.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈Todoroki Hajime〉\n\nThe holomem this mascot is attached to gets +20 HP.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 832,
 			officialName: 'Banpen',
 			officialImage: '/wp-content/images/cardlist/hSD05/EN_hSD05-014_C.png',

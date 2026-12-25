@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD07-001',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Yellow Microphone',
-				text: '[holo Power：-2]Yellow Microphone[1/Turn]During this turn, your yellow center holomem gets Arts+20.'
-			},
-			spOshiSkill: {
-				name: 'Leave the rest to me!',
-				text: '[holo Power：-1]Leave the rest to me![1/Game]Exchange your center holomem with 1 non-resting back holomem. Then, restore 30 HP to the holomem that moved to the back position.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Yellow Microphone[1/Turn]During this turn, your yellow center holomem gets Arts+20.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-1]Leave the rest to me![1/Game]Exchange your center holomem with 1 non-resting back holomem. Then, restore 30 HP to the holomem that moved to the back position.'
+				}
+			],
 			officialId: 847,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD07-009',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -59,7 +63,12 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Passionate Stage　70+\nIf your life is 3 or less, this Arts gets +70.' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'Passionate Stage　70+\nIf your life is 3 or less, this Arts gets +70.'
+				}
+			],
 			officialId: 855,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-009_RR.png',
@@ -71,6 +80,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD07-008',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -84,12 +94,13 @@ export const cards = {
 			hp: 250,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Elfriend Party　50\nYou may attach 1 〈Elfriend〉 from your archive to this holomem.'
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 854,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-008_R.png',
@@ -101,6 +112,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD07-004',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -114,8 +126,9 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Wonderful Life　30+\nIf your hand has less cards than your opponent's, this Arts gets +10."
 				}
 			],
@@ -130,6 +143,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD07-007',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア(エラッタ前)',
 			nameEn: 'Shiranui Flare (Pre-errata)',
 			talents: ['flare'],
@@ -143,7 +157,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Keep your Eyes on Me!　40' }],
+			effects: [{ type: 'arts_1', text: 'Keep your Eyes on Me!　40' }],
 			officialId: 853,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-007_U.png'
@@ -154,6 +168,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD07-007',
 			isReprint: false,
+			isErrata: true,
 			name: '不知火フレア(エラッタ後)',
 			nameEn: 'Shiranui Flare (Post-errata)',
 			talents: ['flare'],
@@ -167,7 +182,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Keep your Eyes on Me!　40' }],
+			effects: [{ type: 'arts_1', text: 'Keep your Eyes on Me!　40' }],
 			officialId: 853,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-007_U.png'
@@ -178,6 +193,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD07-010',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -191,7 +207,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'I want to Build Lots of Things　20' }],
+			effects: [{ type: 'arts_1', text: 'I want to Build Lots of Things　20' }],
 			officialId: 856,
 			officialName: 'Shirogane Noel',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-010_U.png'
@@ -202,6 +218,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD07-011',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -215,7 +232,7 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "The Demon Lord's Army is Gone　20" }],
+			effects: [{ type: 'arts_1', text: "The Demon Lord's Army is Gone　20" }],
 			officialId: 857,
 			officialName: 'Sakura Miko',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-011_U.png'
@@ -226,6 +243,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD07-012',
 			isReprint: false,
+			isErrata: false,
 			name: '尾丸ポルカ',
 			nameEn: 'Omaru Polka',
 			talents: ['polka'],
@@ -238,7 +256,7 @@ export const cards = {
 			tags: ['#JP', '#Gen 5', '#Kemomimi'],
 			hp: 50,
 			bloomLevel: 'Debut',
-			arts: [{ text: 'Prepare to Bury my Bones　20' }],
+			effects: [{ type: 'arts_1', text: 'Prepare to Bury my Bones　20' }],
 			officialId: 858,
 			officialName: 'Omaru Polka',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-012_U.png'
@@ -249,6 +267,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD07-013',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -262,7 +281,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Please hire me!!　20' }],
+			effects: [{ type: 'arts_1', text: 'Please hire me!!　20' }],
 			officialId: 859,
 			officialName: 'Hoshimachi Suisei',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-013_U.png'
@@ -273,6 +292,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD07-014',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火建設',
 			nameEn: 'Shiranui Construction',
 			talents: [],
@@ -282,8 +302,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Shiranui Flare〉, 〈Omaru Polka〉, 〈Sakura Miko〉, 〈Hoshimachi Suisei〉 and 〈Shirogane Noel〉 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Shiranui Flare〉, 〈Omaru Polka〉, 〈Sakura Miko〉, 〈Hoshimachi Suisei〉 and 〈Shirogane Noel〉 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 860,
 			officialName: 'Shiranui Construction',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-014_U.png',
@@ -295,6 +319,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD07-002',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -308,8 +333,11 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Noon-nui!　20' }, { text: 'This is Shiranui Flare!　60' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Noon-nui!　20' },
+				{ type: 'arts_2', text: 'This is Shiranui Flare!　60' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 848,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-002_C.png'
@@ -320,6 +348,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD07-003',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア(エラッタ前)',
 			nameEn: 'Shiranui Flare (Pre-errata)',
 			talents: ['flare'],
@@ -333,7 +362,7 @@ export const cards = {
 			hp: 50,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Going out with you　20' }],
+			effects: [{ type: 'arts_1', text: 'Going out with you　20' }],
 			officialId: 849,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-003_C.png',
@@ -345,6 +374,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD07-003',
 			isReprint: false,
+			isErrata: true,
 			name: '不知火フレア(エラッタ後)',
 			nameEn: 'Shiranui Flare (Post-errata)',
 			talents: ['flare'],
@@ -358,7 +388,7 @@ export const cards = {
 			hp: 50,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Going out with you　20' }],
+			effects: [{ type: 'arts_1', text: 'Going out with you　20' }],
 			officialId: 849,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-003_C.png',
@@ -370,6 +400,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD07-005',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -383,7 +414,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'From Me To You　30' }, { text: 'Tea time with you　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'From Me To You　30' },
+				{ type: 'arts_2', text: 'Tea time with you　50' }
+			],
 			officialId: 851,
 			officialName: 'Shiranui Flare',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-005_C.png',
@@ -395,6 +429,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD07-006',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -408,8 +443,11 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'I Love you the Most~ ♡　30+\nIf your life is 3 or less, this Arts gets +30.' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'I Love you the Most~ ♡　30+\nIf your life is 3 or less, this Arts gets +30.'
+				}
 			],
 			officialId: 852,
 			officialName: 'Shiranui Flare',
@@ -422,6 +460,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD07-015',
 			isReprint: false,
+			isErrata: false,
 			name: 'エルフレンド',
 			nameEn: 'Elfriend',
 			talents: [],
@@ -431,8 +470,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'fan',
 			isLimited: false,
-			abilityText:
-				'The holomem this fan is attached to gets +10 HP.\n\nYou may only attach this fan to your 〈Shiranui Flare〉, and you may attach any number of this fan per holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this fan is attached to gets +10 HP.\n\nYou may only attach this fan to your 〈Shiranui Flare〉, and you may attach any number of this fan per holomem.'
+				}
+			],
 			officialId: 861,
 			officialName: 'Elfriend',
 			officialImage: '/wp-content/images/cardlist/hSD07/EN_hSD07-015_C.png',

@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD06-001',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Green Microphone',
-				text: '[holo Power：-2]Green Microphone[1/Turn]During this turn, your green center holomem gets Arts+20.'
-			},
-			spOshiSkill: {
-				name: "We'll Do our Best!",
-				text: "[holo Power：-1]We'll Do our Best![1/Game]Restore 20 HP to all of your green holomem."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Green Microphone[1/Turn]During this turn, your green center holomem gets Arts+20.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-1]We'll Do our Best![1/Game]Restore 20 HP to all of your green holomem."
+				}
+			],
 			officialId: 833,
 			officialName: 'Kazama Iroha',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD06-007',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -59,8 +63,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "A genius, aren't I?　70+\nIf your stage has 5 or more cheers, this Arts gets +50."
 				}
 			],
@@ -75,6 +80,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD06-006',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -88,8 +94,10 @@ export const cards = {
 			hp: 220,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Ye will Rust on Thy Blade!　50' }],
-			extra: 'If this holomem is downed, you get life-2',
+			effects: [
+				{ type: 'arts_1', text: 'Ye will Rust on Thy Blade!　50' },
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
+			],
 			officialId: 840,
 			officialName: 'Kazama Iroha',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-006_R.png',
@@ -101,6 +109,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP01-050',
 			isReprint: true,
+			isErrata: false,
 			name: '風真いろは(パラレル/hSD06)',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -114,8 +123,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Bringing You Energy at Full Power!　20\nSend the top card of your cheer deck to your holomem with #holoX other than 〈Kazama Iroha〉.'
 				}
 			],
@@ -130,6 +140,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD06-003',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -143,8 +154,9 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Deadly Swing of the Blade　30+\nIf your center holomem's HP is reduced, this Arts gets +10."
 				}
 			],
@@ -159,6 +171,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD06-008',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -172,7 +185,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "How's That!　10" }],
+			effects: [{ type: 'arts_1', text: "How's That!　10" }],
 			officialId: 842,
 			officialName: 'Hakui Koyori',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-008_U.png',
@@ -184,6 +197,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD06-009',
 			isReprint: false,
+			isErrata: false,
 			name: '鷹嶺ルイ',
 			nameEn: 'Takane Lui',
 			talents: ['lui'],
@@ -197,8 +211,9 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Reliable Female Officer　20\nYou may return 1 Debut holomem with #holoX from your archive to hand.'
 				}
 			],
@@ -213,6 +228,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD06-010',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -226,8 +242,9 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Banquet of Madness　30+\n[Collab Position Only]If you used your SP Oshi skill during your main phase this turn, this Arts gets +50.'
 				}
 			],
@@ -242,6 +259,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-048',
 			isReprint: true,
+			isErrata: false,
 			name: '風真いろは(パラレル/hSD06)',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -255,8 +273,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Hear ye, it is I, Kazama Iroha!　20' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Hear ye, it is I, Kazama Iroha!　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 76,
 			officialName: 'Kazama Iroha',
 			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-048_C.png',
@@ -268,6 +288,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD06-002',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -281,7 +302,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Yes! Shing-Shing!!　20' }],
+			effects: [{ type: 'arts_1', text: 'Yes! Shing-Shing!!　20' }],
 			officialId: 835,
 			officialName: 'Kazama Iroha',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-002_C.png',
@@ -293,6 +314,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD06-004',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -306,7 +328,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Shy Bodyguard　60' }],
+			effects: [{ type: 'arts_1', text: 'Shy Bodyguard　60' }],
 			officialId: 837,
 			officialName: 'Kazama Iroha',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-004_C.png',
@@ -318,6 +340,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD06-005',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -331,7 +354,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Together with Kazama!　30' }],
+			effects: [{ type: 'arts_1', text: 'Together with Kazama!　30' }],
 			officialId: 838,
 			officialName: 'Kazama Iroha',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-005_C.png',
@@ -343,6 +366,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD06-011',
 			isReprint: false,
+			isErrata: false,
 			name: 'ﾁｬｷ丸',
 			nameEn: 'Chakimaru',
 			talents: [],
@@ -352,8 +376,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			abilityText:
-				"The holomem this tool is attached to gets Arts+10.\n\n ◆Additional ability if attached to a 1st or greater holomem 〈Kazama Iroha〉\n\n [1/Turn] During your opponent's turn, when this holomem takes damage, deal 20 special damage to your opponent's center holomem. However, your opponent's life does not reduce even if downed.\n\n Only 1 tool can be attached to each of your holomem.",
+			effects: [
+				{
+					type: 'ability',
+					text: "The holomem this tool is attached to gets Arts+10.\n\n ◆Additional ability if attached to a 1st or greater holomem 〈Kazama Iroha〉\n\n [1/Turn] During your opponent's turn, when this holomem takes damage, deal 20 special damage to your opponent's center holomem. However, your opponent's life does not reduce even if downed.\n\n Only 1 tool can be attached to each of your holomem."
+				}
+			],
 			officialId: 845,
 			officialName: 'Chakimaru',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-011_C.png',
@@ -365,6 +393,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD06-012',
 			isReprint: false,
+			isErrata: false,
 			name: 'ぽこべぇ',
 			nameEn: 'Pokobe',
 			talents: [],
@@ -374,8 +403,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets +10 HP.\n\n◆Additional ability if attached to 〈Kazama Iroha〉\n\nThe holomem this mascot is attached to gets +20 HP.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +10 HP.\n\n◆Additional ability if attached to 〈Kazama Iroha〉\n\nThe holomem this mascot is attached to gets +20 HP.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 846,
 			officialName: 'Pokobe',
 			officialImage: '/wp-content/images/cardlist/hSD06/EN_hSD06-012_C.png',

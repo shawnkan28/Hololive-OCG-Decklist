@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hSD13-001',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム',
 			nameEn: 'Elizabeth Rose Bloodflame',
 			talents: ['bloodflame'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Harbinger of Order',
-				text: '[holo Power：-3]Harbinger of Order[1/Turn] If 1 of your holomem would take Arts damage from your opponent, you may choose 1 red [Buzz or 2nd] holomem from your stage: The chosen holomem takes that damage instead.'
-			},
-			spOshiSkill: {
-				name: 'JUST LIKE THAT',
-				text: '[holo Power：-3]JUST LIKE THAT[1/Game] Place 1 holomem with #Justice from your archive on stage. Then, send 1~5 cheers from your archive to that holomem.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-3]Harbinger of Order[1/Turn] If 1 of your holomem would take Arts damage from your opponent, you may choose 1 red [Buzz or 2nd] holomem from your stage: The chosen holomem takes that damage instead.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-3]JUST LIKE THAT[1/Game] Place 1 holomem with #Justice from your archive on stage. Then, send 1~5 cheers from your archive to that holomem.'
+				}
+			],
 			officialId: 1703,
 			officialName: 'Elizabeth Rose Bloodflame',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-001_OSR.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hSD13-002',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -56,14 +60,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Boat Goes Binted',
-				text: "[holo Power：-1]Boat Goes Binted[1/Turn] Swap your opponent's center holomem and collab holomem."
-			},
-			spOshiSkill: {
-				name: 'Free-Spirited Chaser',
-				text: '[holo Power：-3]Free-Spirited Chaser[1/Game] Reveal 2 2nd holomem 〈Gigi Murin〉 from your deck, and place them on stage. Then, shuffle the deck. Send 1 cheer from your archive to each of your holomem.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-1]Boat Goes Binted[1/Turn] Swap your opponent's center holomem and collab holomem."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-3]Free-Spirited Chaser[1/Game] Reveal 2 2nd holomem 〈Gigi Murin〉 from your deck, and place them on stage. Then, shuffle the deck. Send 1 cheer from your archive to each of your holomem.'
+				}
+			],
 			officialId: 1704,
 			officialName: 'Gigi Murin',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-002_OSR.png',
@@ -75,6 +81,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD13-007',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム',
 			nameEn: 'Elizabeth Rose Bloodflame',
 			talents: ['bloodflame'],
@@ -88,8 +95,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Baneslayer Cadenza　100+\nThis Arts gets +20 for each cheer attached to this holomem. If this Arts downed your opponent's holomem, send the top card of your cheer deck to this holomem."
 				}
 			],
@@ -104,6 +112,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD13-013',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -117,8 +126,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Shatter Riot　90+\nThis Arts gets +90 if there are no holomem stacked to this holomem.'
 				}
 			],
@@ -133,6 +143,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD13-005',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム',
 			nameEn: 'Elizabeth Rose Bloodflame',
 			talents: ['bloodflame'],
@@ -146,7 +157,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Lovely to See You, to See You, Lovely~♡　50' }],
+			effects: [{ type: 'arts_1', text: 'Lovely to See You, to See You, Lovely~♡　50' }],
 			officialId: 1707,
 			officialName: 'Elizabeth Rose Bloodflame',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-005_U.png',
@@ -158,6 +169,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD13-006',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム',
 			nameEn: 'Elizabeth Rose Bloodflame',
 			talents: ['bloodflame'],
@@ -171,7 +183,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Things Worth Protecting　30' }],
+			effects: [{ type: 'arts_1', text: 'Things Worth Protecting　30' }],
 			officialId: 1708,
 			officialName: 'Elizabeth Rose Bloodflame',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-006_U.png',
@@ -183,6 +195,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD13-011',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -196,8 +209,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'In Search of What It All Means　40+\nThis Arts gets +20 if there are no holomem stacked to this holomem.'
 				}
 			],
@@ -212,6 +226,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD13-012',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -225,7 +240,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: "Losing's Not an Option　60" }],
+			effects: [{ type: 'arts_1', text: "Losing's Not an Option　60" }],
 			officialId: 1714,
 			officialName: 'Gigi Murin',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-012_U.png',
@@ -237,6 +252,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD13-016',
 			isReprint: false,
+			isErrata: false,
 			name: 'Justice',
 			nameEn: 'Justice',
 			talents: [],
@@ -246,8 +262,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Justice from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Justice from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 1718,
 			officialName: 'Justice',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-016_U.png',
@@ -259,6 +279,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD13-017',
 			isReprint: false,
+			isErrata: false,
 			name: 'JUSTICE, JUST LIKE THAT!!!!',
 			nameEn: 'JUSTICE, JUST LIKE THAT!!!!',
 			talents: [],
@@ -268,8 +289,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if all holomem on your stage are holomem with #Justice.\n\nChoose 1 holomem on your stage. Return 1~2 stacked holomem from the chosen holomem to hand. During this turn, the chosen holomem gets Arts+20 for each holomem returned by this ability.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if all holomem on your stage are holomem with #Justice.\n\nChoose 1 holomem on your stage. Return 1~2 stacked holomem from the chosen holomem to hand. During this turn, the chosen holomem gets Arts+20 for each holomem returned by this ability.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 1719,
 			officialName: 'JUSTICE, JUST LIKE THAT!!!!',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-017_U.png',
@@ -281,6 +306,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD13-003',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム',
 			nameEn: 'Elizabeth Rose Bloodflame',
 			talents: ['bloodflame'],
@@ -294,8 +320,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Oh! Ho-ho-ho!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Oh! Ho-ho-ho!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 1705,
 			officialName: 'Elizabeth Rose Bloodflame',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-003_C.png',
@@ -307,6 +335,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD13-004',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム',
 			nameEn: 'Elizabeth Rose Bloodflame',
 			talents: ['bloodflame'],
@@ -320,7 +349,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Roses Are Red　40' }, { text: 'The Fire of My Heart Is Blue　140' }],
+			effects: [
+				{ type: 'arts_1', text: 'Roses Are Red　40' },
+				{ type: 'arts_2', text: 'The Fire of My Heart Is Blue　140' }
+			],
 			officialId: 1706,
 			officialName: 'Elizabeth Rose Bloodflame',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-004_C.png',
@@ -332,6 +364,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD13-008',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -345,8 +378,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'GI MURIN!!!!　20' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'GI MURIN!!!!　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 1710,
 			officialName: 'Gigi Murin',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-008_C.png',
@@ -358,6 +393,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD13-009',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -371,7 +407,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'YIPPEEE　20' }],
+			effects: [{ type: 'arts_1', text: 'YIPPEEE　20' }],
 			officialId: 1711,
 			officialName: 'Gigi Murin',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-009_C.png',
@@ -383,6 +419,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD13-010',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -396,9 +433,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Source of Headaches for Those Around Her　40' },
-				{ text: 'Mischievous Gremlin　60' }
+			effects: [
+				{ type: 'arts_1', text: 'Source of Headaches for Those Around Her　40' },
+				{ type: 'arts_2', text: 'Mischievous Gremlin　60' }
 			],
 			officialId: 1712,
 			officialName: 'Gigi Murin',
@@ -411,6 +448,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD13-014',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン',
 			nameEn: 'Cecilia Immergreen',
 			talents: ['cecilia'],
@@ -424,12 +462,13 @@ export const cards = {
 			hp: 160,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Have Some Tea!　40\nSend the top card of your cheer deck to 1 of your holomem with #Justice.'
-				}
+				},
+				{ type: 'extra', text: 'This holomem cannot Bloom' }
 			],
-			extra: 'This holomem cannot Bloom',
 			officialId: 1716,
 			officialName: 'Cecilia Immergreen',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-014_C.png'
@@ -440,6 +479,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD13-015',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ',
 			nameEn: 'Raora Panthera',
 			talents: ['raora'],
@@ -453,12 +493,13 @@ export const cards = {
 			hp: 160,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Have Some Coffee!　30+\nIf your [center holomem and collab holomem] with #Justice each have cheers of different colors attached, this Arts gets +20.'
-				}
+				},
+				{ type: 'extra', text: 'This holomem cannot Bloom' }
 			],
-			extra: 'This holomem cannot Bloom',
 			officialId: 1717,
 			officialName: 'Raora Panthera',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-015_C.png'
@@ -469,6 +510,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD13-018',
 			isReprint: false,
+			isErrata: false,
 			name: 'Popo',
 			nameEn: 'Popo',
 			talents: [],
@@ -478,8 +520,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Gigi Murin〉\n\nIf there are no holomem stacked to this holomem, this holomem gets Arts+20.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Gigi Murin〉\n\nIf there are no holomem stacked to this holomem, this holomem gets Arts+20.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 1720,
 			officialName: 'Popo',
 			officialImage: '/wp-content/images/cardlist/hSD13/EN_hSD13-018_C.png',

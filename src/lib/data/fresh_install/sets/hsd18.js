@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD18-001',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 4,
-			oshiSkill: {
-				name: 'ライミング',
-				text: '[ホロパワー:-2]ライミング[ターンに1回]自分のデッキの上から2枚をアーカイブする。その後、自分のデッキを1枚引く。'
-			},
-			spOshiSkill: {
-				name: '世界を繋げるラップ',
-				text: '[ホロパワー:-2]世界を繋げるラップ[ゲームに1回]自分のアーカイブにホロメンが6枚以上あるなら、このターンの間、自分のステージの〈森カリオペ〉全員のアーツ+30。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ライミング[ターンに1回]自分のデッキの上から2枚をアーカイブする。その後、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]世界を繋げるラップ[ゲームに1回]自分のアーカイブにホロメンが6枚以上あるなら、このターンの間、自分のステージの〈森カリオペ〉全員のアーツ+30。'
+				}
+			],
 			officialId: 2109,
 			officialName: '森カリオペ',
 			officialImage: '/wp-content/images/cardlist/hSD18/hSD18-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD18-009',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -59,7 +63,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: '刻むぞ冥界のビート　90' }],
+			effects: [{ type: 'arts_1', text: '刻むぞ冥界のビート　90' }],
 			officialId: 2117,
 			officialName: '森カリオペ',
 			officialImage: '/wp-content/images/cardlist/hSD18/hSD18-009_RR.png',
@@ -71,6 +75,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD18-008',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -84,8 +89,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'OK、もう一曲行こう！　40\n[センターポジション限定]自分のアーカイブのツール1枚を手札に戻す。'
 				}
 			],
@@ -100,6 +106,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD18-005',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -113,7 +120,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '一緒に、どう？　20' }],
+			effects: [{ type: 'arts_1', text: '一緒に、どう？　20' }],
 			officialId: 2113,
 			officialName: '森カリオペ',
 			officialImage: '/wp-content/images/cardlist/hSD18/hSD18-005_U.png',
@@ -125,6 +132,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD18-007',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -138,8 +146,9 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '手伝ってもらって助かるよ　30+\nこのホロメンにツールが付いているなら、このアーツ+10。'
 				}
 			],
@@ -154,6 +163,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-104',
 			isReprint: true,
+			isErrata: false,
 			name: 'ふつうのパソコン(パラレル/hSD18 森カリオペ)',
 			nameEn: 'Regular PC',
 			talents: [],
@@ -163,8 +173,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
 			officialId: 18,
 			officialName: 'Normal PC',
 			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
@@ -176,6 +190,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD18-002',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -189,7 +204,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Nice to reap you　20' }],
+			effects: [{ type: 'arts_1', text: 'Nice to reap you　20' }],
 			officialId: 2110,
 			officialName: '森カリオペ',
 			officialImage: '/wp-content/images/cardlist/hSD18/hSD18-002_C.png',
@@ -201,6 +216,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD18-003',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -214,7 +230,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '今日もあなたのそばに -カリオペ-　30' }],
+			effects: [{ type: 'arts_1', text: '今日もあなたのそばに -カリオペ-　30' }],
 			officialId: 2111,
 			officialName: '森カリオペ',
 			officialImage: '/wp-content/images/cardlist/hSD18/hSD18-003_C.png'
@@ -225,6 +241,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD18-004',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -238,7 +255,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'あたためて貰えますか…？　20' }],
+			effects: [{ type: 'arts_1', text: 'あたためて貰えますか…？　20' }],
 			officialId: 2112,
 			officialName: '森カリオペ',
 			officialImage: '/wp-content/images/cardlist/hSD18/hSD18-004_C.png',
@@ -250,6 +267,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD18-006',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -263,7 +281,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'これから、頑張る。　30' }, { text: '負けない。諦めない。　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'これから、頑張る。　30' },
+				{ type: 'arts_2', text: '負けない。諦めない。　50' }
+			],
 			officialId: 2114,
 			officialName: '森カリオペ',
 			officialImage: '/wp-content/images/cardlist/hSD18/hSD18-006_C.png',

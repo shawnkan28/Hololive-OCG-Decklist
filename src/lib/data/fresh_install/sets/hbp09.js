@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP09-002',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル/サイン)',
 			nameEn: 'Todoki Hajime (Parallel/Signed)',
 			talents: ['hajime'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '目指せ、宇宙一の番長！',
-				text: '目指せ、宇宙一の番長！[ターンに1回]自分の〈轟はじめ〉がバトンタッチした時、自分のデッキの上から1枚をホロパワーにする。'
-			},
-			oshiSkill: {
-				name: 'ウケたらなお好し、スベるも好し',
-				text: '[ホロパワー:-X]ウケたらなお好し、スベるも好し[ターンに1回]自分のセンターの〈轟はじめ〉を選ぶ。このターンの間、この能力でアーカイブしたホロパワー1枚につき、選んだホロメンのアーツ+10。さらに、7枚以上なら、このターンの間、自分のステージの〈轟はじめ〉全員のアーツ+100。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-X]ウケたらなお好し、スベるも好し[ターンに1回]自分のセンターの〈轟はじめ〉を選ぶ。このターンの間、この能力でアーカイブしたホロパワー1枚につき、選んだホロメンのアーツ+10。さらに、7枚以上なら、このターンの間、自分のステージの〈轟はじめ〉全員のアーツ+100。'
+				},
+				{
+					type: 'stage_skill',
+					text: '目指せ、宇宙一の番長！[ターンに1回]自分の〈轟はじめ〉がバトンタッチした時、自分のデッキの上から1枚をホロパワーにする。'
+				}
+			],
 			officialId: 2719,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-002_OSR.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP09-003',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル/サイン)',
 			nameEn: 'Shirogane Noel (Parallel/Signed)',
 			talents: ['noel'],
@@ -56,14 +60,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '鉄の胃袋大魔神',
-				text: '鉄の胃袋大魔神[ターンに1回]自分が〈牛丼〉を使った時、自分のエールデッキの上から1枚を自分の〈白銀ノエル〉に送る。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
-			},
-			oshiSkill: {
-				name: 'あふれる牛丼愛',
-				text: '[ホロパワー:-2]あふれる牛丼愛[ターンに1回]自分のアーカイブのエール1枚を自分の〈白銀ノエル〉に送る。自分のアーカイブに〈牛丼〉が3枚以上あるなら、かわりに、自分のアーカイブのエール1～2枚を自分の〈白銀ノエル〉に割り振って送る。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]あふれる牛丼愛[ターンに1回]自分のアーカイブのエール1枚を自分の〈白銀ノエル〉に送る。自分のアーカイブに〈牛丼〉が3枚以上あるなら、かわりに、自分のアーカイブのエール1～2枚を自分の〈白銀ノエル〉に割り振って送る。'
+				},
+				{
+					type: 'stage_skill',
+					text: '鉄の胃袋大魔神[ターンに1回]自分が〈牛丼〉を使った時、自分のエールデッキの上から1枚を自分の〈白銀ノエル〉に送る。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
+				}
+			],
 			officialId: 2720,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-003_OSR.png',
@@ -75,6 +81,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP09-004',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル/サイン)',
 			nameEn: 'Kaela Kovalskia (Parallel/Signed)',
 			talents: ['kaela'],
@@ -85,14 +92,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: 'TO THE FORGE NOW',
-				text: "TO THE FORGE NOW[ターンに1回]自分の#カエラ'sアームズを持つツールを、〈カエラ・コヴァルスキア〉に付けた時、自分のデッキを2枚引く。"
-			},
-			oshiSkill: {
-				name: 'レアアイテムを発見せよ！',
-				text: "[ホロパワー:-2]レアアイテムを発見せよ！[ターンに1回]自分のステージの#カエラ'sアームズを持つツール2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンかコラボホロメン]に、特殊ダメージ100を与える。"
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[ホロパワー:-2]レアアイテムを発見せよ！[ターンに1回]自分のステージの#カエラ'sアームズを持つツール2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンかコラボホロメン]に、特殊ダメージ100を与える。"
+				},
+				{
+					type: 'stage_skill',
+					text: "TO THE FORGE NOW[ターンに1回]自分の#カエラ'sアームズを持つツールを、〈カエラ・コヴァルスキア〉に付けた時、自分のデッキを2枚引く。"
+				}
+			],
 			officialId: 2721,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-004_OSR.png',
@@ -104,6 +113,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP09-006',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル/サイン)',
 			nameEn: 'Kikirara Vivi (Parallel/Signed)',
 			talents: ['vivi'],
@@ -114,14 +124,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: '伝説の美（ヴィ）',
-				text: '[ホロパワー:-2]伝説の美（ヴィ）[ターンに1回]自分のデッキを3枚引き、相手は、自身のデッキを2枚引く。'
-			},
-			spOshiSkill: {
-				name: 'ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！',
-				text: '[ホロパワー:-3]ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！[ゲームに1回]自分のセンターが2nd〈綺々羅々ヴィヴィ〉なら、お互いの[手札すべてとアーカイブのホロメンとサポートすべて]をデッキに戻してシャッフルする。そしてそれぞれのデッキを7枚引く。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]伝説の美（ヴィ）[ターンに1回]自分のデッキを3枚引き、相手は、自身のデッキを2枚引く。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-3]ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！[ゲームに1回]自分のセンターが2nd〈綺々羅々ヴィヴィ〉なら、お互いの[手札すべてとアーカイブのホロメンとサポートすべて]をデッキに戻してシャッフルする。そしてそれぞれのデッキを7枚引く。'
+				}
+			],
 			officialId: 2723,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-006_OSR.png',
@@ -133,6 +145,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP01-072',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ(パラレル/HR)',
 			nameEn: 'Hakos Baelz (Parallel/HR)',
 			talents: ['baelz'],
@@ -146,12 +159,13 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "WAZZUP!!　20\nIf a red cheer is attached to this holomem, you may roll a die once:If it is odd, deal 20 Special Damage to your opponent's collab holomem."
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 100,
 			officialName: 'Hakos Baelz',
 			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-072_C_02.png',
@@ -163,6 +177,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP01-088',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ(パラレル/HR)',
 			nameEn: 'Moona Hoshinova (Parallel/HR)',
 			talents: ['moona'],
@@ -176,12 +191,13 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Moon Moon, It's Moona!　10\nYou may roll a die once:If it is even, deal 20 Special Damage to 1 of your opponent's back holomem. However, your opponent's Life does not reduce even if downed."
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 116,
 			officialName: 'Moona Hoshinova',
 			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-088_C_02.png',
@@ -193,6 +209,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP02-024',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ(パラレル/HR)',
 			nameEn: 'Ookami Mio (Parallel/HR)',
 			talents: ['mio'],
@@ -206,12 +223,13 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Hey hey, it's me~ Ookami Mio~　10\nYou may reattach 1 cheer from your stage to your holomem with #JP."
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 324,
 			officialName: 'Ookami Mio',
 			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-024_C.png'
@@ -222,6 +240,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP03-051',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル/HR)',
 			nameEn: 'Tokoyami Towa (Parallel/HR)',
 			talents: ['towa'],
@@ -235,8 +254,10 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Suppies!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Suppies!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 630,
 			officialName: 'Tokoyami Towa',
 			officialImage: '/wp-content/images/cardlist/hBP03/EN_hBP03-051_C.png',
@@ -248,6 +269,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hBP04-079',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル/HR)',
 			nameEn: 'Natsuiro Matsuri (Parallel/HR)',
 			talents: ['matsuri'],
@@ -261,8 +283,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "hololive's Symbol of Purity　10" }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: "hololive's Symbol of Purity　10" },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 942,
 			officialName: 'Natsuiro Matsuri',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-079_C.png',
@@ -274,6 +298,7 @@ export const cards = {
 			rarity: 'HR',
 			number: 'hSD05-002',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル/HR)',
 			nameEn: 'Todoki Hajime (Parallel/HR)',
 			talents: ['hajime'],
@@ -287,8 +312,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ぶんぶんぶーん！　30' }],
-			extra: 'このホロメンはデッキに何枚でも入れられる',
+			effects: [
+				{ type: 'arts_1', text: 'ぶんぶんぶーん！　30' },
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			],
 			officialId: 2839,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hSD05-002_C_02.png'
@@ -299,6 +326,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP09-001',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -309,14 +337,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '秩序を守る署長',
-				text: '秩序を守る署長自分の〈大空スバル〉全員のアーツに必要な白-1。'
-			},
-			oshiSkill: {
-				name: '大空警察出動！',
-				text: '[ホロパワー:-2]大空警察出動！[ターンに1回]相手のステージのホロメン1人を選ぶ。自分のデッキから、選んだホロメンと同じBloomレベルの〈大空スバル〉1枚をステージに出す。そしてデッキをシャッフルする。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]大空警察出動！[ターンに1回]相手のステージのホロメン1人を選ぶ。自分のデッキから、選んだホロメンと同じBloomレベルの〈大空スバル〉1枚をステージに出す。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'stage_skill',
+					text: '秩序を守る署長自分の〈大空スバル〉全員のアーツに必要な白-1。'
+				}
+			],
 			officialId: 2718,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-001_OSR.png',
@@ -328,6 +358,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP09-002',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -338,14 +369,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '目指せ、宇宙一の番長！',
-				text: '目指せ、宇宙一の番長！[ターンに1回]自分の〈轟はじめ〉がバトンタッチした時、自分のデッキの上から1枚をホロパワーにする。'
-			},
-			oshiSkill: {
-				name: 'ウケたらなお好し、スベるも好し',
-				text: '[ホロパワー:-X]ウケたらなお好し、スベるも好し[ターンに1回]自分のセンターの〈轟はじめ〉を選ぶ。このターンの間、この能力でアーカイブしたホロパワー1枚につき、選んだホロメンのアーツ+10。さらに、7枚以上なら、このターンの間、自分のステージの〈轟はじめ〉全員のアーツ+100。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-X]ウケたらなお好し、スベるも好し[ターンに1回]自分のセンターの〈轟はじめ〉を選ぶ。このターンの間、この能力でアーカイブしたホロパワー1枚につき、選んだホロメンのアーツ+10。さらに、7枚以上なら、このターンの間、自分のステージの〈轟はじめ〉全員のアーツ+100。'
+				},
+				{
+					type: 'stage_skill',
+					text: '目指せ、宇宙一の番長！[ターンに1回]自分の〈轟はじめ〉がバトンタッチした時、自分のデッキの上から1枚をホロパワーにする。'
+				}
+			],
 			officialId: 2719,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-002_OSR.png',
@@ -357,6 +390,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP09-003',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -367,14 +401,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '鉄の胃袋大魔神',
-				text: '鉄の胃袋大魔神[ターンに1回]自分が〈牛丼〉を使った時、自分のエールデッキの上から1枚を自分の〈白銀ノエル〉に送る。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
-			},
-			oshiSkill: {
-				name: 'あふれる牛丼愛',
-				text: '[ホロパワー:-2]あふれる牛丼愛[ターンに1回]自分のアーカイブのエール1枚を自分の〈白銀ノエル〉に送る。自分のアーカイブに〈牛丼〉が3枚以上あるなら、かわりに、自分のアーカイブのエール1～2枚を自分の〈白銀ノエル〉に割り振って送る。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]あふれる牛丼愛[ターンに1回]自分のアーカイブのエール1枚を自分の〈白銀ノエル〉に送る。自分のアーカイブに〈牛丼〉が3枚以上あるなら、かわりに、自分のアーカイブのエール1～2枚を自分の〈白銀ノエル〉に割り振って送る。'
+				},
+				{
+					type: 'stage_skill',
+					text: '鉄の胃袋大魔神[ターンに1回]自分が〈牛丼〉を使った時、自分のエールデッキの上から1枚を自分の〈白銀ノエル〉に送る。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
+				}
+			],
 			officialId: 2720,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-003_OSR.png',
@@ -386,6 +422,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP09-004',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -396,14 +433,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: 'TO THE FORGE NOW',
-				text: "TO THE FORGE NOW[ターンに1回]自分の#カエラ'sアームズを持つツールを、〈カエラ・コヴァルスキア〉に付けた時、自分のデッキを2枚引く。"
-			},
-			oshiSkill: {
-				name: 'レアアイテムを発見せよ！',
-				text: "[ホロパワー:-2]レアアイテムを発見せよ！[ターンに1回]自分のステージの#カエラ'sアームズを持つツール2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンかコラボホロメン]に、特殊ダメージ100を与える。"
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[ホロパワー:-2]レアアイテムを発見せよ！[ターンに1回]自分のステージの#カエラ'sアームズを持つツール2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンかコラボホロメン]に、特殊ダメージ100を与える。"
+				},
+				{
+					type: 'stage_skill',
+					text: "TO THE FORGE NOW[ターンに1回]自分の#カエラ'sアームズを持つツールを、〈カエラ・コヴァルスキア〉に付けた時、自分のデッキを2枚引く。"
+				}
+			],
 			officialId: 2721,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-004_OSR.png',
@@ -415,6 +454,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP09-005',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -425,14 +465,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '魔弾の射手',
-				text: '魔弾の射手[ターンに1回]自分のセンターの〈常闇トワ〉は、アーツを使った後、そのホロメンが持つ異なるアーツ名のアーツをもう1回使える。'
-			},
-			oshiSkill: {
-				name: 'とびっきりオーバーなショット',
-				text: '[ホロパワー:-2]とびっきりオーバーなショット[ターンに1回]自分のパフォーマンスステップが終了する時に使える:このターンに自分の#歌を持つホロメンがアーツを使った回数1回につき、自分のデッキを1枚引く。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]とびっきりオーバーなショット[ターンに1回]自分のパフォーマンスステップが終了する時に使える:このターンに自分の#歌を持つホロメンがアーツを使った回数1回につき、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'stage_skill',
+					text: '魔弾の射手[ターンに1回]自分のセンターの〈常闇トワ〉は、アーツを使った後、そのホロメンが持つ異なるアーツ名のアーツをもう1回使える。'
+				}
+			],
 			officialId: 2722,
 			officialName: '常闇トワ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-005_OSR.png',
@@ -444,6 +486,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP09-006',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -454,14 +497,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: '伝説の美（ヴィ）',
-				text: '[ホロパワー:-2]伝説の美（ヴィ）[ターンに1回]自分のデッキを3枚引き、相手は、自身のデッキを2枚引く。'
-			},
-			spOshiSkill: {
-				name: 'ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！',
-				text: '[ホロパワー:-3]ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！[ゲームに1回]自分のセンターが2nd〈綺々羅々ヴィヴィ〉なら、お互いの[手札すべてとアーカイブのホロメンとサポートすべて]をデッキに戻してシャッフルする。そしてそれぞれのデッキを7枚引く。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]伝説の美（ヴィ）[ターンに1回]自分のデッキを3枚引き、相手は、自身のデッキを2枚引く。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-3]ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！[ゲームに1回]自分のセンターが2nd〈綺々羅々ヴィヴィ〉なら、お互いの[手札すべてとアーカイブのホロメンとサポートすべて]をデッキに戻してシャッフルする。そしてそれぞれのデッキを7枚引く。'
+				}
+			],
 			officialId: 2723,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-006_OSR.png',
@@ -473,6 +518,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP09-007',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -483,14 +529,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '至福のひととき',
-				text: '至福のひととき自分のステージの〈雪花ラミィ〉全員のアーツ＋20。自分のアーカイブに#ラミィのお酒を持つサポートが5枚以上あるなら、かわりに、自分のステージの〈雪花ラミィ〉全員のアーツ＋50。'
-			},
-			oshiSkill: {
-				name: '愛するものに囲まれて',
-				text: '[ホロパワー:-2]愛するものに囲まれて[ターンに1回]自分のデッキから、#ラミィのお酒を持つサポート1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]愛するものに囲まれて[ターンに1回]自分のデッキから、#ラミィのお酒を持つサポート1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'stage_skill',
+					text: '至福のひととき自分のステージの〈雪花ラミィ〉全員のアーツ＋20。自分のアーカイブに#ラミィのお酒を持つサポートが5枚以上あるなら、かわりに、自分のステージの〈雪花ラミィ〉全員のアーツ＋50。'
+				}
+			],
 			officialId: 2724,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-007_OSR.png',
@@ -502,6 +550,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-014',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -515,8 +564,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '沈まない太陽　160+\n前の相手のターンに、ダウンしていた自分のホロメン1人につき、このアーツ+40。'
 				}
 			],
@@ -531,6 +581,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-021',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -544,8 +595,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '尽きることなき情熱　80+\nこのターンに自分のホロメンがバトンタッチしていたなら、このアーツ+80。'
 				}
 			],
@@ -560,6 +612,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-031',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -573,8 +626,9 @@ export const cards = {
 			hp: 220,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '牛丼は～飲み物！　10+\n自分の推しホロメンが〈白銀ノエル〉で、このホロメンの残りHPが200以上なら、このアーツ+200。'
 				}
 			],
@@ -589,6 +643,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-035',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ(パラレル)',
 			nameEn: 'Ookami Mio (Parallel)',
 			talents: ['mio'],
@@ -602,8 +657,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '料理は愛情　180+\n自分のデッキの上から2枚をアーカイブできる:自分のステージのホロメン1人を選ぶ。この能力でアーカイブしたサポート1枚につき、このターンの間、選んだホロメンのアーツ+30。'
 				}
 			],
@@ -618,6 +674,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-044',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -631,8 +688,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "鍛冶屋の本懐　100+\nこのホロメンに#カエラ'sアームズを持つツールが付いているなら、このアーツ+60。"
 				}
 			],
@@ -647,6 +705,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-050',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ(パラレル)',
 			nameEn: 'Hakos Baelz (Parallel)',
 			talents: ['baelz'],
@@ -660,8 +719,11 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'ネズミの大捕り物　100+\n自分のステージの〈大空スバル〉1人につき、このアーツ+20。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'ネズミの大捕り物　100+\n自分のステージの〈大空スバル〉1人につき、このアーツ+20。'
+				}
 			],
 			officialId: 2767,
 			officialName: 'ハコス・ベールズ',
@@ -674,6 +736,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-057',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -687,11 +750,13 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '魔界学校の優等生　70\nこのアーツがこのターンに使う2回目のアーツなら、自分のデッキの上から4枚を見る。その中から、サポート1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
 				},
 				{
+					type: 'arts_2',
 					text: '一人前の悪魔になるために　100\nこのアーツがこのターンに使う3回目のアーツなら、相手のホロメン1人に特殊ダメージ50を与える。'
 				}
 			],
@@ -706,6 +771,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-062',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ(パラレル)',
 			nameEn: 'Moona Hoshinova (Parallel)',
 			talents: ['moona'],
@@ -719,8 +785,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '魅惑の佇まい　120+\n自分の推しホロメンが〈ムーナ・ホシノヴァ〉なら、このホロメンの青エール5枚をアーカイブできる:自分のステージの#ID1期生を持つホロメン1人につき、このアーツ+20。'
 				}
 			],
@@ -735,6 +802,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-070',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -748,8 +816,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'ヴィヴェイシャスヴィジョン　120+\n相手の手札が7枚以上あるなら、このアーツ+70。相手の手札が10枚以上あるなら、かわりに、このアーツ+100。'
 				}
 			],
@@ -764,6 +833,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-076',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト(パラレル)',
 			nameEn: 'Nerissa Ravencroft (Parallel)',
 			talents: ['nerissa'],
@@ -777,8 +847,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '妖艶なる音色　140\nこのアーツで相手のホロメンをダウンさせた時、自分のアーカイブの〈ネリッサ・レイヴンクロフト〉1枚を手札に戻す。'
 				}
 			],
@@ -793,6 +864,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-083',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -806,8 +878,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '酒、酒、つまみ、酒、酒、酒！　160±\nサイコロを1回振る。6なら、このアーツ+100。1なら、このアーツ-100。'
 				}
 			],
@@ -822,6 +895,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP09-087',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -835,8 +909,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '夏色まつりは清楚だよなぁ！？　60+\n自分のアーカイブにLIMITEDのサポートが5枚以上あるなら、このアーツ+60。'
 				}
 			],
@@ -851,6 +926,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-012',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -864,8 +940,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'もつのおかわりください　80+\n前の相手のターンに自分のホロメンがダウンしていたなら、このアーツ+50。'
 				}
 			],
@@ -880,6 +957,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-014',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -893,8 +971,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '沈まない太陽　160+\n前の相手のターンに、ダウンしていた自分のホロメン1人につき、このアーツ+40。'
 				}
 			],
@@ -909,6 +988,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-019',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -922,8 +1002,9 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'ぶんぶんばんちょー　40+\n[センターポジション限定]このターンに自分のホロメンがバトンタッチしていたなら、このアーツ+20。'
 				}
 			],
@@ -938,6 +1019,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-021',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -951,8 +1033,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '尽きることなき情熱　80+\nこのターンに自分のホロメンがバトンタッチしていたなら、このアーツ+80。'
 				}
 			],
@@ -967,6 +1050,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-022',
 			isReprint: false,
+			isErrata: false,
 			name: '角巻わため(パラレル)',
 			nameEn: 'Tsunomaki Watame (Parallel)',
 			talents: ['watame'],
@@ -980,8 +1064,11 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '花がきれいだねぇ　100+\n自分のホロパワーが4枚以上あるなら、このアーツ+50。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: '花がきれいだねぇ　100+\n自分のホロパワーが4枚以上あるなら、このアーツ+50。'
+				}
 			],
 			officialId: 2739,
 			officialName: '角巻わため',
@@ -994,6 +1081,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-023',
 			isReprint: false,
+			isErrata: false,
 			name: 'ベスティア・ゼータ(パラレル)',
 			nameEn: 'Vestia Zeta (Parallel)',
 			talents: ['zeta'],
@@ -1007,12 +1095,13 @@ export const cards = {
 			hp: 220,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '漆黒の諜報　120+\n[センターポジション限定]このターンに自分の推しスキル「Good Luck, holoh3ro!」を使っていたなら、このアーツ+80。'
-				}
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
 			],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
 			officialId: 2740,
 			officialName: 'ベスティア・ゼータ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-023_R.png',
@@ -1024,6 +1113,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-024',
 			isReprint: false,
+			isErrata: false,
 			name: '響咲リオナ(パラレル)',
 			nameEn: 'Hizuka Riona (Parallel)',
 			talents: ['riona'],
@@ -1037,12 +1127,13 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'リーダーへのお返し　70+\n[センターポジション限定]自分のステージに〈虎金妃笑虎〉と〈水宮枢〉と〈輪堂千速〉と〈綺々羅々ヴィヴィ〉がいるなら、このアーツ+100。'
-				}
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
 			],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
 			officialId: 2741,
 			officialName: '響咲リオナ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-024_R.png',
@@ -1054,6 +1145,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-029',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -1067,12 +1159,13 @@ export const cards = {
 			hp: 260,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'BIG3懇親会 side N　100\n自分のデッキから、2nd〈白銀ノエル〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
-				}
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
 			],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
 			officialId: 2746,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-029_R.png',
@@ -1084,6 +1177,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-031',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -1097,8 +1191,9 @@ export const cards = {
 			hp: 220,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '牛丼は～飲み物！　10+\n自分の推しホロメンが〈白銀ノエル〉で、このホロメンの残りHPが200以上なら、このアーツ+200。'
 				}
 			],
@@ -1113,6 +1208,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-034',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ(パラレル)',
 			nameEn: 'Ookami Mio (Parallel)',
 			talents: ['mio'],
@@ -1126,8 +1222,10 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'うちと一緒にいこう！　110' }],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
+			effects: [
+				{ type: 'arts_1', text: 'うちと一緒にいこう！　110' },
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			],
 			officialId: 2751,
 			officialName: '大神ミオ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-034_R.png',
@@ -1139,6 +1237,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-035',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ(パラレル)',
 			nameEn: 'Ookami Mio (Parallel)',
 			talents: ['mio'],
@@ -1152,8 +1251,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '料理は愛情　180+\n自分のデッキの上から2枚をアーカイブできる:自分のステージのホロメン1人を選ぶ。この能力でアーカイブしたサポート1枚につき、このターンの間、選んだホロメンのアーツ+30。'
 				}
 			],
@@ -1168,6 +1268,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-036',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは(パラレル)',
 			nameEn: 'Kazama Iroha (Parallel)',
 			talents: ['iroha'],
@@ -1181,8 +1282,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '助太刀、感謝でござる！　20+\n自分のセンターの〈AZKi〉のエール1枚につき、このアーツ+20。'
 				}
 			],
@@ -1197,6 +1299,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-037',
 			isReprint: false,
+			isErrata: false,
 			name: '輪堂千速(パラレル)',
 			nameEn: 'Wado Chisato (Parallel)',
 			talents: ['chisato'],
@@ -1210,8 +1313,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Victory Feast　80+\n自分の推しホロメンが〈輪堂千速〉なら、自分のステージのDebut以外のホロメン1人につき、このアーツ+30。'
 				}
 			],
@@ -1226,6 +1330,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-042',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -1239,12 +1344,13 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "木立にひそむ神秘　70\n自分のアーカイブの#カエラ'sアームズを持つツール1枚をこのホロメンに付ける。"
-				}
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
 			],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
 			officialId: 2759,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-042_R.png',
@@ -1256,6 +1362,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-044',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -1269,8 +1376,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "鍛冶屋の本懐　100+\nこのホロメンに#カエラ'sアームズを持つツールが付いているなら、このアーツ+60。"
 				}
 			],
@@ -1285,6 +1393,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-045',
 			isReprint: false,
+			isErrata: false,
 			name: '赤井はあと(パラレル)',
 			nameEn: 'Akai Haato (Parallel)',
 			talents: ['haato'],
@@ -1298,8 +1407,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'おいしいお菓子を作る！　170\n自分のアーカイブのDebut〈赤井はあと〉1枚をステージに出す。'
 				}
 			],
@@ -1314,6 +1424,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-049',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ(パラレル)',
 			nameEn: 'Hakos Baelz (Parallel)',
 			talents: ['baelz'],
@@ -1327,8 +1438,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'しらばっくれるな！　80\n自分の推しホロメンが〈大空スバル〉なら、自分のアーカイブの[〈大空スバル〉か〈ハコス・ベールズ〉]1枚を手札に戻す。'
 				}
 			],
@@ -1343,6 +1455,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-050',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ(パラレル)',
 			nameEn: 'Hakos Baelz (Parallel)',
 			talents: ['baelz'],
@@ -1356,8 +1469,11 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'ネズミの大捕り物　100+\n自分のステージの〈大空スバル〉1人につき、このアーツ+20。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'ネズミの大捕り物　100+\n自分のステージの〈大空スバル〉1人につき、このアーツ+20。'
+				}
 			],
 			officialId: 2767,
 			officialName: 'ハコス・ベールズ',
@@ -1370,6 +1486,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-055',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -1383,9 +1500,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '小悪魔のほほ笑み　20' },
+			effects: [
+				{ type: 'arts_1', text: '小悪魔のほほ笑み　20' },
 				{
+					type: 'arts_2',
 					text: '今、寝てたでしょ～？　50\nこのアーツがこのターンに使う2回目のアーツなら、このホロメンのエール1枚を自分の他の#歌を持つホロメンに付け替えられる。'
 				}
 			],
@@ -1400,6 +1518,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-057',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -1413,11 +1532,13 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '魔界学校の優等生　70\nこのアーツがこのターンに使う2回目のアーツなら、自分のデッキの上から4枚を見る。その中から、サポート1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
 				},
 				{
+					type: 'arts_2',
 					text: '一人前の悪魔になるために　100\nこのアーツがこのターンに使う3回目のアーツなら、相手のホロメン1人に特殊ダメージ50を与える。'
 				}
 			],
@@ -1432,6 +1553,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-058',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ(パラレル)',
 			nameEn: 'Nekomata Okayu (Parallel)',
 			talents: ['okayu'],
@@ -1445,7 +1567,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '猫とまどろむ夜　30\n相手のホロメン1人に特殊ダメージ10を与える。' }],
+			effects: [
+				{ type: 'arts_1', text: '猫とまどろむ夜　30\n相手のホロメン1人に特殊ダメージ10を与える。' }
+			],
 			officialId: 2775,
 			officialName: '猫又おかゆ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-058_R.png',
@@ -1457,6 +1581,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-061',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ(パラレル)',
 			nameEn: 'Moona Hoshinova (Parallel)',
 			talents: ['moona'],
@@ -1470,8 +1595,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '月影照らす道標　80\nこのホロメンのエール2枚を自分の#ID1期生を持つバックホロメン1人に付け替える。'
 				}
 			],
@@ -1486,6 +1612,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-062',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ(パラレル)',
 			nameEn: 'Moona Hoshinova (Parallel)',
 			talents: ['moona'],
@@ -1499,8 +1626,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '魅惑の佇まい　120+\n自分の推しホロメンが〈ムーナ・ホシノヴァ〉なら、このホロメンの青エール5枚をアーカイブできる:自分のステージの#ID1期生を持つホロメン1人につき、このアーツ+20。'
 				}
 			],
@@ -1515,6 +1643,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-063',
 			isReprint: false,
+			isErrata: false,
 			name: 'オーロ・クロニー(パラレル)',
 			nameEn: 'Ouro Kronii (Parallel)',
 			talents: ['kronii'],
@@ -1528,8 +1657,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Let's Study Together!　30\n自分のデッキから、[〈Boros〉か〈Kronies〉]1枚を自分の〈オーロ・クロニー〉に付ける。そしてデッキをシャッフルする。"
 				}
 			],
@@ -1544,6 +1674,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-068',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -1557,9 +1688,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'コスメへのこだわり　40' },
+			effects: [
+				{ type: 'arts_1', text: 'コスメへのこだわり　40' },
 				{
+					type: 'arts_2',
 					text: 'これ、試してみようかな　60\nこのホロメンに〈メイクアップ〉が付いているなら、自分のデッキから#FLOW GLOWを持つホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
 				}
 			],
@@ -1574,6 +1706,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-070',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -1587,8 +1720,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'ヴィヴェイシャスヴィジョン　120+\n相手の手札が7枚以上あるなら、このアーツ+70。相手の手札が10枚以上あるなら、かわりに、このアーツ+100。'
 				}
 			],
@@ -1603,6 +1737,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-071',
 			isReprint: false,
+			isErrata: false,
 			name: 'AZKi(パラレル)',
 			nameEn: 'AZKi (Parallel)',
 			talents: ['azki'],
@@ -1616,8 +1751,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '輝く出会い　40\n自分のステージに〈風真いろは〉がいるなら、自分のデッキを1枚引く。'
 				}
 			],
@@ -1632,6 +1768,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-072',
 			isReprint: false,
+			isErrata: false,
 			name: 'クレイジー・オリー(パラレル)',
 			nameEn: 'Kureiji Ollie (Parallel)',
 			talents: ['ollie'],
@@ -1645,8 +1782,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '青き花吹雪の祝福　30+\nこのターンに自分のホロメンがアーカイブからBloomしていたなら、このアーツ+30。'
 				}
 			],
@@ -1661,6 +1799,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-075',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト(パラレル)',
 			nameEn: 'Nerissa Ravencroft (Parallel)',
 			talents: ['nerissa'],
@@ -1674,8 +1813,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '安らぎの歌　40\n自分の推しホロメンが〈ネリッサ・レイヴンクロフト〉なら、自分のデッキを1枚引き、自分の手札1枚をホロパワーにする。'
 				}
 			],
@@ -1690,6 +1830,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-076',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト(パラレル)',
 			nameEn: 'Nerissa Ravencroft (Parallel)',
 			talents: ['nerissa'],
@@ -1703,8 +1844,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '妖艶なる音色　140\nこのアーツで相手のホロメンをダウンさせた時、自分のアーカイブの〈ネリッサ・レイヴンクロフト〉1枚を手札に戻す。'
 				}
 			],
@@ -1719,6 +1861,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-081',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -1732,8 +1875,9 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'んー！ うますぎるー！　60\nこのホロメンのエール2枚をアーカイブできる:相手のDebut以外のホロメン1人に特殊ダメージ40を与える。'
 				}
 			],
@@ -1748,6 +1892,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-083',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -1761,8 +1906,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '酒、酒、つまみ、酒、酒、酒！　160±\nサイコロを1回振る。6なら、このアーツ+100。1なら、このアーツ-100。'
 				}
 			],
@@ -1777,6 +1923,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-086',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -1790,7 +1937,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '太鼓でわっしょーい！　40' }],
+			effects: [{ type: 'arts_1', text: '太鼓でわっしょーい！　40' }],
 			officialId: 2803,
 			officialName: '夏色まつり',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-086_R.png',
@@ -1802,6 +1949,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-087',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -1815,8 +1963,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '夏色まつりは清楚だよなぁ！？　60+\n自分のアーカイブにLIMITEDのサポートが5枚以上あるなら、このアーツ+60。'
 				}
 			],
@@ -1831,6 +1980,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-088',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね(パラレル)',
 			nameEn: 'Momosuzu Nene (Parallel)',
 			talents: ['nene'],
@@ -1844,8 +1994,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '布団にもぐりこんじゃうぞ　100\n自分のアーカイブのエールを自分の#5期生を持つホロメン1～2人に1枚ずつ送る。'
 				}
 			],
@@ -1860,6 +2011,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-089',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス(パラレル)',
 			nameEn: 'Ayunda Risu (Parallel)',
 			talents: ['risu'],
@@ -1873,8 +2025,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '世界に響く美声　50\n自分の推しホロメンの色が緑か青か黄なら、自分のエールデッキの上から1枚を自分の#ID1期生を持つホロメンに送る。'
 				}
 			],
@@ -1889,6 +2042,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP09-105',
 			isReprint: false,
+			isErrata: false,
 			name: 'BIG3(パラレル)',
 			nameEn: 'BIG3 (Parallel)',
 			talents: [],
@@ -1898,8 +2052,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈大空スバル〉か〈白銀ノエル〉か〈雪花ラミィ〉でなければ使えない。\n\n\n\n自分のデッキを2枚引く。その後、自分のデッキの上から3枚を見る。その中から、自分の推しホロメンと同じカード名のホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈大空スバル〉か〈白銀ノエル〉か〈雪花ラミィ〉でなければ使えない。\n\n\n\n自分のデッキを2枚引く。その後、自分のデッキの上から3枚を見る。その中から、自分の推しホロメンと同じカード名のホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2822,
 			officialName: 'BIG3',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-105_U.png',
@@ -1911,6 +2069,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-008',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -1924,7 +2083,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ロング、似合うっスか？　30' }],
+			effects: [{ type: 'arts_1', text: 'ロング、似合うっスか？　30' }],
 			officialId: 2725,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-008_C.png',
@@ -1936,6 +2095,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-010',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -1949,8 +2109,11 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'ここから盛り上がるっスよ！　30\n相手のステージのツール1枚をアーカイブする。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'ここから盛り上がるっスよ！　30\n相手のステージのツール1枚をアーカイブする。'
+				}
 			],
 			officialId: 2727,
 			officialName: '大空スバル',
@@ -1963,6 +2126,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-011',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -1976,7 +2140,7 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '雨にも負けず風にも負けず　40\n自分のデッキを1枚引く。' }],
+			effects: [{ type: 'arts_1', text: '雨にも負けず風にも負けず　40\n自分のデッキを1枚引く。' }],
 			officialId: 2728,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-011_C.png',
@@ -1988,6 +2152,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-013',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -2001,7 +2166,7 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'リラックスホリデー　100' }],
+			effects: [{ type: 'arts_1', text: 'リラックスホリデー　100' }],
 			officialId: 2730,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-013_U.png',
@@ -2013,6 +2178,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-015',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -2026,8 +2192,9 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '軽やかなステップ　20+\nこのターンに自分のホロメンがバトンタッチしていたなら、このアーツ+20。'
 				}
 			],
@@ -2042,6 +2209,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-017',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -2054,7 +2222,7 @@ export const cards = {
 			tags: ['#DEV_IS', '#ReGLOSS', '#ベイビー'],
 			hp: 160,
 			bloomLevel: '1st',
-			arts: [{ text: '待ち合わせの角で　30' }],
+			effects: [{ type: 'arts_1', text: '待ち合わせの角で　30' }],
 			officialId: 2734,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-017_C.png',
@@ -2066,6 +2234,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-018',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -2079,7 +2248,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'おちょなびたふくそー　30+\n[コラボポジション限定]このアーツ+20。' }],
+			effects: [
+				{ type: 'arts_1', text: 'おちょなびたふくそー　30+\n[コラボポジション限定]このアーツ+20。' }
+			],
 			officialId: 2735,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-018_C.png',
@@ -2091,6 +2262,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-020',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ(パラレル)',
 			nameEn: 'Todoki Hajime (Parallel)',
 			talents: ['hajime'],
@@ -2104,8 +2276,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '悟ればいいんだ！　60\n[コラボポジション限定]このターンの間、自分のセンターホロメンのアーツに必要な白-1。'
 				}
 			],
@@ -2120,6 +2293,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-025',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -2133,7 +2307,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '今日はプライベート！　20' }],
+			effects: [{ type: 'arts_1', text: '今日はプライベート！　20' }],
 			officialId: 2742,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-025_C.png',
@@ -2145,6 +2319,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-027',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -2158,7 +2333,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '優しくて力持ち！　40' }],
+			effects: [{ type: 'arts_1', text: '優しくて力持ち！　40' }],
 			officialId: 2744,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-027_C.png',
@@ -2170,6 +2345,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-028',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -2183,7 +2359,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '白銀聖騎士団集合！　30' }],
+			effects: [{ type: 'arts_1', text: '白銀聖騎士団集合！　30' }],
 			officialId: 2745,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-028_C.png',
@@ -2195,6 +2371,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-030',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル(パラレル)',
 			nameEn: 'Shirogane Noel (Parallel)',
 			talents: ['noel'],
@@ -2208,7 +2385,12 @@ export const cards = {
 			hp: 220,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: '頼もしき筋力　100+\n自分のアーカイブの〈牛丼〉1枚につき、このアーツ+10。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: '頼もしき筋力　100+\n自分のアーカイブの〈牛丼〉1枚につき、このアーツ+10。'
+				}
+			],
 			officialId: 2747,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-030_U.png',
@@ -2220,6 +2402,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-032',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ(パラレル)',
 			nameEn: 'Ookami Mio (Parallel)',
 			talents: ['mio'],
@@ -2233,7 +2416,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'いってみぉーん　20' }],
+			effects: [{ type: 'arts_1', text: 'いってみぉーん　20' }],
 			officialId: 2749,
 			officialName: '大神ミオ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-032_C.png',
@@ -2245,6 +2428,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-033',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ(パラレル)',
 			nameEn: 'Ookami Mio (Parallel)',
 			talents: ['mio'],
@@ -2258,7 +2442,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '火照る湯あみ　50' }],
+			effects: [{ type: 'arts_1', text: '火照る湯あみ　50' }],
 			officialId: 2750,
 			officialName: '大神ミオ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-033_U.png',
@@ -2270,6 +2454,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-038',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -2283,7 +2468,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '鍛冶にかける想い　30' }],
+			effects: [{ type: 'arts_1', text: '鍛冶にかける想い　30' }],
 			officialId: 2755,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-038_C.png',
@@ -2295,6 +2480,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-040',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -2308,7 +2494,7 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '終わらぬ探求　40' }],
+			effects: [{ type: 'arts_1', text: '終わらぬ探求　40' }],
 			officialId: 2757,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-040_C.png',
@@ -2320,6 +2506,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-041',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -2333,8 +2520,9 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "兼ね備えた冷静と熱意　30+\n自分のBuzzホロメンか2ndホロメンに#カエラ'sアームズを持つツールが付いているなら、このアーツ+20。"
 				}
 			],
@@ -2349,6 +2537,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-043',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -2362,7 +2551,12 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Vacation on Islands　60\n相手のコラボホロメンに特殊ダメージ30を与える。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'Vacation on Islands　60\n相手のコラボホロメンに特殊ダメージ30を与える。'
+				}
+			],
 			officialId: 2760,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-043_U.png',
@@ -2374,6 +2568,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-046',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ(パラレル)',
 			nameEn: 'Nakiri Ayame (Parallel)',
 			talents: ['ayame'],
@@ -2387,7 +2582,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '鬼の宴　20' }],
+			effects: [{ type: 'arts_1', text: '鬼の宴　20' }],
 			officialId: 2763,
 			officialName: '百鬼あやめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-046_U.png',
@@ -2399,6 +2594,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-047',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ(パラレル)',
 			nameEn: 'Hakos Baelz (Parallel)',
 			talents: ['baelz'],
@@ -2411,8 +2607,11 @@ export const cards = {
 			tags: ['#EN', '#Promise', '#ケモミミ'],
 			hp: 100,
 			bloomLevel: 'Debut',
-			arts: [
-				{ text: '風船はいかが？　20+\n自分のステージに〈大空スバル〉がいるなら、このアーツ+20。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: '風船はいかが？　20+\n自分のステージに〈大空スバル〉がいるなら、このアーツ+20。'
+				}
 			],
 			officialId: 2764,
 			officialName: 'ハコス・ベールズ',
@@ -2425,6 +2624,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-048',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ(パラレル)',
 			nameEn: 'Hakos Baelz (Parallel)',
 			talents: ['baelz'],
@@ -2438,8 +2638,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'ボクと楽しもうよ！　30\nサイコロを1回振る。奇数なら、相手のコラボホロメンに特殊ダメージ20を与える。'
 				}
 			],
@@ -2454,6 +2655,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-051',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -2467,9 +2669,10 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '愛され系小悪魔　20' },
+			effects: [
+				{ type: 'arts_1', text: '愛され系小悪魔　20' },
 				{
+					type: 'arts_2',
 					text: 'こういうのもいいでしょ？　30\nこのホロメンのエール1枚を自分の#歌を持つバックホロメンに付け替えられる。'
 				}
 			],
@@ -2484,6 +2687,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-053',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -2497,7 +2701,10 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ストリートトワ　30' }, { text: '常闇眷属と過ごすひととき　80' }],
+			effects: [
+				{ type: 'arts_1', text: 'ストリートトワ　30' },
+				{ type: 'arts_2', text: '常闇眷属と過ごすひととき　80' }
+			],
 			officialId: 2770,
 			officialName: '常闇トワ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-053_C.png',
@@ -2509,6 +2716,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-054',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -2522,8 +2730,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '情熱のパレット　30\n自分のステージに#歌を持つ2ndホロメンがいるなら、相手のホロメン1人に特殊ダメージ20を与える。'
 				}
 			],
@@ -2538,6 +2747,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-056',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ(パラレル)',
 			nameEn: 'Tokoyami Towa (Parallel)',
 			talents: ['towa'],
@@ -2551,11 +2761,13 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '闘志あふれるファイター　40\n自分のアーカイブのエール1枚を自分の#歌を持つホロメンに送る。'
 				},
 				{
+					type: 'arts_2',
 					text: '研鑽の果ての一撃　50\nこのアーツがこのターンに使う2回目のアーツなら、自分のデッキの上から1枚をホロパワーにする。'
 				}
 			],
@@ -2570,6 +2782,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-059',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ(パラレル)',
 			nameEn: 'Moona Hoshinova (Parallel)',
 			talents: ['moona'],
@@ -2583,7 +2796,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '魂揺らすシャウト　30' }],
+			effects: [{ type: 'arts_1', text: '魂揺らすシャウト　30' }],
 			officialId: 2776,
 			officialName: 'ムーナ・ホシノヴァ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-059_C.png',
@@ -2595,6 +2808,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-060',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ(パラレル)',
 			nameEn: 'Moona Hoshinova (Parallel)',
 			talents: ['moona'],
@@ -2608,8 +2822,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '今日はお姉さんモード　50\n相手のセンターホロメンとコラボホロメンに特殊ダメージ10を与える。'
 				}
 			],
@@ -2624,6 +2839,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-064',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -2637,7 +2853,12 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'もう離せへんで～　20+\n相手の手札が4枚以上あるなら、このアーツ+20。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'もう離せへんで～　20+\n相手の手札が4枚以上あるなら、このアーツ+20。'
+				}
+			],
 			officialId: 2781,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-064_C.png',
@@ -2649,6 +2870,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-066',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -2662,7 +2884,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '買い物つきあってー！　20' }],
+			effects: [{ type: 'arts_1', text: '買い物つきあってー！　20' }],
 			officialId: 2783,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-066_C.png',
@@ -2674,6 +2896,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-067',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -2687,7 +2910,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '早くこっちに来て～　50' }],
+			effects: [{ type: 'arts_1', text: '早くこっちに来て～　50' }],
 			officialId: 2784,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-067_C.png',
@@ -2699,6 +2922,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-069',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル)',
 			nameEn: 'Kikirara Vivi (Parallel)',
 			talents: ['vivi'],
@@ -2712,7 +2936,7 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ヴィヴィはディフェンス推しやで！　100' }],
+			effects: [{ type: 'arts_1', text: 'ヴィヴィはディフェンス推しやで！　100' }],
 			officialId: 2786,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-069_U.png',
@@ -2724,6 +2948,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-073',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト(パラレル)',
 			nameEn: 'Nerissa Ravencroft (Parallel)',
 			talents: ['nerissa'],
@@ -2737,7 +2962,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '魔力の調べ　20' }],
+			effects: [{ type: 'arts_1', text: '魔力の調べ　20' }],
 			officialId: 2790,
 			officialName: 'ネリッサ・レイヴンクロフト',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-073_C.png',
@@ -2749,6 +2974,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-074',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト(パラレル)',
 			nameEn: 'Nerissa Ravencroft (Parallel)',
 			talents: ['nerissa'],
@@ -2762,7 +2988,12 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '秘儀の加護　50+\nこのアーツの対象が1st以上のホロメンなら、このアーツ+50。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: '秘儀の加護　50+\nこのアーツの対象が1st以上のホロメンなら、このアーツ+50。'
+				}
+			],
 			officialId: 2791,
 			officialName: 'ネリッサ・レイヴンクロフト',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-074_U.png',
@@ -2774,6 +3005,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-077',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -2787,7 +3019,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '待った？　30' }],
+			effects: [{ type: 'arts_1', text: '待った？　30' }],
 			officialId: 2794,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-077_C.png',
@@ -2799,6 +3031,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-079',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -2812,8 +3045,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '令嬢のウィンク　30\n自分のサポートが付いているホロメンがいるなら、自分のデッキを1枚引く。'
 				}
 			],
@@ -2828,6 +3062,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-080',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -2841,7 +3076,7 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ラミィしか愛せないんじゃないの？　20' }],
+			effects: [{ type: 'arts_1', text: 'ラミィしか愛せないんじゃないの？　20' }],
 			officialId: 2797,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-080_C.png',
@@ -2853,6 +3088,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-082',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -2866,7 +3102,7 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'この後は至福の一杯で　130' }],
+			effects: [{ type: 'arts_1', text: 'この後は至福の一杯で　130' }],
 			officialId: 2799,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-082_U.png',
@@ -2878,6 +3114,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-084',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -2891,7 +3128,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'リボン、うれしいな　20' }],
+			effects: [{ type: 'arts_1', text: 'リボン、うれしいな　20' }],
 			officialId: 2801,
 			officialName: '夏色まつり',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-084_C.png',
@@ -2903,6 +3140,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-085',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -2916,7 +3154,7 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'かわいく描けたから見てよ～　50' }],
+			effects: [{ type: 'arts_1', text: 'かわいく描けたから見てよ～　50' }],
 			officialId: 2802,
 			officialName: '夏色まつり',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-085_U.png',
@@ -2928,6 +3166,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-090',
 			isReprint: false,
+			isErrata: false,
 			name: 'コラボパソコン(パラレル)',
 			nameEn: 'Collab PC (Parallel)',
 			talents: [],
@@ -2937,8 +3176,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'このカードは、自分のホロパワー1枚をアーカイブしなければ使えない。\n\n\n\n自分のデッキから、コラボエフェクトを持つ、自分の推しホロメンと同じカード名のホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分のホロパワー1枚をアーカイブしなければ使えない。\n\n\n\n自分のデッキから、コラボエフェクトを持つ、自分の推しホロメンと同じカード名のホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			],
 			officialId: 2807,
 			officialName: 'コラボパソコン',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-090_C.png',
@@ -2950,6 +3193,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-091',
 			isReprint: false,
+			isErrata: false,
 			name: 'あずいろ BESTIE DAYS(パラレル)',
 			nameEn: 'Azuiro BESTIE DAYS (Parallel)',
 			talents: [],
@@ -2959,8 +3203,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈AZKi〉か〈風真いろは〉で、前の相手のターンに自分のホロメンがダウンしていなければ使えない。\n\n\n\n自分のデッキから、1st[〈AZKi〉と〈風真いろは〉]1枚ずつをステージに出す。そしてデッキをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈AZKi〉か〈風真いろは〉で、前の相手のターンに自分のホロメンがダウンしていなければ使えない。\n\n\n\n自分のデッキから、1st[〈AZKi〉と〈風真いろは〉]1枚ずつをステージに出す。そしてデッキをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2808,
 			officialName: 'あずいろ BESTIE DAYS',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-091_U.png',
@@ -2972,6 +3220,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-092',
 			isReprint: false,
+			isErrata: false,
 			name: '雨の日のヴィヴィ(パラレル)',
 			nameEn: 'Vivi on a Rainy Day (Parallel)',
 			talents: ['vivi'],
@@ -2981,8 +3230,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈綺々羅々ヴィヴィ〉でなければ使えない。\n\n\n\nお互いそれぞれのデッキを2枚引く。その後、相手の手札が7枚以上あるなら、このターンの間、自分のステージの〈綺々羅々ヴィヴィ〉全員のアーツ+30。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈綺々羅々ヴィヴィ〉でなければ使えない。\n\n\n\nお互いそれぞれのデッキを2枚引く。その後、相手の手札が7枚以上あるなら、このターンの間、自分のステージの〈綺々羅々ヴィヴィ〉全員のアーツ+30。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2809,
 			officialName: '雨の日ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-092_C.png',
@@ -2994,6 +3247,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-093',
 			isReprint: false,
+			isErrata: false,
 			name: '応援するホロリス(パラレル)(エラッタ前)',
 			nameEn: 'Cheering Hololis (Parallel) (Pre-errata)',
 			talents: [],
@@ -3003,8 +3257,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				'自分のステージのエール1～2枚を選び、自分のホロメンに割り振って付け替える。その後、自分のエールが付いているホロメンが4人以上いるなら、自分のアーカイブのエール1枚を自分のホロメンに送る。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージのエール1～2枚を選び、自分のホロメンに割り振って付け替える。その後、自分のエールが付いているホロメンが4人以上いるなら、自分のアーカイブのエール1枚を自分のホロメンに送る。'
+				}
+			],
 			officialId: 2810,
 			officialName: '応援するホロリス',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-093_C.png',
@@ -3016,6 +3274,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-095',
 			isReprint: false,
+			isErrata: false,
 			name: '君に乾杯(パラレル)',
 			nameEn: 'Cheers to You (Parallel)',
 			talents: [],
@@ -3026,8 +3285,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#ラミィのお酒'],
-			abilityText:
-				'このカードは、自分の推しホロメンが〈雪花ラミィ〉でなければ使えない。\n\n\n\n相手のセンターホロメンかコラボホロメンを選ぶ。選んだホロメンに特殊ダメージ10を与える。自分のアーカイブに〈君に乾杯〉が2枚以上あるなら、かわりに、選んだホロメンに特殊ダメージ40を与える。\n\n\n\n自分の〈君に乾杯〉はターンに1回しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈雪花ラミィ〉でなければ使えない。\n\n\n\n相手のセンターホロメンかコラボホロメンを選ぶ。選んだホロメンに特殊ダメージ10を与える。自分のアーカイブに〈君に乾杯〉が2枚以上あるなら、かわりに、選んだホロメンに特殊ダメージ40を与える。\n\n\n\n自分の〈君に乾杯〉はターンに1回しか使えない。'
+				}
+			],
 			officialId: 2812,
 			officialName: '君に乾杯',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-095_C.png',
@@ -3039,6 +3302,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-096',
 			isReprint: false,
+			isErrata: false,
 			name: 'コンコ コンコンコ コンコンコン(パラレル)',
 			nameEn: 'Konko Konkonko Konkonkon (Parallel)',
 			talents: [],
@@ -3048,8 +3312,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				'自分のステージの#ReGLOSSを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのバトンタッチに必要な無色-1。その後、自分のアーカイブのエール1枚を自分のバックの〈轟はじめ〉に送る。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージの#ReGLOSSを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのバトンタッチに必要な無色-1。その後、自分のアーカイブのエール1枚を自分のバックの〈轟はじめ〉に送る。'
+				}
+			],
 			officialId: 2813,
 			officialName: 'コンコ コンコンコ コンコンコン',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-096_U.png',
@@ -3061,6 +3329,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-097',
 			isReprint: false,
+			isErrata: false,
 			name: 'コンビプレイ(パラレル)',
 			nameEn: 'Combo Play (Parallel)',
 			talents: [],
@@ -3070,8 +3339,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'自分のデッキを2枚引く。その後、自分のステージのエール1枚をエールデッキの下に戻し、自分のエールデッキから、エール1枚を自分のホロメンに送る。そしてエールデッキをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のデッキを2枚引く。その後、自分のステージのエール1枚をエールデッキの下に戻し、自分のエールデッキから、エール1枚を自分のホロメンに送る。そしてエールデッキをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2814,
 			officialName: 'コンビプレイ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-097_U.png',
@@ -3083,6 +3356,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-098',
 			isReprint: false,
+			isErrata: false,
 			name: 'スイカバブル(パラレル)',
 			nameEn: 'Watermelon Bubble (Parallel)',
 			talents: [],
@@ -3092,8 +3366,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'自分のデッキを4枚引く。その後、自分のアーカイブにLIMITEDのサポートがあるなら、自分の手札4枚を好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のデッキを4枚引く。その後、自分のアーカイブにLIMITEDのサポートがあるなら、自分の手札4枚を好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2815,
 			officialName: 'スイカバブル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-098_C.png',
@@ -3105,6 +3383,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-099',
 			isReprint: false,
+			isErrata: false,
 			name: 'スピード違反(パラレル)',
 			nameEn: 'Speeding (Parallel)',
 			talents: [],
@@ -3114,8 +3393,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈大空スバル〉で、自分のステージのエールの枚数が相手より少ない時にしか使えない。\n\n\n\n自分のアーカイブのエール2枚を、自分のホロメン1人に送る。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈大空スバル〉で、自分のステージのエールの枚数が相手より少ない時にしか使えない。\n\n\n\n自分のアーカイブのエール2枚を、自分のホロメン1人に送る。'
+				}
+			],
 			officialId: 2816,
 			officialName: 'スピード違反',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-099_C.png',
@@ -3127,6 +3410,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-100',
 			isReprint: false,
+			isErrata: false,
 			name: 'ノエルの特盛牛丼(パラレル)',
 			nameEn: "Noel's Extra Large Gyudon (Parallel)",
 			talents: ['noel'],
@@ -3137,9 +3421,13 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#食べ物'],
-			abilityText:
-				'自分のステージの〈白銀ノエル〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。さらに、選んだホロメンがBuzzホロメンか2ndホロメンなら、そのホロメンのHP50回復。',
-			extra: 'このイベントは〈牛丼〉としても扱う',
+			effects: [
+				{ type: 'extra', text: 'このイベントは〈牛丼〉としても扱う' },
+				{
+					type: 'ability',
+					text: '自分のステージの〈白銀ノエル〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。さらに、選んだホロメンがBuzzホロメンか2ndホロメンなら、そのホロメンのHP50回復。'
+				}
+			],
 			officialId: 2817,
 			officialName: 'ノエルの特盛牛丼',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-100_U.png',
@@ -3151,6 +3439,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-101',
 			isReprint: false,
+			isErrata: false,
 			name: 'バカ！変態！うるさーい！もう知らなーい！(パラレル)',
 			nameEn: "Idiot! Pervert! Shut up! I don't care anymore! (Parallel)",
 			talents: [],
@@ -3160,8 +3449,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈常闇トワ〉でなければ使えない。\n\n\n\n相手のセンターホロメンに特殊ダメージ20を与える。その後、このターンの間、自分の〈常闇トワ〉の3回目のアーツは、相手のDebut以外のバックホロメンも対象にできる。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈常闇トワ〉でなければ使えない。\n\n\n\n相手のセンターホロメンに特殊ダメージ20を与える。その後、このターンの間、自分の〈常闇トワ〉の3回目のアーツは、相手のDebut以外のバックホロメンも対象にできる。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2818,
 			officialName: 'バカ！変態！うるさーい！もう知らなーい！',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-101_U.png',
@@ -3173,6 +3466,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-102',
 			isReprint: false,
+			isErrata: false,
 			name: 'ばんちょーダンス(パラレル)',
 			nameEn: 'Banchou Dance (Parallel)',
 			talents: [],
@@ -3182,8 +3476,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈轟はじめ〉でなければ使えない。\n\n\n\n自分のデッキの上から2枚をホロパワーにする。その後、自分のホロパワーを見る。その中から1～2枚を手札に加える。そしてホロパワーをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈轟はじめ〉でなければ使えない。\n\n\n\n自分のデッキの上から2枚をホロパワーにする。その後、自分のホロパワーを見る。その中から1～2枚を手札に加える。そしてホロパワーをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2819,
 			officialName: 'ばんちょーダンス',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-102_C.png',
@@ -3195,6 +3493,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-103',
 			isReprint: false,
+			isErrata: false,
 			name: '変な動き(パラレル)',
 			nameEn: 'Weird Movement (Parallel)',
 			talents: [],
@@ -3204,8 +3503,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈白銀ノエル〉でなければ使えない。\n\n\n\n自分のアーカイブの[〈白銀ノエル〉と〈牛丼〉]1枚ずつを手札に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈白銀ノエル〉でなければ使えない。\n\n\n\n自分のアーカイブの[〈白銀ノエル〉と〈牛丼〉]1枚ずつを手札に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2820,
 			officialName: '変な動き',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-103_C.png',
@@ -3217,6 +3520,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-104',
 			isReprint: false,
+			isErrata: false,
 			name: 'ホロライブ体力王決定戦(パラレル)',
 			nameEn: 'Hololive Stamina King Championship (Parallel)',
 			talents: [],
@@ -3226,8 +3530,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このターンの間、自分のステージの残りHPが最も高いホロメン全員のアーツ+30。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このターンの間、自分のステージの残りHPが最も高いホロメン全員のアーツ+30。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2821,
 			officialName: 'ホロライブ体力王決定戦',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-104_C.png',
@@ -3239,6 +3547,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-106',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラが作ったホロシールド(パラレル)',
 			nameEn: 'Holo Shield Made by Kaela (Parallel)',
 			talents: ['kaela'],
@@ -3249,8 +3558,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ["#カエラ'sアームズ"],
-			abilityText:
-				'このツールが付いている[Buzzか2nd]の〈カエラ・コヴァルスキア〉のHP+40。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている[Buzzか2nd]の〈カエラ・コヴァルスキア〉のHP+40。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2823,
 			officialName: 'カエラが作ったホロシールド',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-106_C.png',
@@ -3262,6 +3575,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-107',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラが作ったホロソード(パラレル)',
 			nameEn: 'Holo Sword Made by Kaela (Parallel)',
 			talents: ['kaela'],
@@ -3272,8 +3586,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ["#カエラ'sアームズ"],
-			abilityText:
-				'このツールが付いている[Buzzか2nd]の〈カエラ・コヴァルスキア〉のアーツ+40。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている[Buzzか2nd]の〈カエラ・コヴァルスキア〉のアーツ+40。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2824,
 			officialName: 'カエラが作ったホロソード',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-107_U.png',
@@ -3285,6 +3603,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-108',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワのブレイクマイク(パラレル)',
 			nameEn: "Tokoyami Towa's Break Mic (Parallel)",
 			talents: ['towa'],
@@ -3294,8 +3613,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			abilityText:
-				'このツールが付いている〈常闇トワ〉のアーツ+20。\n\n\n\n◆2nd〈常闇トワ〉に付いていたら能力追加\n\nこのホロメンに付いている青エールすべては、紫エールとしても扱う。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている〈常闇トワ〉のアーツ+20。\n\n\n\n◆2nd〈常闇トワ〉に付いていたら能力追加\n\nこのホロメンに付いている青エールすべては、紫エールとしても扱う。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2825,
 			officialName: '常闇トワのブレイクマイク',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-108_C.png',
@@ -3307,6 +3630,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-109',
 			isReprint: false,
+			isErrata: false,
 			name: 'メイクアップ(パラレル)',
 			nameEn: 'Makeup (Parallel)',
 			talents: [],
@@ -3316,8 +3640,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			abilityText:
-				'このツールが付いている〈綺々羅々ヴィヴィ〉のアーツ+20。\n\n\n\n◆1st以上の〈綺々羅々ヴィヴィ〉に付いていたら能力追加\n\n[センターポジション限定]自分のパフォーマンスステップが終了する時、このターンにBloomした#FLOW GLOWを持つホロメン1人を、自分の手札のホロメンを使ってもう1回Bloomできる。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている〈綺々羅々ヴィヴィ〉のアーツ+20。\n\n\n\n◆1st以上の〈綺々羅々ヴィヴィ〉に付いていたら能力追加\n\n[センターポジション限定]自分のパフォーマンスステップが終了する時、このターンにBloomした#FLOW GLOWを持つホロメン1人を、自分の手札のホロメンを使ってもう1回Bloomできる。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2826,
 			officialName: 'メイクアップ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-109_U.png',
@@ -3329,6 +3657,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP09-111',
 			isReprint: false,
+			isErrata: false,
 			name: 'Pemaloe(パラレル)',
 			nameEn: 'Pemaloe (Parallel)',
 			talents: ['kaela'],
@@ -3338,8 +3667,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'fan',
 			isLimited: false,
-			abilityText:
-				'相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンのエール1枚を自分の他のホロメンに付け替える。\n\n\n\nこのファンは、自分の〈カエラ・コヴァルスキア〉だけに付けられ、1人につき何枚でも付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: '相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンのエール1枚を自分の他のホロメンに付け替える。\n\n\n\nこのファンは、自分の〈カエラ・コヴァルスキア〉だけに付けられ、1人につき何枚でも付けられる。'
+				}
+			],
 			officialId: 2828,
 			officialName: 'Pemaloe',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-111_C.png',
@@ -3351,6 +3684,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP09-001',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -3361,14 +3695,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '秩序を守る署長',
-				text: '秩序を守る署長自分の〈大空スバル〉全員のアーツに必要な白-1。'
-			},
-			oshiSkill: {
-				name: '大空警察出動！',
-				text: '[ホロパワー:-2]大空警察出動！[ターンに1回]相手のステージのホロメン1人を選ぶ。自分のデッキから、選んだホロメンと同じBloomレベルの〈大空スバル〉1枚をステージに出す。そしてデッキをシャッフルする。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]大空警察出動！[ターンに1回]相手のステージのホロメン1人を選ぶ。自分のデッキから、選んだホロメンと同じBloomレベルの〈大空スバル〉1枚をステージに出す。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'stage_skill',
+					text: '秩序を守る署長自分の〈大空スバル〉全員のアーツに必要な白-1。'
+				}
+			],
 			officialId: 2718,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-001_OSR.png',
@@ -3380,6 +3716,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP09-002',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -3390,14 +3727,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '目指せ、宇宙一の番長！',
-				text: '目指せ、宇宙一の番長！[ターンに1回]自分の〈轟はじめ〉がバトンタッチした時、自分のデッキの上から1枚をホロパワーにする。'
-			},
-			oshiSkill: {
-				name: 'ウケたらなお好し、スベるも好し',
-				text: '[ホロパワー:-X]ウケたらなお好し、スベるも好し[ターンに1回]自分のセンターの〈轟はじめ〉を選ぶ。このターンの間、この能力でアーカイブしたホロパワー1枚につき、選んだホロメンのアーツ+10。さらに、7枚以上なら、このターンの間、自分のステージの〈轟はじめ〉全員のアーツ+100。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-X]ウケたらなお好し、スベるも好し[ターンに1回]自分のセンターの〈轟はじめ〉を選ぶ。このターンの間、この能力でアーカイブしたホロパワー1枚につき、選んだホロメンのアーツ+10。さらに、7枚以上なら、このターンの間、自分のステージの〈轟はじめ〉全員のアーツ+100。'
+				},
+				{
+					type: 'stage_skill',
+					text: '目指せ、宇宙一の番長！[ターンに1回]自分の〈轟はじめ〉がバトンタッチした時、自分のデッキの上から1枚をホロパワーにする。'
+				}
+			],
 			officialId: 2719,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-002_OSR.png',
@@ -3409,6 +3748,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP09-003',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -3419,14 +3759,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '鉄の胃袋大魔神',
-				text: '鉄の胃袋大魔神[ターンに1回]自分が〈牛丼〉を使った時、自分のエールデッキの上から1枚を自分の〈白銀ノエル〉に送る。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
-			},
-			oshiSkill: {
-				name: 'あふれる牛丼愛',
-				text: '[ホロパワー:-2]あふれる牛丼愛[ターンに1回]自分のアーカイブのエール1枚を自分の〈白銀ノエル〉に送る。自分のアーカイブに〈牛丼〉が3枚以上あるなら、かわりに、自分のアーカイブのエール1～2枚を自分の〈白銀ノエル〉に割り振って送る。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]あふれる牛丼愛[ターンに1回]自分のアーカイブのエール1枚を自分の〈白銀ノエル〉に送る。自分のアーカイブに〈牛丼〉が3枚以上あるなら、かわりに、自分のアーカイブのエール1～2枚を自分の〈白銀ノエル〉に割り振って送る。'
+				},
+				{
+					type: 'stage_skill',
+					text: '鉄の胃袋大魔神[ターンに1回]自分が〈牛丼〉を使った時、自分のエールデッキの上から1枚を自分の〈白銀ノエル〉に送る。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
+				}
+			],
 			officialId: 2720,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-003_OSR.png',
@@ -3438,6 +3780,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP09-004',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -3448,14 +3791,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: 'TO THE FORGE NOW',
-				text: "TO THE FORGE NOW[ターンに1回]自分の#カエラ'sアームズを持つツールを、〈カエラ・コヴァルスキア〉に付けた時、自分のデッキを2枚引く。"
-			},
-			oshiSkill: {
-				name: 'レアアイテムを発見せよ！',
-				text: "[ホロパワー:-2]レアアイテムを発見せよ！[ターンに1回]自分のステージの#カエラ'sアームズを持つツール2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンかコラボホロメン]に、特殊ダメージ100を与える。"
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[ホロパワー:-2]レアアイテムを発見せよ！[ターンに1回]自分のステージの#カエラ'sアームズを持つツール2枚をアーカイブする。この能力で2枚アーカイブしたなら、相手のDebut以外の[センターホロメンかコラボホロメン]に、特殊ダメージ100を与える。"
+				},
+				{
+					type: 'stage_skill',
+					text: "TO THE FORGE NOW[ターンに1回]自分の#カエラ'sアームズを持つツールを、〈カエラ・コヴァルスキア〉に付けた時、自分のデッキを2枚引く。"
+				}
+			],
 			officialId: 2721,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-004_OSR.png',
@@ -3467,6 +3812,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP09-005',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -3477,14 +3823,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '魔弾の射手',
-				text: '魔弾の射手[ターンに1回]自分のセンターの〈常闇トワ〉は、アーツを使った後、そのホロメンが持つ異なるアーツ名のアーツをもう1回使える。'
-			},
-			oshiSkill: {
-				name: 'とびっきりオーバーなショット',
-				text: '[ホロパワー:-2]とびっきりオーバーなショット[ターンに1回]自分のパフォーマンスステップが終了する時に使える:このターンに自分の#歌を持つホロメンがアーツを使った回数1回につき、自分のデッキを1枚引く。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]とびっきりオーバーなショット[ターンに1回]自分のパフォーマンスステップが終了する時に使える:このターンに自分の#歌を持つホロメンがアーツを使った回数1回につき、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'stage_skill',
+					text: '魔弾の射手[ターンに1回]自分のセンターの〈常闇トワ〉は、アーツを使った後、そのホロメンが持つ異なるアーツ名のアーツをもう1回使える。'
+				}
+			],
 			officialId: 2722,
 			officialName: '常闇トワ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-005_OSR.png',
@@ -3496,6 +3844,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP09-006',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -3506,14 +3855,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: '伝説の美（ヴィ）',
-				text: '[ホロパワー:-2]伝説の美（ヴィ）[ターンに1回]自分のデッキを3枚引き、相手は、自身のデッキを2枚引く。'
-			},
-			spOshiSkill: {
-				name: 'ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！',
-				text: '[ホロパワー:-3]ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！[ゲームに1回]自分のセンターが2nd〈綺々羅々ヴィヴィ〉なら、お互いの[手札すべてとアーカイブのホロメンとサポートすべて]をデッキに戻してシャッフルする。そしてそれぞれのデッキを7枚引く。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]伝説の美（ヴィ）[ターンに1回]自分のデッキを3枚引き、相手は、自身のデッキを2枚引く。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-3]ナイヴィヴィ！イケヴィヴィ！カッコヴィヴィ！[ゲームに1回]自分のセンターが2nd〈綺々羅々ヴィヴィ〉なら、お互いの[手札すべてとアーカイブのホロメンとサポートすべて]をデッキに戻してシャッフルする。そしてそれぞれのデッキを7枚引く。'
+				}
+			],
 			officialId: 2723,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-006_OSR.png',
@@ -3525,6 +3876,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP09-007',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -3535,14 +3887,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			stageSkill: {
-				name: '至福のひととき',
-				text: '至福のひととき自分のステージの〈雪花ラミィ〉全員のアーツ＋20。自分のアーカイブに#ラミィのお酒を持つサポートが5枚以上あるなら、かわりに、自分のステージの〈雪花ラミィ〉全員のアーツ＋50。'
-			},
-			oshiSkill: {
-				name: '愛するものに囲まれて',
-				text: '[ホロパワー:-2]愛するものに囲まれて[ターンに1回]自分のデッキから、#ラミィのお酒を持つサポート1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]愛するものに囲まれて[ターンに1回]自分のデッキから、#ラミィのお酒を持つサポート1～2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'stage_skill',
+					text: '至福のひととき自分のステージの〈雪花ラミィ〉全員のアーツ＋20。自分のアーカイブに#ラミィのお酒を持つサポートが5枚以上あるなら、かわりに、自分のステージの〈雪花ラミィ〉全員のアーツ＋50。'
+				}
+			],
 			officialId: 2724,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-007_OSR.png',
@@ -3554,6 +3908,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-014',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -3567,8 +3922,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '沈まない太陽　160+\n前の相手のターンに、ダウンしていた自分のホロメン1人につき、このアーツ+40。'
 				}
 			],
@@ -3583,6 +3939,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-021',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -3596,8 +3953,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '尽きることなき情熱　80+\nこのターンに自分のホロメンがバトンタッチしていたなら、このアーツ+80。'
 				}
 			],
@@ -3612,6 +3970,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-031',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -3625,8 +3984,9 @@ export const cards = {
 			hp: 220,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '牛丼は～飲み物！　10+\n自分の推しホロメンが〈白銀ノエル〉で、このホロメンの残りHPが200以上なら、このアーツ+200。'
 				}
 			],
@@ -3641,6 +4001,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-035',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ',
 			nameEn: 'Ookami Mio',
 			talents: ['mio'],
@@ -3654,8 +4015,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '料理は愛情　180+\n自分のデッキの上から2枚をアーカイブできる:自分のステージのホロメン1人を選ぶ。この能力でアーカイブしたサポート1枚につき、このターンの間、選んだホロメンのアーツ+30。'
 				}
 			],
@@ -3670,6 +4032,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-044',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -3683,8 +4046,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "鍛冶屋の本懐　100+\nこのホロメンに#カエラ'sアームズを持つツールが付いているなら、このアーツ+60。"
 				}
 			],
@@ -3699,6 +4063,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-050',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ',
 			nameEn: 'Hakos Baelz',
 			talents: ['baelz'],
@@ -3712,8 +4077,11 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'ネズミの大捕り物　100+\n自分のステージの〈大空スバル〉1人につき、このアーツ+20。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'ネズミの大捕り物　100+\n自分のステージの〈大空スバル〉1人につき、このアーツ+20。'
+				}
 			],
 			officialId: 2767,
 			officialName: 'ハコス・ベールズ',
@@ -3726,6 +4094,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-057',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -3739,11 +4108,13 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '魔界学校の優等生　70\nこのアーツがこのターンに使う2回目のアーツなら、自分のデッキの上から4枚を見る。その中から、サポート1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
 				},
 				{
+					type: 'arts_2',
 					text: '一人前の悪魔になるために　100\nこのアーツがこのターンに使う3回目のアーツなら、相手のホロメン1人に特殊ダメージ50を与える。'
 				}
 			],
@@ -3758,6 +4129,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-062',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ',
 			nameEn: 'Moona Hoshinova',
 			talents: ['moona'],
@@ -3771,8 +4143,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '魅惑の佇まい　120+\n自分の推しホロメンが〈ムーナ・ホシノヴァ〉なら、このホロメンの青エール5枚をアーカイブできる:自分のステージの#ID1期生を持つホロメン1人につき、このアーツ+20。'
 				}
 			],
@@ -3787,6 +4160,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-070',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -3800,8 +4174,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'ヴィヴェイシャスヴィジョン　120+\n相手の手札が7枚以上あるなら、このアーツ+70。相手の手札が10枚以上あるなら、かわりに、このアーツ+100。'
 				}
 			],
@@ -3816,6 +4191,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-076',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト',
 			nameEn: 'Nerissa Ravencroft',
 			talents: ['nerissa'],
@@ -3829,8 +4205,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '妖艶なる音色　140\nこのアーツで相手のホロメンをダウンさせた時、自分のアーカイブの〈ネリッサ・レイヴンクロフト〉1枚を手札に戻す。'
 				}
 			],
@@ -3845,6 +4222,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-083',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -3858,8 +4236,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '酒、酒、つまみ、酒、酒、酒！　160±\nサイコロを1回振る。6なら、このアーツ+100。1なら、このアーツ-100。'
 				}
 			],
@@ -3874,6 +4253,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP09-087',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -3887,8 +4267,9 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '夏色まつりは清楚だよなぁ！？　60+\n自分のアーカイブにLIMITEDのサポートが5枚以上あるなら、このアーツ+60。'
 				}
 			],
@@ -3903,6 +4284,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-012',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -3916,8 +4298,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'もつのおかわりください　80+\n前の相手のターンに自分のホロメンがダウンしていたなら、このアーツ+50。'
 				}
 			],
@@ -3932,6 +4315,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-019',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -3945,8 +4329,9 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'ぶんぶんばんちょー　40+\n[センターポジション限定]このターンに自分のホロメンがバトンタッチしていたなら、このアーツ+20。'
 				}
 			],
@@ -3961,6 +4346,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-022',
 			isReprint: false,
+			isErrata: false,
 			name: '角巻わため',
 			nameEn: 'Tsunomaki Watame',
 			talents: ['watame'],
@@ -3974,8 +4360,11 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '花がきれいだねぇ　100+\n自分のホロパワーが4枚以上あるなら、このアーツ+50。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: '花がきれいだねぇ　100+\n自分のホロパワーが4枚以上あるなら、このアーツ+50。'
+				}
 			],
 			officialId: 2739,
 			officialName: '角巻わため',
@@ -3988,6 +4377,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-023',
 			isReprint: false,
+			isErrata: false,
 			name: 'ベスティア・ゼータ',
 			nameEn: 'Vestia Zeta',
 			talents: ['zeta'],
@@ -4001,12 +4391,13 @@ export const cards = {
 			hp: 220,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '漆黒の諜報　120+\n[センターポジション限定]このターンに自分の推しスキル「Good Luck, holoh3ro!」を使っていたなら、このアーツ+80。'
-				}
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
 			],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
 			officialId: 2740,
 			officialName: 'ベスティア・ゼータ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-023_R.png',
@@ -4018,6 +4409,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-024',
 			isReprint: false,
+			isErrata: false,
 			name: '響咲リオナ',
 			nameEn: 'Hizuka Riona',
 			talents: ['riona'],
@@ -4031,12 +4423,13 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'リーダーへのお返し　70+\n[センターポジション限定]自分のステージに〈虎金妃笑虎〉と〈水宮枢〉と〈輪堂千速〉と〈綺々羅々ヴィヴィ〉がいるなら、このアーツ+100。'
-				}
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
 			],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
 			officialId: 2741,
 			officialName: '響咲リオナ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-024_R.png',
@@ -4048,6 +4441,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-029',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -4061,12 +4455,13 @@ export const cards = {
 			hp: 260,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'BIG3懇親会 side N　100\n自分のデッキから、2nd〈白銀ノエル〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
-				}
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
 			],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
 			officialId: 2746,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-029_R.png',
@@ -4078,6 +4473,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-034',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ',
 			nameEn: 'Ookami Mio',
 			talents: ['mio'],
@@ -4091,8 +4487,10 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'うちと一緒にいこう！　110' }],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
+			effects: [
+				{ type: 'arts_1', text: 'うちと一緒にいこう！　110' },
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			],
 			officialId: 2751,
 			officialName: '大神ミオ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-034_R.png',
@@ -4104,6 +4502,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-036',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -4117,8 +4516,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '助太刀、感謝でござる！　20+\n自分のセンターの〈AZKi〉のエール1枚につき、このアーツ+20。'
 				}
 			],
@@ -4133,6 +4533,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-037',
 			isReprint: false,
+			isErrata: false,
 			name: '輪堂千速',
 			nameEn: 'Wado Chisato',
 			talents: ['chisato'],
@@ -4146,8 +4547,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Victory Feast　80+\n自分の推しホロメンが〈輪堂千速〉なら、自分のステージのDebut以外のホロメン1人につき、このアーツ+30。'
 				}
 			],
@@ -4162,6 +4564,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-042',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -4175,12 +4578,13 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "木立にひそむ神秘　70\n自分のアーカイブの#カエラ'sアームズを持つツール1枚をこのホロメンに付ける。"
-				}
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
 			],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
 			officialId: 2759,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-042_R.png',
@@ -4192,6 +4596,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-045',
 			isReprint: false,
+			isErrata: false,
 			name: '赤井はあと',
 			nameEn: 'Akai Haato',
 			talents: ['haato'],
@@ -4205,8 +4610,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'おいしいお菓子を作る！　170\n自分のアーカイブのDebut〈赤井はあと〉1枚をステージに出す。'
 				}
 			],
@@ -4221,6 +4627,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-049',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ',
 			nameEn: 'Hakos Baelz',
 			talents: ['baelz'],
@@ -4234,8 +4641,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'しらばっくれるな！　80\n自分の推しホロメンが〈大空スバル〉なら、自分のアーカイブの[〈大空スバル〉か〈ハコス・ベールズ〉]1枚を手札に戻す。'
 				}
 			],
@@ -4250,6 +4658,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-055',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -4263,9 +4672,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '小悪魔のほほ笑み　20' },
+			effects: [
+				{ type: 'arts_1', text: '小悪魔のほほ笑み　20' },
 				{
+					type: 'arts_2',
 					text: '今、寝てたでしょ～？　50\nこのアーツがこのターンに使う2回目のアーツなら、このホロメンのエール1枚を自分の他の#歌を持つホロメンに付け替えられる。'
 				}
 			],
@@ -4280,6 +4690,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-058',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -4293,7 +4704,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '猫とまどろむ夜　30\n相手のホロメン1人に特殊ダメージ10を与える。' }],
+			effects: [
+				{ type: 'arts_1', text: '猫とまどろむ夜　30\n相手のホロメン1人に特殊ダメージ10を与える。' }
+			],
 			officialId: 2775,
 			officialName: '猫又おかゆ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-058_R.png',
@@ -4305,6 +4718,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-061',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ',
 			nameEn: 'Moona Hoshinova',
 			talents: ['moona'],
@@ -4318,8 +4732,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '月影照らす道標　80\nこのホロメンのエール2枚を自分の#ID1期生を持つバックホロメン1人に付け替える。'
 				}
 			],
@@ -4334,6 +4749,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-063',
 			isReprint: false,
+			isErrata: false,
 			name: 'オーロ・クロニー',
 			nameEn: 'Ouro Kronii',
 			talents: ['kronii'],
@@ -4347,8 +4763,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Let's Study Together!　30\n自分のデッキから、[〈Boros〉か〈Kronies〉]1枚を自分の〈オーロ・クロニー〉に付ける。そしてデッキをシャッフルする。"
 				}
 			],
@@ -4363,6 +4780,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-068',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -4376,9 +4794,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'コスメへのこだわり　40' },
+			effects: [
+				{ type: 'arts_1', text: 'コスメへのこだわり　40' },
 				{
+					type: 'arts_2',
 					text: 'これ、試してみようかな　60\nこのホロメンに〈メイクアップ〉が付いているなら、自分のデッキから#FLOW GLOWを持つホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
 				}
 			],
@@ -4393,6 +4812,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-071',
 			isReprint: false,
+			isErrata: false,
 			name: 'AZKi',
 			nameEn: 'AZKi',
 			talents: ['azki'],
@@ -4406,8 +4826,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '輝く出会い　40\n自分のステージに〈風真いろは〉がいるなら、自分のデッキを1枚引く。'
 				}
 			],
@@ -4422,6 +4843,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-072',
 			isReprint: false,
+			isErrata: false,
 			name: 'クレイジー・オリー',
 			nameEn: 'Kureiji Ollie',
 			talents: ['ollie'],
@@ -4435,8 +4857,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '青き花吹雪の祝福　30+\nこのターンに自分のホロメンがアーカイブからBloomしていたなら、このアーツ+30。'
 				}
 			],
@@ -4451,6 +4874,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-075',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト',
 			nameEn: 'Nerissa Ravencroft',
 			talents: ['nerissa'],
@@ -4464,8 +4888,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '安らぎの歌　40\n自分の推しホロメンが〈ネリッサ・レイヴンクロフト〉なら、自分のデッキを1枚引き、自分の手札1枚をホロパワーにする。'
 				}
 			],
@@ -4480,6 +4905,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-081',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -4493,8 +4919,9 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'んー！ うますぎるー！　60\nこのホロメンのエール2枚をアーカイブできる:相手のDebut以外のホロメン1人に特殊ダメージ40を与える。'
 				}
 			],
@@ -4509,6 +4936,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-086',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -4522,7 +4950,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '太鼓でわっしょーい！　40' }],
+			effects: [{ type: 'arts_1', text: '太鼓でわっしょーい！　40' }],
 			officialId: 2803,
 			officialName: '夏色まつり',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-086_R.png',
@@ -4534,6 +4962,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-088',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね',
 			nameEn: 'Momosuzu Nene',
 			talents: ['nene'],
@@ -4547,8 +4976,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '布団にもぐりこんじゃうぞ　100\n自分のアーカイブのエールを自分の#5期生を持つホロメン1～2人に1枚ずつ送る。'
 				}
 			],
@@ -4563,6 +4993,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP09-089',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -4576,8 +5007,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '世界に響く美声　50\n自分の推しホロメンの色が緑か青か黄なら、自分のエールデッキの上から1枚を自分の#ID1期生を持つホロメンに送る。'
 				}
 			],
@@ -4592,6 +5024,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-009',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -4605,7 +5038,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '柔らかな日差し　20' }],
+			effects: [{ type: 'arts_1', text: '柔らかな日差し　20' }],
 			officialId: 2726,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-009_U.png',
@@ -4617,6 +5050,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-013',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -4630,7 +5064,7 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'リラックスホリデー　100' }],
+			effects: [{ type: 'arts_1', text: 'リラックスホリデー　100' }],
 			officialId: 2730,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-013_U.png',
@@ -4642,6 +5076,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-016',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -4654,7 +5089,7 @@ export const cards = {
 			tags: ['#DEV_IS', '#ReGLOSS', '#ベイビー'],
 			hp: 110,
 			bloomLevel: 'Debut',
-			arts: [{ text: '先陣を切る！　30' }],
+			effects: [{ type: 'arts_1', text: '先陣を切る！　30' }],
 			officialId: 2733,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-016_U.png',
@@ -4666,6 +5101,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-020',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -4679,8 +5115,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '悟ればいいんだ！　60\n[コラボポジション限定]このターンの間、自分のセンターホロメンのアーツに必要な白-1。'
 				}
 			],
@@ -4695,6 +5132,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-026',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -4708,7 +5146,7 @@ export const cards = {
 			hp: 140,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '慈愛の鉄槌　20' }],
+			effects: [{ type: 'arts_1', text: '慈愛の鉄槌　20' }],
 			officialId: 2743,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-026_U.png',
@@ -4720,6 +5158,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-030',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -4733,7 +5172,12 @@ export const cards = {
 			hp: 220,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: '頼もしき筋力　100+\n自分のアーカイブの〈牛丼〉1枚につき、このアーツ+10。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: '頼もしき筋力　100+\n自分のアーカイブの〈牛丼〉1枚につき、このアーツ+10。'
+				}
+			],
 			officialId: 2747,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-030_U.png',
@@ -4745,6 +5189,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-033',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ',
 			nameEn: 'Ookami Mio',
 			talents: ['mio'],
@@ -4758,7 +5203,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '火照る湯あみ　50' }],
+			effects: [{ type: 'arts_1', text: '火照る湯あみ　50' }],
 			officialId: 2750,
 			officialName: '大神ミオ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-033_U.png',
@@ -4770,6 +5215,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-039',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -4783,7 +5229,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '資材集めはお任せ！　20' }],
+			effects: [{ type: 'arts_1', text: '資材集めはお任せ！　20' }],
 			officialId: 2756,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-039_U.png',
@@ -4795,6 +5241,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-043',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -4808,7 +5255,12 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Vacation on Islands　60\n相手のコラボホロメンに特殊ダメージ30を与える。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'Vacation on Islands　60\n相手のコラボホロメンに特殊ダメージ30を与える。'
+				}
+			],
 			officialId: 2760,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-043_U.png',
@@ -4820,6 +5272,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-046',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -4833,7 +5286,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '鬼の宴　20' }],
+			effects: [{ type: 'arts_1', text: '鬼の宴　20' }],
 			officialId: 2763,
 			officialName: '百鬼あやめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-046_U.png',
@@ -4845,6 +5298,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-048',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ',
 			nameEn: 'Hakos Baelz',
 			talents: ['baelz'],
@@ -4858,8 +5312,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'ボクと楽しもうよ！　30\nサイコロを1回振る。奇数なら、相手のコラボホロメンに特殊ダメージ20を与える。'
 				}
 			],
@@ -4874,6 +5329,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-052',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -4887,7 +5343,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'この後なにしよっか？　30' }],
+			effects: [{ type: 'arts_1', text: 'この後なにしよっか？　30' }],
 			officialId: 2769,
 			officialName: '常闇トワ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-052_U.png',
@@ -4899,6 +5355,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-056',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -4912,11 +5369,13 @@ export const cards = {
 			hp: 210,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '闘志あふれるファイター　40\n自分のアーカイブのエール1枚を自分の#歌を持つホロメンに送る。'
 				},
 				{
+					type: 'arts_2',
 					text: '研鑽の果ての一撃　50\nこのアーツがこのターンに使う2回目のアーツなら、自分のデッキの上から1枚をホロパワーにする。'
 				}
 			],
@@ -4931,6 +5390,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-060',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ',
 			nameEn: 'Moona Hoshinova',
 			talents: ['moona'],
@@ -4944,8 +5404,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '今日はお姉さんモード　50\n相手のセンターホロメンとコラボホロメンに特殊ダメージ10を与える。'
 				}
 			],
@@ -4960,6 +5421,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-065',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -4973,7 +5435,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '喜んでくれたらヴィヴィもうれしい！　20' }],
+			effects: [{ type: 'arts_1', text: '喜んでくれたらヴィヴィもうれしい！　20' }],
 			officialId: 2782,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-065_U.png',
@@ -4985,6 +5447,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-069',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -4998,7 +5461,7 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ヴィヴィはディフェンス推しやで！　100' }],
+			effects: [{ type: 'arts_1', text: 'ヴィヴィはディフェンス推しやで！　100' }],
 			officialId: 2786,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-069_U.png',
@@ -5010,6 +5473,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-074',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト',
 			nameEn: 'Nerissa Ravencroft',
 			talents: ['nerissa'],
@@ -5023,7 +5487,12 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '秘儀の加護　50+\nこのアーツの対象が1st以上のホロメンなら、このアーツ+50。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: '秘儀の加護　50+\nこのアーツの対象が1st以上のホロメンなら、このアーツ+50。'
+				}
+			],
 			officialId: 2791,
 			officialName: 'ネリッサ・レイヴンクロフト',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-074_U.png',
@@ -5035,6 +5504,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-078',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -5048,7 +5518,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '晩酌のお誘い　10' }],
+			effects: [{ type: 'arts_1', text: '晩酌のお誘い　10' }],
 			officialId: 2795,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-078_U.png',
@@ -5060,6 +5530,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-082',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -5073,7 +5544,7 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'この後は至福の一杯で　130' }],
+			effects: [{ type: 'arts_1', text: 'この後は至福の一杯で　130' }],
 			officialId: 2799,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-082_U.png',
@@ -5085,6 +5556,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-085',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -5098,7 +5570,7 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'かわいく描けたから見てよ～　50' }],
+			effects: [{ type: 'arts_1', text: 'かわいく描けたから見てよ～　50' }],
 			officialId: 2802,
 			officialName: '夏色まつり',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-085_U.png',
@@ -5110,6 +5582,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-091',
 			isReprint: false,
+			isErrata: false,
 			name: 'あずいろ BESTIE DAYS',
 			nameEn: 'Azuiro BESTIE DAYS',
 			talents: [],
@@ -5119,8 +5592,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈AZKi〉か〈風真いろは〉で、前の相手のターンに自分のホロメンがダウンしていなければ使えない。\n\n\n\n自分のデッキから、1st[〈AZKi〉と〈風真いろは〉]1枚ずつをステージに出す。そしてデッキをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈AZKi〉か〈風真いろは〉で、前の相手のターンに自分のホロメンがダウンしていなければ使えない。\n\n\n\n自分のデッキから、1st[〈AZKi〉と〈風真いろは〉]1枚ずつをステージに出す。そしてデッキをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2808,
 			officialName: 'あずいろ BESTIE DAYS',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-091_U.png',
@@ -5132,6 +5609,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-094',
 			isReprint: false,
+			isErrata: false,
 			name: '大空警察',
 			nameEn: 'Oozora Police',
 			talents: ['subaru'],
@@ -5141,8 +5619,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈大空スバル〉で、前の相手のターンに自分のホロメンがダウンしていなければ使えない。\n\n \n\n相手のバックホロメン1人を選ぶ。選んだホロメンをお休みさせる。そのホロメンは、次の相手のリセットステップでアクティブにならない。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈大空スバル〉で、前の相手のターンに自分のホロメンがダウンしていなければ使えない。\n\n \n\n相手のバックホロメン1人を選ぶ。選んだホロメンをお休みさせる。そのホロメンは、次の相手のリセットステップでアクティブにならない。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2811,
 			officialName: '大空警察',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-094_U.png',
@@ -5154,6 +5636,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-096',
 			isReprint: false,
+			isErrata: false,
 			name: 'コンコ コンコンコ コンコンコン',
 			nameEn: 'Konko Konkonko Konkonkon',
 			talents: [],
@@ -5163,8 +5646,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				'自分のステージの#ReGLOSSを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのバトンタッチに必要な無色-1。その後、自分のアーカイブのエール1枚を自分のバックの〈轟はじめ〉に送る。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージの#ReGLOSSを持つホロメン1人を選ぶ。このターンの間、選んだホロメンのバトンタッチに必要な無色-1。その後、自分のアーカイブのエール1枚を自分のバックの〈轟はじめ〉に送る。'
+				}
+			],
 			officialId: 2813,
 			officialName: 'コンコ コンコンコ コンコンコン',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-096_U.png',
@@ -5176,6 +5663,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-097',
 			isReprint: false,
+			isErrata: false,
 			name: 'コンビプレイ',
 			nameEn: 'Combo Play',
 			talents: [],
@@ -5185,8 +5673,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'自分のデッキを2枚引く。その後、自分のステージのエール1枚をエールデッキの下に戻し、自分のエールデッキから、エール1枚を自分のホロメンに送る。そしてエールデッキをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のデッキを2枚引く。その後、自分のステージのエール1枚をエールデッキの下に戻し、自分のエールデッキから、エール1枚を自分のホロメンに送る。そしてエールデッキをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2814,
 			officialName: 'コンビプレイ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-097_U.png',
@@ -5198,6 +5690,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-100',
 			isReprint: false,
+			isErrata: false,
 			name: 'ノエルの特盛牛丼',
 			nameEn: "Noel's Extra Large Gyudon",
 			talents: ['noel'],
@@ -5208,9 +5701,13 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#食べ物'],
-			abilityText:
-				'自分のステージの〈白銀ノエル〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。さらに、選んだホロメンがBuzzホロメンか2ndホロメンなら、そのホロメンのHP50回復。',
-			extra: 'このイベントは〈牛丼〉としても扱う',
+			effects: [
+				{ type: 'extra', text: 'このイベントは〈牛丼〉としても扱う' },
+				{
+					type: 'ability',
+					text: '自分のステージの〈白銀ノエル〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。さらに、選んだホロメンがBuzzホロメンか2ndホロメンなら、そのホロメンのHP50回復。'
+				}
+			],
 			officialId: 2817,
 			officialName: 'ノエルの特盛牛丼',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-100_U.png',
@@ -5222,6 +5719,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-101',
 			isReprint: false,
+			isErrata: false,
 			name: 'バカ！変態！うるさーい！もう知らなーい！',
 			nameEn: "Idiot! Pervert! Shut up! I don't care anymore!",
 			talents: [],
@@ -5231,8 +5729,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈常闇トワ〉でなければ使えない。\n\n\n\n相手のセンターホロメンに特殊ダメージ20を与える。その後、このターンの間、自分の〈常闇トワ〉の3回目のアーツは、相手のDebut以外のバックホロメンも対象にできる。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈常闇トワ〉でなければ使えない。\n\n\n\n相手のセンターホロメンに特殊ダメージ20を与える。その後、このターンの間、自分の〈常闇トワ〉の3回目のアーツは、相手のDebut以外のバックホロメンも対象にできる。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2818,
 			officialName: 'バカ！変態！うるさーい！もう知らなーい！',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-101_U.png',
@@ -5244,6 +5746,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-105',
 			isReprint: false,
+			isErrata: false,
 			name: 'BIG3',
 			nameEn: 'BIG3',
 			talents: [],
@@ -5253,8 +5756,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈大空スバル〉か〈白銀ノエル〉か〈雪花ラミィ〉でなければ使えない。\n\n\n\n自分のデッキを2枚引く。その後、自分のデッキの上から3枚を見る。その中から、自分の推しホロメンと同じカード名のホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈大空スバル〉か〈白銀ノエル〉か〈雪花ラミィ〉でなければ使えない。\n\n\n\n自分のデッキを2枚引く。その後、自分のデッキの上から3枚を見る。その中から、自分の推しホロメンと同じカード名のホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2822,
 			officialName: 'BIG3',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-105_U.png',
@@ -5266,6 +5773,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-107',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラが作ったホロソード',
 			nameEn: 'Holo Sword Made by Kaela',
 			talents: ['kaela'],
@@ -5276,8 +5784,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ["#カエラ'sアームズ"],
-			abilityText:
-				'このツールが付いている[Buzzか2nd]の〈カエラ・コヴァルスキア〉のアーツ+40。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている[Buzzか2nd]の〈カエラ・コヴァルスキア〉のアーツ+40。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2824,
 			officialName: 'カエラが作ったホロソード',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-107_U.png',
@@ -5289,6 +5801,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-109',
 			isReprint: false,
+			isErrata: false,
 			name: 'メイクアップ',
 			nameEn: 'Makeup',
 			talents: [],
@@ -5298,8 +5811,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			abilityText:
-				'このツールが付いている〈綺々羅々ヴィヴィ〉のアーツ+20。\n\n\n\n◆1st以上の〈綺々羅々ヴィヴィ〉に付いていたら能力追加\n\n[センターポジション限定]自分のパフォーマンスステップが終了する時、このターンにBloomした#FLOW GLOWを持つホロメン1人を、自分の手札のホロメンを使ってもう1回Bloomできる。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている〈綺々羅々ヴィヴィ〉のアーツ+20。\n\n\n\n◆1st以上の〈綺々羅々ヴィヴィ〉に付いていたら能力追加\n\n[センターポジション限定]自分のパフォーマンスステップが終了する時、このターンにBloomした#FLOW GLOWを持つホロメン1人を、自分の手札のホロメンを使ってもう1回Bloomできる。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2826,
 			officialName: 'メイクアップ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-109_U.png',
@@ -5311,6 +5828,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP09-110',
 			isReprint: false,
+			isErrata: false,
 			name: '雪夜月',
 			nameEn: 'Yukiyozuki',
 			talents: [],
@@ -5321,8 +5839,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ['#ラミィのお酒'],
-			abilityText:
-				'◆〈雪花ラミィ〉に付いていたら能力追加\n\n自分のパフォーマンスステップが終了する時、このターンにこのホロメンがアーツを使っていたなら、このホロメンに付いている〈雪夜月〉1枚をアーカイブし、自分のデッキを1枚引く。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: '◆〈雪花ラミィ〉に付いていたら能力追加\n\n自分のパフォーマンスステップが終了する時、このターンにこのホロメンがアーツを使っていたなら、このホロメンに付いている〈雪夜月〉1枚をアーカイブし、自分のデッキを1枚引く。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2827,
 			officialName: '雪夜月',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-110_U.png',
@@ -5334,6 +5856,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-072',
 			isReprint: true,
+			isErrata: false,
 			name: 'ハコス・ベールズ(パラレル/hBP09)',
 			nameEn: 'Hakos Baelz (Parallel/hBP09)',
 			talents: ['baelz'],
@@ -5347,12 +5870,13 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "WAZZUP!!　20\nIf a red cheer is attached to this holomem, you may roll a die once:If it is odd, deal 20 Special Damage to your opponent's collab holomem."
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 100,
 			officialName: 'Hakos Baelz',
 			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-072_C_02.png',
@@ -5364,6 +5888,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-088',
 			isReprint: true,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ(パラレル/hBP09)',
 			nameEn: 'Moona Hoshinova (Parallel/hBP09)',
 			talents: ['moona'],
@@ -5377,12 +5902,13 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Moon Moon, It's Moona!　10\nYou may roll a die once:If it is even, deal 20 Special Damage to 1 of your opponent's back holomem. However, your opponent's Life does not reduce even if downed."
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 116,
 			officialName: 'Moona Hoshinova',
 			officialImage: '/wp-content/images/cardlist/hBP01/EN_hBP01-088_C_02.png',
@@ -5394,6 +5920,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP02-014',
 			isReprint: true,
+			isErrata: false,
 			name: '白銀ノエル(パラレル/hBP09)',
 			nameEn: 'Shirogane Noel (Parallel/hBP09)',
 			talents: ['noel'],
@@ -5407,8 +5934,10 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Kon-Muscle~!　20' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Kon-Muscle~!　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 314,
 			officialName: 'Shirogane Noel',
 			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-014_C.png',
@@ -5420,6 +5949,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP02-024',
 			isReprint: true,
+			isErrata: false,
 			name: '大神ミオ(パラレル/hBP09)',
 			nameEn: 'Ookami Mio (Parallel/hBP09)',
 			talents: ['mio'],
@@ -5433,12 +5963,13 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Hey hey, it's me~ Ookami Mio~　10\nYou may reattach 1 cheer from your stage to your holomem with #JP."
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 324,
 			officialName: 'Ookami Mio',
 			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-024_C.png'
@@ -5449,6 +5980,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP02-065',
 			isReprint: true,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト(パラレル/hBP09)',
 			nameEn: 'Nerissa Ravencroft (Parallel/hBP09)',
 			talents: ['nerissa'],
@@ -5462,12 +5994,13 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Hiya darlings!　30+\nIf a red cheer is attached to this holomem, this Arts gets +10.'
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 365,
 			officialName: 'Nerissa Ravencroft',
 			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-065_C.png',
@@ -5479,6 +6012,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP03-051',
 			isReprint: true,
+			isErrata: false,
 			name: '常闇トワ(パラレル/hBP09)',
 			nameEn: 'Tokoyami Towa (Parallel/hBP09)',
 			talents: ['towa'],
@@ -5492,8 +6026,10 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Suppies!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Suppies!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 630,
 			officialName: 'Tokoyami Towa',
 			officialImage: '/wp-content/images/cardlist/hBP03/EN_hBP03-051_C.png',
@@ -5505,6 +6041,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-039',
 			isReprint: true,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル/hBP09)(エラッタ前)',
 			nameEn: 'Kaela Kovalskia (Parallel/hBP09) (Pre-errata)',
 			talents: ['kaela'],
@@ -5518,8 +6055,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Oha-Ela　20' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Oha-Ela　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 902,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-039_C.png',
@@ -5531,6 +6070,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-043',
 			isReprint: true,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル/hBP09)',
 			nameEn: 'Yukihana Lamy (Parallel/hBP09)',
 			talents: ['lamy'],
@@ -5544,12 +6084,13 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Lamyoohoo　20\nDeal 10 special damage to 1 of your opponent's holomem. However, your opponent's life does not reduce even if downed."
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 906,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-043_C.png',
@@ -5561,6 +6102,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-067',
 			isReprint: true,
+			isErrata: false,
 			name: '大空スバル(パラレル/hBP09)',
 			nameEn: 'Oozora Subaru (Parallel/hBP09)',
 			talents: ['subaru'],
@@ -5574,11 +6116,11 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Ajimaru! Ajimaru!　20' },
-				{ text: "Sup! I'm Oozora Subaru from hololive 2nd Generation!!　60" }
+			effects: [
+				{ type: 'arts_1', text: 'Ajimaru! Ajimaru!　20' },
+				{ type: 'arts_2', text: "Sup! I'm Oozora Subaru from hololive 2nd Generation!!　60" },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 930,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-067_C.png',
@@ -5590,6 +6132,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-079',
 			isReprint: true,
+			isErrata: false,
 			name: '夏色まつり(パラレル/hBP09)',
 			nameEn: 'Natsuiro Matsuri (Parallel/hBP09)',
 			talents: ['matsuri'],
@@ -5603,8 +6146,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "hololive's Symbol of Purity　10" }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: "hololive's Symbol of Purity　10" },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 942,
 			officialName: 'Natsuiro Matsuri',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-079_C.png',
@@ -5616,6 +6161,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-008',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -5629,7 +6175,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ロング、似合うっスか？　30' }],
+			effects: [{ type: 'arts_1', text: 'ロング、似合うっスか？　30' }],
 			officialId: 2725,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-008_C.png',
@@ -5641,6 +6187,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-010',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -5654,8 +6201,11 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'ここから盛り上がるっスよ！　30\n相手のステージのツール1枚をアーカイブする。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'ここから盛り上がるっスよ！　30\n相手のステージのツール1枚をアーカイブする。'
+				}
 			],
 			officialId: 2727,
 			officialName: '大空スバル',
@@ -5668,6 +6218,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-011',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -5681,7 +6232,7 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '雨にも負けず風にも負けず　40\n自分のデッキを1枚引く。' }],
+			effects: [{ type: 'arts_1', text: '雨にも負けず風にも負けず　40\n自分のデッキを1枚引く。' }],
 			officialId: 2728,
 			officialName: '大空スバル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-011_C.png',
@@ -5693,6 +6244,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-015',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -5706,8 +6258,9 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '軽やかなステップ　20+\nこのターンに自分のホロメンがバトンタッチしていたなら、このアーツ+20。'
 				}
 			],
@@ -5722,6 +6275,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-017',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -5734,7 +6288,7 @@ export const cards = {
 			tags: ['#DEV_IS', '#ReGLOSS', '#ベイビー'],
 			hp: 160,
 			bloomLevel: '1st',
-			arts: [{ text: '待ち合わせの角で　30' }],
+			effects: [{ type: 'arts_1', text: '待ち合わせの角で　30' }],
 			officialId: 2734,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-017_C.png',
@@ -5746,6 +6300,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-018',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -5759,7 +6314,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'おちょなびたふくそー　30+\n[コラボポジション限定]このアーツ+20。' }],
+			effects: [
+				{ type: 'arts_1', text: 'おちょなびたふくそー　30+\n[コラボポジション限定]このアーツ+20。' }
+			],
 			officialId: 2735,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-018_C.png',
@@ -5771,6 +6328,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-025',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -5784,7 +6342,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '今日はプライベート！　20' }],
+			effects: [{ type: 'arts_1', text: '今日はプライベート！　20' }],
 			officialId: 2742,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-025_C.png',
@@ -5796,6 +6354,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-027',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -5809,7 +6368,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '優しくて力持ち！　40' }],
+			effects: [{ type: 'arts_1', text: '優しくて力持ち！　40' }],
 			officialId: 2744,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-027_C.png',
@@ -5821,6 +6380,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-028',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -5834,7 +6394,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '白銀聖騎士団集合！　30' }],
+			effects: [{ type: 'arts_1', text: '白銀聖騎士団集合！　30' }],
 			officialId: 2745,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-028_C.png',
@@ -5846,6 +6406,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-032',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ',
 			nameEn: 'Ookami Mio',
 			talents: ['mio'],
@@ -5859,7 +6420,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'いってみぉーん　20' }],
+			effects: [{ type: 'arts_1', text: 'いってみぉーん　20' }],
 			officialId: 2749,
 			officialName: '大神ミオ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-032_C.png',
@@ -5871,6 +6432,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-038',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -5884,7 +6446,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '鍛冶にかける想い　30' }],
+			effects: [{ type: 'arts_1', text: '鍛冶にかける想い　30' }],
 			officialId: 2755,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-038_C.png',
@@ -5896,6 +6458,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-040',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -5909,7 +6472,7 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '終わらぬ探求　40' }],
+			effects: [{ type: 'arts_1', text: '終わらぬ探求　40' }],
 			officialId: 2757,
 			officialName: 'カエラ・コヴァルスキア',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-040_C.png',
@@ -5921,6 +6484,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-041',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -5934,8 +6498,9 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "兼ね備えた冷静と熱意　30+\n自分のBuzzホロメンか2ndホロメンに#カエラ'sアームズを持つツールが付いているなら、このアーツ+20。"
 				}
 			],
@@ -5950,6 +6515,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-047',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ',
 			nameEn: 'Hakos Baelz',
 			talents: ['baelz'],
@@ -5962,8 +6528,11 @@ export const cards = {
 			tags: ['#EN', '#Promise', '#ケモミミ'],
 			hp: 100,
 			bloomLevel: 'Debut',
-			arts: [
-				{ text: '風船はいかが？　20+\n自分のステージに〈大空スバル〉がいるなら、このアーツ+20。' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: '風船はいかが？　20+\n自分のステージに〈大空スバル〉がいるなら、このアーツ+20。'
+				}
 			],
 			officialId: 2764,
 			officialName: 'ハコス・ベールズ',
@@ -5976,6 +6545,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-051',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -5989,9 +6559,10 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '愛され系小悪魔　20' },
+			effects: [
+				{ type: 'arts_1', text: '愛され系小悪魔　20' },
 				{
+					type: 'arts_2',
 					text: 'こういうのもいいでしょ？　30\nこのホロメンのエール1枚を自分の#歌を持つバックホロメンに付け替えられる。'
 				}
 			],
@@ -6006,6 +6577,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-053',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -6019,7 +6591,10 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ストリートトワ　30' }, { text: '常闇眷属と過ごすひととき　80' }],
+			effects: [
+				{ type: 'arts_1', text: 'ストリートトワ　30' },
+				{ type: 'arts_2', text: '常闇眷属と過ごすひととき　80' }
+			],
 			officialId: 2770,
 			officialName: '常闇トワ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-053_C.png',
@@ -6031,6 +6606,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-054',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -6044,8 +6620,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '情熱のパレット　30\n自分のステージに#歌を持つ2ndホロメンがいるなら、相手のホロメン1人に特殊ダメージ20を与える。'
 				}
 			],
@@ -6060,6 +6637,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-059',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ',
 			nameEn: 'Moona Hoshinova',
 			talents: ['moona'],
@@ -6073,7 +6651,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '魂揺らすシャウト　30' }],
+			effects: [{ type: 'arts_1', text: '魂揺らすシャウト　30' }],
 			officialId: 2776,
 			officialName: 'ムーナ・ホシノヴァ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-059_C.png',
@@ -6085,6 +6663,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-064',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -6098,7 +6677,12 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'もう離せへんで～　20+\n相手の手札が4枚以上あるなら、このアーツ+20。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'もう離せへんで～　20+\n相手の手札が4枚以上あるなら、このアーツ+20。'
+				}
+			],
 			officialId: 2781,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-064_C.png',
@@ -6110,6 +6694,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-066',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -6123,7 +6708,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '買い物つきあってー！　20' }],
+			effects: [{ type: 'arts_1', text: '買い物つきあってー！　20' }],
 			officialId: 2783,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-066_C.png',
@@ -6135,6 +6720,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-067',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -6148,7 +6734,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: '早くこっちに来て～　50' }],
+			effects: [{ type: 'arts_1', text: '早くこっちに来て～　50' }],
 			officialId: 2784,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-067_C.png',
@@ -6160,6 +6746,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-073',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト',
 			nameEn: 'Nerissa Ravencroft',
 			talents: ['nerissa'],
@@ -6173,7 +6760,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '魔力の調べ　20' }],
+			effects: [{ type: 'arts_1', text: '魔力の調べ　20' }],
 			officialId: 2790,
 			officialName: 'ネリッサ・レイヴンクロフト',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-073_C.png',
@@ -6185,6 +6772,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-077',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -6198,7 +6786,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '待った？　30' }],
+			effects: [{ type: 'arts_1', text: '待った？　30' }],
 			officialId: 2794,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-077_C.png',
@@ -6210,6 +6798,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-079',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -6223,8 +6812,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '令嬢のウィンク　30\n自分のサポートが付いているホロメンがいるなら、自分のデッキを1枚引く。'
 				}
 			],
@@ -6239,6 +6829,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-080',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -6252,7 +6843,7 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ラミィしか愛せないんじゃないの？　20' }],
+			effects: [{ type: 'arts_1', text: 'ラミィしか愛せないんじゃないの？　20' }],
 			officialId: 2797,
 			officialName: '雪花ラミィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-080_C.png',
@@ -6264,6 +6855,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-084',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -6277,7 +6869,7 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'リボン、うれしいな　20' }],
+			effects: [{ type: 'arts_1', text: 'リボン、うれしいな　20' }],
 			officialId: 2801,
 			officialName: '夏色まつり',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-084_C.png',
@@ -6289,6 +6881,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-090',
 			isReprint: false,
+			isErrata: false,
 			name: 'コラボパソコン',
 			nameEn: 'Collab PC',
 			talents: [],
@@ -6298,8 +6891,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'このカードは、自分のホロパワー1枚をアーカイブしなければ使えない。\n\n\n\n自分のデッキから、コラボエフェクトを持つ、自分の推しホロメンと同じカード名のホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分のホロパワー1枚をアーカイブしなければ使えない。\n\n\n\n自分のデッキから、コラボエフェクトを持つ、自分の推しホロメンと同じカード名のホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			],
 			officialId: 2807,
 			officialName: 'コラボパソコン',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-090_C.png',
@@ -6311,6 +6908,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-092',
 			isReprint: false,
+			isErrata: false,
 			name: '雨の日のヴィヴィ',
 			nameEn: 'Vivi on a Rainy Day',
 			talents: ['vivi'],
@@ -6320,8 +6918,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈綺々羅々ヴィヴィ〉でなければ使えない。\n\n\n\nお互いそれぞれのデッキを2枚引く。その後、相手の手札が7枚以上あるなら、このターンの間、自分のステージの〈綺々羅々ヴィヴィ〉全員のアーツ+30。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈綺々羅々ヴィヴィ〉でなければ使えない。\n\n\n\nお互いそれぞれのデッキを2枚引く。その後、相手の手札が7枚以上あるなら、このターンの間、自分のステージの〈綺々羅々ヴィヴィ〉全員のアーツ+30。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2809,
 			officialName: '雨の日ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-092_C.png',
@@ -6333,6 +6935,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-093',
 			isReprint: false,
+			isErrata: false,
 			name: '応援するホロリス(エラッタ前)',
 			nameEn: 'Cheering Hololis (Pre-errata)',
 			talents: [],
@@ -6342,8 +6945,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				'自分のステージのエール1～2枚を選び、自分のホロメンに割り振って付け替える。その後、自分のエールが付いているホロメンが4人以上いるなら、自分のアーカイブのエール1枚を自分のホロメンに送る。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージのエール1～2枚を選び、自分のホロメンに割り振って付け替える。その後、自分のエールが付いているホロメンが4人以上いるなら、自分のアーカイブのエール1枚を自分のホロメンに送る。'
+				}
+			],
 			officialId: 2810,
 			officialName: '応援するホロリス',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-093_C.png',
@@ -6355,6 +6962,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-095',
 			isReprint: false,
+			isErrata: false,
 			name: '君に乾杯',
 			nameEn: 'Cheers to You',
 			talents: [],
@@ -6365,8 +6973,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#ラミィのお酒'],
-			abilityText:
-				'このカードは、自分の推しホロメンが〈雪花ラミィ〉でなければ使えない。\n\n\n\n相手のセンターホロメンかコラボホロメンを選ぶ。選んだホロメンに特殊ダメージ10を与える。自分のアーカイブに〈君に乾杯〉が2枚以上あるなら、かわりに、選んだホロメンに特殊ダメージ40を与える。\n\n\n\n自分の〈君に乾杯〉はターンに1回しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈雪花ラミィ〉でなければ使えない。\n\n\n\n相手のセンターホロメンかコラボホロメンを選ぶ。選んだホロメンに特殊ダメージ10を与える。自分のアーカイブに〈君に乾杯〉が2枚以上あるなら、かわりに、選んだホロメンに特殊ダメージ40を与える。\n\n\n\n自分の〈君に乾杯〉はターンに1回しか使えない。'
+				}
+			],
 			officialId: 2812,
 			officialName: '君に乾杯',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-095_C.png',
@@ -6378,6 +6990,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-098',
 			isReprint: false,
+			isErrata: false,
 			name: 'スイカバブル',
 			nameEn: 'Watermelon Bubble',
 			talents: [],
@@ -6387,8 +7000,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'自分のデッキを4枚引く。その後、自分のアーカイブにLIMITEDのサポートがあるなら、自分の手札4枚を好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のデッキを4枚引く。その後、自分のアーカイブにLIMITEDのサポートがあるなら、自分の手札4枚を好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2815,
 			officialName: 'スイカバブル',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-098_C.png',
@@ -6400,6 +7017,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-099',
 			isReprint: false,
+			isErrata: false,
 			name: 'スピード違反',
 			nameEn: 'Speeding',
 			talents: [],
@@ -6409,8 +7027,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈大空スバル〉で、自分のステージのエールの枚数が相手より少ない時にしか使えない。\n\n\n\n自分のアーカイブのエール2枚を、自分のホロメン1人に送る。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈大空スバル〉で、自分のステージのエールの枚数が相手より少ない時にしか使えない。\n\n\n\n自分のアーカイブのエール2枚を、自分のホロメン1人に送る。'
+				}
+			],
 			officialId: 2816,
 			officialName: 'スピード違反',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-099_C.png',
@@ -6422,6 +7044,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-102',
 			isReprint: false,
+			isErrata: false,
 			name: 'ばんちょーダンス',
 			nameEn: 'Banchou Dance',
 			talents: [],
@@ -6431,8 +7054,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈轟はじめ〉でなければ使えない。\n\n\n\n自分のデッキの上から2枚をホロパワーにする。その後、自分のホロパワーを見る。その中から1～2枚を手札に加える。そしてホロパワーをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈轟はじめ〉でなければ使えない。\n\n\n\n自分のデッキの上から2枚をホロパワーにする。その後、自分のホロパワーを見る。その中から1～2枚を手札に加える。そしてホロパワーをシャッフルする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2819,
 			officialName: 'ばんちょーダンス',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-102_C.png',
@@ -6444,6 +7071,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-103',
 			isReprint: false,
+			isErrata: false,
 			name: '変な動き',
 			nameEn: 'Weird Movement',
 			talents: [],
@@ -6453,8 +7081,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このカードは、自分の推しホロメンが〈白銀ノエル〉でなければ使えない。\n\n\n\n自分のアーカイブの[〈白銀ノエル〉と〈牛丼〉]1枚ずつを手札に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈白銀ノエル〉でなければ使えない。\n\n\n\n自分のアーカイブの[〈白銀ノエル〉と〈牛丼〉]1枚ずつを手札に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2820,
 			officialName: '変な動き',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-103_C.png',
@@ -6466,6 +7098,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-104',
 			isReprint: false,
+			isErrata: false,
 			name: 'ホロライブ体力王決定戦',
 			nameEn: 'Hololive Stamina King Championship',
 			talents: [],
@@ -6475,8 +7108,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'このターンの間、自分のステージの残りHPが最も高いホロメン全員のアーツ+30。\n\n\n\nLIMITED:ターンに1枚しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このターンの間、自分のステージの残りHPが最も高いホロメン全員のアーツ+30。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 2821,
 			officialName: 'ホロライブ体力王決定戦',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-104_C.png',
@@ -6488,6 +7125,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-106',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラが作ったホロシールド',
 			nameEn: 'Holo Shield Made by Kaela',
 			talents: ['kaela'],
@@ -6498,8 +7136,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ["#カエラ'sアームズ"],
-			abilityText:
-				'このツールが付いている[Buzzか2nd]の〈カエラ・コヴァルスキア〉のHP+40。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている[Buzzか2nd]の〈カエラ・コヴァルスキア〉のHP+40。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2823,
 			officialName: 'カエラが作ったホロシールド',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-106_C.png',
@@ -6511,6 +7153,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-108',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワのブレイクマイク',
 			nameEn: "Tokoyami Towa's Break Mic",
 			talents: ['towa'],
@@ -6520,8 +7163,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			abilityText:
-				'このツールが付いている〈常闇トワ〉のアーツ+20。\n\n\n\n◆2nd〈常闇トワ〉に付いていたら能力追加\n\nこのホロメンに付いている青エールすべては、紫エールとしても扱う。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている〈常闇トワ〉のアーツ+20。\n\n\n\n◆2nd〈常闇トワ〉に付いていたら能力追加\n\nこのホロメンに付いている青エールすべては、紫エールとしても扱う。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 2825,
 			officialName: '常闇トワのブレイクマイク',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-108_C.png',
@@ -6533,6 +7180,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP09-111',
 			isReprint: false,
+			isErrata: false,
 			name: 'Pemaloe',
 			nameEn: 'Pemaloe',
 			talents: ['kaela'],
@@ -6542,8 +7190,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'fan',
 			isLimited: false,
-			abilityText:
-				'相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンのエール1枚を自分の他のホロメンに付け替える。\n\n\n\nこのファンは、自分の〈カエラ・コヴァルスキア〉だけに付けられ、1人につき何枚でも付けられる。',
+			effects: [
+				{
+					type: 'ability',
+					text: '相手のターンで、このファンが付いているホロメンがダウンした時、このファンが付いているホロメンのエール1枚を自分の他のホロメンに付け替える。\n\n\n\nこのファンは、自分の〈カエラ・コヴァルスキア〉だけに付けられ、1人につき何枚でも付けられる。'
+				}
+			],
 			officialId: 2828,
 			officialName: 'Pemaloe',
 			officialImage: '/wp-content/images/cardlist/hBP09/hBP09-111_C.png',
@@ -6555,6 +7207,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD05-002',
 			isReprint: true,
+			isErrata: false,
 			name: '轟はじめ(パラレル/hBP09)',
 			nameEn: 'Todoki Hajime (Parallel/hBP09)',
 			talents: ['hajime'],
@@ -6568,8 +7221,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ぶんぶんぶーん！　30' }],
-			extra: 'このホロメンはデッキに何枚でも入れられる',
+			effects: [
+				{ type: 'arts_1', text: 'ぶんぶんぶーん！　30' },
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			],
 			officialId: 2839,
 			officialName: '轟はじめ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hSD05-002_C_02.png'
@@ -6580,6 +7235,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD10-007',
 			isReprint: true,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ(パラレル/hBP09)',
 			nameEn: 'Kikirara Vivi (Parallel/hBP09)',
 			talents: ['vivi'],
@@ -6593,8 +7249,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ん〜〜〜〜〜ッヴィヴィ〜！　20' }],
-			extra: 'このホロメンはデッキに何枚でも入れられる',
+			effects: [
+				{ type: 'arts_1', text: 'ん〜〜〜〜〜ッヴィヴィ〜！　20' },
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			],
 			officialId: 2840,
 			officialName: '綺々羅々ヴィヴィ',
 			officialImage: '/wp-content/images/cardlist/hBP09/hSD10-007_C_02.png'
@@ -6605,6 +7263,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY01-015',
 			isReprint: false,
+			isErrata: false,
 			name: '白エール(ベスティア・ゼータ)',
 			nameEn: 'White Cheer (Vestia Zeta)',
 			talents: ['zeta'],
@@ -6613,7 +7272,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY01-015_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp09',
@@ -6621,6 +7281,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY02-013',
 			isReprint: false,
+			isErrata: false,
 			name: '緑エール(大神ミオ)',
 			nameEn: 'Green Cheer (Ookami Mio)',
 			talents: ['mio'],
@@ -6629,7 +7290,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY02-013_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp09',
@@ -6637,6 +7299,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY03-017',
 			isReprint: false,
+			isErrata: false,
 			name: '赤エール(カエラ・コヴァルスキア)',
 			nameEn: 'Red Cheer (Kaela Kovalskia)',
 			talents: ['kaela'],
@@ -6645,7 +7308,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY03-017_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp09',
@@ -6653,6 +7317,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY04-014',
 			isReprint: false,
+			isErrata: false,
 			name: '青エール(オーロ・クロニー)',
 			nameEn: 'Blue Cheer (Ouro Kronii)',
 			talents: ['kronii'],
@@ -6661,7 +7326,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY04-014_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp09',
@@ -6669,6 +7335,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY05-012',
 			isReprint: false,
+			isErrata: false,
 			name: '紫エール(ネリッサ・レイヴンクロフト)',
 			nameEn: 'Purple Cheer (Nerissa Ravencroft)',
 			talents: ['nerissa'],
@@ -6677,7 +7344,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY05-012_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp09',
@@ -6685,6 +7353,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY06-012',
 			isReprint: false,
+			isErrata: false,
 			name: '黄エール(雪花ラミィ)',
 			nameEn: 'Yellow Cheer (Yukihana Lamy)',
 			talents: ['lamy'],
@@ -6693,7 +7362,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY06-012_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		}
 	]
 };

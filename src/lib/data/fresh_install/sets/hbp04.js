@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP04-001',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより(パラレル/サイン)',
 			nameEn: 'Hakui Koyori (Parallel/Signed)',
 			talents: ['koyori'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Koyori Experimenting',
-				text: '[holo Power：-2]Koyori Experimenting[1/Turn]During this turn, 1 of your 〈Hakui Koyori〉 that has a support card with #KOYO LABO attached gets Arts+30.'
-			},
-			spOshiSkill: {
-				name: 'Assistants, mmmwah!',
-				text: "[holo Power：-2]Assistants, mmmwah![1/Game]Usable if your 〈Hakui Koyori〉 with 〈Koyori's Assistants〉 attached would take damage from the opponent during the opponent's turn:1 of those holomem takes -100 damage."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Koyori Experimenting[1/Turn]During this turn, 1 of your 〈Hakui Koyori〉 that has a support card with #KOYO LABO attached gets Arts+30.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-2]Assistants, mmmwah![1/Game]Usable if your 〈Hakui Koyori〉 with 〈Koyori's Assistants〉 attached would take damage from the opponent during the opponent's turn:1 of those holomem takes -100 damage."
+				}
+			],
 			officialId: 864,
 			officialName: 'Hakui Koyori',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-001_OSR.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP04-004',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル/サイン)',
 			nameEn: 'Yukihana Lamy (Parallel/Signed)',
 			talents: ['lamy'],
@@ -56,14 +60,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'I Love You',
-				text: "[holo Power：-1]I Love You[1/Turn]Usable when your holomem is downed during the opponent's turn:Return 1 fan attached to that holomem to hand."
-			},
-			spOshiSkill: {
-				name: 'Vroom, Bari Bari Bari Bari',
-				text: "[holo Power：-3]Vroom, Bari Bari Bari Bari[1/Game]Choose 1 of your 〈Yukihana Lamy〉. During this turn, the chosen holomem deals +100 special damage to 1 of your opponent's holomem, and if the chosen holomem downed an opponent's holomem, draw 2 cards."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-1]I Love You[1/Turn]Usable when your holomem is downed during the opponent's turn:Return 1 fan attached to that holomem to hand."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-3]Vroom, Bari Bari Bari Bari[1/Game]Choose 1 of your 〈Yukihana Lamy〉. During this turn, the chosen holomem deals +100 special damage to 1 of your opponent's holomem, and if the chosen holomem downed an opponent's holomem, draw 2 cards."
+				}
+			],
 			officialId: 867,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-004_OSR.png',
@@ -75,6 +81,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP04-005',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル/サイン)',
 			nameEn: 'La+ Darknesss (Parallel/Signed)',
 			talents: ['laplus'],
@@ -85,14 +92,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: "Leader's Work",
-				text: "[holo Power：-2]Leader's Work[1/Turn]During this turn, if you would roll a die 3 times for 1 ability of your holomem, regard all numbers on the faces of that die as 5."
-			},
-			spOshiSkill: {
-				name: 'We Are Secret Society holoX!',
-				text: "[holo Power：-3]We Are Secret Society holoX![1/Game]Choose 1 of your holomem with #holoX. During this turn, the chosen holomem's Arts may be used without cheer requirements."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]Leader's Work[1/Turn]During this turn, if you would roll a die 3 times for 1 ability of your holomem, regard all numbers on the faces of that die as 5."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-3]We Are Secret Society holoX![1/Game]Choose 1 of your holomem with #holoX. During this turn, the chosen holomem's Arts may be used without cheer requirements."
+				}
+			],
 			officialId: 868,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-005_OSR.png',
@@ -104,6 +113,7 @@ export const cards = {
 			rarity: 'SEC',
 			number: 'hBP04-006',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル/サイン)',
 			nameEn: 'Oozora Subaru (Parallel/Signed)',
 			talents: ['subaru'],
@@ -114,14 +124,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Mental! Physical! Passion!',
-				text: "[holo Power：-2]Mental! Physical! Passion![1/Turn]Usable if your 〈Oozora Subaru〉 would take damage from the opponent during the opponent's turn:All of your 〈Oozora Subaru〉 take -30 damage."
-			},
-			spOshiSkill: {
-				name: 'Comedic Reactions',
-				text: '[holo Power：-2]Comedic Reactions[1/Game]Usable if your life is 3 or less:During this turn, your center holomem 〈Oozora Subaru〉 gets Arts+100.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]Mental! Physical! Passion![1/Turn]Usable if your 〈Oozora Subaru〉 would take damage from the opponent during the opponent's turn:All of your 〈Oozora Subaru〉 take -30 damage."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-2]Comedic Reactions[1/Game]Usable if your life is 3 or less:During this turn, your center holomem 〈Oozora Subaru〉 gets Arts+100.'
+				}
+			],
 			officialId: 869,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-006_OSR.png',
@@ -133,6 +145,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP04-001',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより(パラレル)',
 			nameEn: 'Hakui Koyori (Parallel)',
 			talents: ['koyori'],
@@ -143,14 +156,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Koyori Experimenting',
-				text: '[holo Power：-2]Koyori Experimenting[1/Turn]During this turn, 1 of your 〈Hakui Koyori〉 that has a support card with #KOYO LABO attached gets Arts+30.'
-			},
-			spOshiSkill: {
-				name: 'Assistants, mmmwah!',
-				text: "[holo Power：-2]Assistants, mmmwah![1/Game]Usable if your 〈Hakui Koyori〉 with 〈Koyori's Assistants〉 attached would take damage from the opponent during the opponent's turn:1 of those holomem takes -100 damage."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Koyori Experimenting[1/Turn]During this turn, 1 of your 〈Hakui Koyori〉 that has a support card with #KOYO LABO attached gets Arts+30.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-2]Assistants, mmmwah![1/Game]Usable if your 〈Hakui Koyori〉 with 〈Koyori's Assistants〉 attached would take damage from the opponent during the opponent's turn:1 of those holomem takes -100 damage."
+				}
+			],
 			officialId: 864,
 			officialName: 'Hakui Koyori',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-001_OSR.png',
@@ -162,6 +177,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP04-002',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -172,14 +188,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 6,
-			oshiSkill: {
-				name: "ReGLOSS's Elegant Girl",
-				text: "[holo Power：-2]ReGLOSS's Elegant Girl[1/Turn]Send 1 cheer from your archive to your holomem with #ReGLOSS."
-			},
-			spOshiSkill: {
-				name: 'With the Extra Time, Round and Round',
-				text: '[holo Power：-2]With the Extra Time, Round and Round[1/Game]Return 1~4 events with #Mushroom from your archive to hand. Then, draw 1 card for every 2 cards returned to hand.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]ReGLOSS's Elegant Girl[1/Turn]Send 1 cheer from your archive to your holomem with #ReGLOSS."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-2]With the Extra Time, Round and Round[1/Game]Return 1~4 events with #Mushroom from your archive to hand. Then, draw 1 card for every 2 cards returned to hand.'
+				}
+			],
 			officialId: 865,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-002_OSR.png',
@@ -191,6 +209,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP04-003',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -201,14 +220,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Reach the Top!',
-				text: "[holo Power：-3]Reach the Top![1/Turn]If your center holomem has #ReGLOSS, deal 50 special damage to your opponent's collab holomem."
-			},
-			spOshiSkill: {
-				name: 'Cute! Positive! Genius!',
-				text: "[holo Power：-1]Cute! Positive! Genius![1/Game]Usable when your 〈Ichijou Ririka〉 is downed during the opponent's turn:Reveal 1 [〈Ichijou Ririka〉 and/or 〈Struggle Meal〉] each from your deck, and add them to hand. Then, shuffle the deck."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-3]Reach the Top![1/Turn]If your center holomem has #ReGLOSS, deal 50 special damage to your opponent's collab holomem."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-1]Cute! Positive! Genius![1/Game]Usable when your 〈Ichijou Ririka〉 is downed during the opponent's turn:Reveal 1 [〈Ichijou Ririka〉 and/or 〈Struggle Meal〉] each from your deck, and add them to hand. Then, shuffle the deck."
+				}
+			],
 			officialId: 866,
 			officialName: 'Ichijou Ririka',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-003_OSR.png',
@@ -220,6 +241,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP04-004',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -230,14 +252,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'I Love You',
-				text: "[holo Power：-1]I Love You[1/Turn]Usable when your holomem is downed during the opponent's turn:Return 1 fan attached to that holomem to hand."
-			},
-			spOshiSkill: {
-				name: 'Vroom, Bari Bari Bari Bari',
-				text: "[holo Power：-3]Vroom, Bari Bari Bari Bari[1/Game]Choose 1 of your 〈Yukihana Lamy〉. During this turn, the chosen holomem deals +100 special damage to 1 of your opponent's holomem, and if the chosen holomem downed an opponent's holomem, draw 2 cards."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-1]I Love You[1/Turn]Usable when your holomem is downed during the opponent's turn:Return 1 fan attached to that holomem to hand."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-3]Vroom, Bari Bari Bari Bari[1/Game]Choose 1 of your 〈Yukihana Lamy〉. During this turn, the chosen holomem deals +100 special damage to 1 of your opponent's holomem, and if the chosen holomem downed an opponent's holomem, draw 2 cards."
+				}
+			],
 			officialId: 867,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-004_OSR.png',
@@ -249,6 +273,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP04-005',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル)',
 			nameEn: 'La+ Darknesss (Parallel)',
 			talents: ['laplus'],
@@ -259,14 +284,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: "Leader's Work",
-				text: "[holo Power：-2]Leader's Work[1/Turn]During this turn, if you would roll a die 3 times for 1 ability of your holomem, regard all numbers on the faces of that die as 5."
-			},
-			spOshiSkill: {
-				name: 'We Are Secret Society holoX!',
-				text: "[holo Power：-3]We Are Secret Society holoX![1/Game]Choose 1 of your holomem with #holoX. During this turn, the chosen holomem's Arts may be used without cheer requirements."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]Leader's Work[1/Turn]During this turn, if you would roll a die 3 times for 1 ability of your holomem, regard all numbers on the faces of that die as 5."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-3]We Are Secret Society holoX![1/Game]Choose 1 of your holomem with #holoX. During this turn, the chosen holomem's Arts may be used without cheer requirements."
+				}
+			],
 			officialId: 868,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-005_OSR.png',
@@ -278,6 +305,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP04-006',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -288,14 +316,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Mental! Physical! Passion!',
-				text: "[holo Power：-2]Mental! Physical! Passion![1/Turn]Usable if your 〈Oozora Subaru〉 would take damage from the opponent during the opponent's turn:All of your 〈Oozora Subaru〉 take -30 damage."
-			},
-			spOshiSkill: {
-				name: 'Comedic Reactions',
-				text: '[holo Power：-2]Comedic Reactions[1/Game]Usable if your life is 3 or less:During this turn, your center holomem 〈Oozora Subaru〉 gets Arts+100.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]Mental! Physical! Passion![1/Turn]Usable if your 〈Oozora Subaru〉 would take damage from the opponent during the opponent's turn:All of your 〈Oozora Subaru〉 take -30 damage."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-2]Comedic Reactions[1/Game]Usable if your life is 3 or less:During this turn, your center holomem 〈Oozora Subaru〉 gets Arts+100.'
+				}
+			],
 			officialId: 869,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-006_OSR.png',
@@ -307,6 +337,7 @@ export const cards = {
 			rarity: 'OUR',
 			number: 'hBP04-007',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ(パラレル)',
 			nameEn: 'Anya Melfissa (Parallel)',
 			talents: ['anya'],
@@ -317,14 +348,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Mystical Ritual',
-				text: '[holo Power：-2]Mystical Ritual[1/Turn]Reveal 1 〈Ancient Weapon〉 from your deck, and attach it to your holomem. Then, shuffle the deck.'
-			},
-			spOshiSkill: {
-				name: 'Those Who Think about Life Win',
-				text: '[holo Power：-2]Those Who Think about Life Win[1/Game]Send 1 cheer each from your archive to all of your holomem with 〈Ancient Weapon〉 attached.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Mystical Ritual[1/Turn]Reveal 1 〈Ancient Weapon〉 from your deck, and attach it to your holomem. Then, shuffle the deck.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-2]Those Who Think about Life Win[1/Game]Send 1 cheer each from your archive to all of your holomem with 〈Ancient Weapon〉 attached.'
+				}
+			],
 			officialId: 870,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-007_OSR.png',
@@ -336,6 +369,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-013',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより(パラレル)',
 			nameEn: 'Hakui Koyori (Parallel)',
 			talents: ['koyori'],
@@ -349,8 +383,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Koyori's Awakening　160\nIf a support card with #KOYO LABO is attached to this holomem, reveal 1 support card with #KOYO LABO from your deck, and add it to hand. Then, shuffle the deck."
 				}
 			],
@@ -365,6 +400,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-025',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -378,8 +414,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Looks Like the Next Act Is Ready　140+\nIf your Oshi holomem is 〈Juufuutei Raden〉, you may reattach 2 cheers from this holomem each to 2 of your back holomem:This Arts gets +30.'
 				}
 			],
@@ -394,6 +431,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-037',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -407,8 +445,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Oh? Wanna Fight?　80\nDeal 50 special damage to your opponent's center holomem. If you used 〈Struggle Meal〉 this turn, deal 30 special damage to your opponent's center holomem or collab holomem."
 				}
 			],
@@ -423,6 +462,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-042',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -436,13 +476,17 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'holoh3ro　30\nIf your stage has other holomem with #ID Gen 3, draw 1 card.' },
+			effects: [
 				{
+					type: 'arts_1',
+					text: 'holoh3ro　30\nIf your stage has other holomem with #ID Gen 3, draw 1 card.'
+				},
+				{
+					type: 'arts_2',
 					text: "Certified Masterpiece　90\nIf you have a holomem that has a tool with #Kaela's Arms attached, deal 30 special damage to your opponent's collab holomem."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 905,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-042_RR.png',
@@ -454,6 +498,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-048',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -467,8 +512,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "May Today Be a Blessed Day　130\nYou may archive 1 cheer from this holomem:Deal 30 special damage to 1 of your opponent's center holomem or back holomem."
 				}
 			],
@@ -483,6 +529,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-053',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ(パラレル)',
 			nameEn: 'Shiori Novella (Parallel)',
 			talents: ['novella'],
@@ -496,12 +543,13 @@ export const cards = {
 			hp: 230,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Bookmark of a Memory　70\nYou may reveal the top card of your holo Power:If the revealed card is a holomem with #EN, deal 20 special damage to 1 of your opponent's holomem. Then, return the revealed card to the bottom of the holo Power face down."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 916,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-053_RR.png',
@@ -513,6 +561,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-059',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル)',
 			nameEn: 'La+ Darknesss (Parallel)',
 			talents: ['laplus'],
@@ -526,8 +575,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Legend of My Supremacy　120\nDeal 10 special damage to your opponent's center holomem for each time a die was rolled by your abilities this turn."
 				}
 			],
@@ -542,6 +592,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-066',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー(パラレル)',
 			nameEn: 'Koseki Bijou (Parallel)',
 			talents: ['bijou'],
@@ -555,8 +606,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "I Hope You'll Feel My Radiance!　80+\nThis Arts gets +10 for each cheer in your opponent's archive."
 				}
 			],
@@ -571,6 +623,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-072',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -584,8 +637,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Sunshine Girl　100+\nThis Arts gets +10 for each cheer on both players' stage. However, only up to 8 cheers are counted."
 				}
 			],
@@ -600,6 +654,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-078',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ(パラレル)',
 			nameEn: 'Anya Melfissa (Parallel)',
 			talents: ['anya'],
@@ -613,7 +668,7 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Dungeon Adventure　160' }],
+			effects: [{ type: 'arts_1', text: 'Dungeon Adventure　160' }],
 			officialId: 941,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-078_RR.png',
@@ -625,6 +680,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-082',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -638,8 +694,11 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: "Found a Favorite　60+\nThis Arts gets +20 for each of this holomem's cheers." }
+			effects: [
+				{
+					type: 'arts_1',
+					text: "Found a Favorite　60+\nThis Arts gets +20 for each of this holomem's cheers."
+				}
 			],
 			officialId: 945,
 			officialName: 'Natsuiro Matsuri',
@@ -652,6 +711,7 @@ export const cards = {
 			rarity: 'UR',
 			number: 'hBP04-086',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね(パラレル)',
 			nameEn: 'Momosuzu Nene (Parallel)',
 			talents: ['nene'],
@@ -665,9 +725,10 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Lots of Husbands　50' },
+			effects: [
+				{ type: 'arts_1', text: 'Lots of Husbands　50' },
 				{
+					type: 'arts_2',
 					text: 'Dazzling Power　50+\nThis Arts gets +20 for each cheer in your archive. However, only up to 5 cheers are counted.'
 				}
 			],
@@ -682,6 +743,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP02-084',
 			isReprint: false,
+			isErrata: false,
 			name: 'みっころね24(パラレル/hBP04)',
 			nameEn: 'Mikkorone 24 (Parallel/hBP04)',
 			talents: ['korone'],
@@ -691,8 +753,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'Draw 2 cards, and roll a die once:If it is 3, 5 or 6, reveal 1 Debut holomem from your deck, and add it to hand. Then, shuffle the deck. If it is 2 or 4, draw 1 card.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 2 cards, and roll a die once:If it is 3, 5 or 6, reveal 1 Debut holomem from your deck, and add it to hand. Then, shuffle the deck. If it is 2 or 4, draw 1 card.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 384,
 			officialName: 'Mikkorone 24',
 			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-084_U.png',
@@ -704,6 +770,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-012',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより(パラレル)',
 			nameEn: 'Hakui Koyori (Parallel)',
 			talents: ['koyori'],
@@ -717,8 +784,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Koyo and Her Assistants Will Always Be Together!　30\nIf 〈Koyori's Assistants〉 is attached to this holomem, draw 1 card."
 				}
 			],
@@ -733,6 +801,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-013',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより(パラレル)',
 			nameEn: 'Hakui Koyori (Parallel)',
 			talents: ['koyori'],
@@ -746,8 +815,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Koyori's Awakening　160\nIf a support card with #KOYO LABO is attached to this holomem, reveal 1 support card with #KOYO LABO from your deck, and add it to hand. Then, shuffle the deck."
 				}
 			],
@@ -762,6 +832,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-014',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ(パラレル)',
 			nameEn: 'Shirakami Fubuki (Parallel)',
 			talents: ['fubuki'],
@@ -775,8 +846,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'My Precious One　100+\nIf your stage has a holomem with #GAMERS other than 〈Shirakami Fubuki〉, this Arts gets +50.'
 				}
 			],
@@ -791,6 +863,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-015',
 			isReprint: false,
+			isErrata: false,
 			name: 'IRyS(パラレル)',
 			nameEn: 'IRyS (Parallel)',
 			talents: ['irys'],
@@ -804,12 +877,13 @@ export const cards = {
 			hp: 230,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'The Race Queen　30+\nThis Arts gets +10 for each holomem with #Promise on your stage. However, only up to 4 holomem are counted.'
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 878,
 			officialName: 'IRyS',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-015_R.png',
@@ -821,6 +895,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-019',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ(パラレル)',
 			nameEn: 'Raora Panthera (Parallel)',
 			talents: ['raora'],
@@ -834,8 +909,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Art Streamer　70+\n[Collab Position Only]If your center holomem has #Painting, this Arts gets +80.'
 				}
 			],
@@ -850,6 +926,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-024',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -863,8 +940,9 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Reminiscing Applause　30\nYou may send 1 cheer from your archive to this holomem.'
 				}
 			],
@@ -879,6 +957,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-025',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -892,8 +971,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Looks Like the Next Act Is Ready　140+\nIf your Oshi holomem is 〈Juufuutei Raden〉, you may reattach 2 cheers from this holomem each to 2 of your back holomem:This Arts gets +30.'
 				}
 			],
@@ -908,6 +988,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-026',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ(パラレル)',
 			nameEn: 'Ookami Mio (Parallel)',
 			talents: ['mio'],
@@ -921,8 +1002,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Wait, I Belong to Fubuki?　100+\nIf your stage has a holomem with #GAMERS other than 〈Ookami Mio〉, this Arts gets +50.'
 				}
 			],
@@ -937,6 +1019,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-027',
 			isReprint: false,
+			isErrata: false,
 			name: 'パヴォリア・レイネ(パラレル)',
 			nameEn: 'Pavolia Reine (Parallel)',
 			talents: ['reine'],
@@ -950,7 +1033,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Terima Kasih　30' }],
+			effects: [{ type: 'arts_1', text: 'Terima Kasih　30' }],
 			officialId: 890,
 			officialName: 'Pavolia Reine',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-027_R.png',
@@ -962,6 +1045,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-031',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン(パラレル)',
 			nameEn: 'Cecilia Immergreen (Parallel)',
 			talents: ['cecilia'],
@@ -975,8 +1059,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Multilingual　80\nChoose 1 of your back holomem with #Language. Reveal 1 cheer from your cheer deck with the same color as the chosen holomem, and send it to the chosen holomem. Then, shuffle the cheer deck.'
 				}
 			],
@@ -991,6 +1076,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-036',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1004,8 +1090,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Heehee　30\nIf the target of this Arts is your opponent's collab holomem, draw 1 card."
 				}
 			],
@@ -1020,6 +1107,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-037',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1033,8 +1121,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Oh? Wanna Fight?　80\nDeal 50 special damage to your opponent's center holomem. If you used 〈Struggle Meal〉 this turn, deal 30 special damage to your opponent's center holomem or collab holomem."
 				}
 			],
@@ -1049,6 +1138,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-038',
 			isReprint: false,
+			isErrata: false,
 			name: '宝鐘マリン(パラレル)',
 			nameEn: 'Houshou Marine (Parallel)',
 			talents: ['marine'],
@@ -1062,8 +1152,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Perv♥♥　50+\nThis Arts gets +20 for each holomem that is stacked to this holomem.'
 				}
 			],
@@ -1078,6 +1169,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-042',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -1091,13 +1183,17 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'holoh3ro　30\nIf your stage has other holomem with #ID Gen 3, draw 1 card.' },
+			effects: [
 				{
+					type: 'arts_1',
+					text: 'holoh3ro　30\nIf your stage has other holomem with #ID Gen 3, draw 1 card.'
+				},
+				{
+					type: 'arts_2',
 					text: "Certified Masterpiece　90\nIf you have a holomem that has a tool with #Kaela's Arms attached, deal 30 special damage to your opponent's collab holomem."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 905,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-042_RR.png',
@@ -1109,6 +1205,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-047',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -1122,7 +1219,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Bouquet of Shimmering Snow　50' }],
+			effects: [{ type: 'arts_1', text: 'Bouquet of Shimmering Snow　50' }],
 			officialId: 910,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-047_R.png',
@@ -1134,6 +1231,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-048',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -1147,8 +1245,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "May Today Be a Blessed Day　130\nYou may archive 1 cheer from this holomem:Deal 30 special damage to 1 of your opponent's center holomem or back holomem."
 				}
 			],
@@ -1163,6 +1262,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-049',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ(パラレル)',
 			nameEn: 'Moona Hoshinova (Parallel)',
 			talents: ['moona'],
@@ -1176,9 +1276,10 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Stage of Moon and Stars　50' },
+			effects: [
+				{ type: 'arts_1', text: 'Stage of Moon and Stars　50' },
 				{
+					type: 'arts_2',
 					text: "Shining Moon　80+\nDeal 20 special damage to 1 of your opponent's back holomem. If your stage has a holomem with different color as this holomem, this Arts gets +50."
 				}
 			],
@@ -1193,6 +1294,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-053',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ(パラレル)',
 			nameEn: 'Shiori Novella (Parallel)',
 			talents: ['novella'],
@@ -1206,12 +1308,13 @@ export const cards = {
 			hp: 230,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Bookmark of a Memory　70\nYou may reveal the top card of your holo Power:If the revealed card is a holomem with #EN, deal 20 special damage to 1 of your opponent's holomem. Then, return the revealed card to the bottom of the holo Power face down."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 916,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-053_RR.png',
@@ -1223,6 +1326,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-058',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル)',
 			nameEn: 'La+ Darknesss (Parallel)',
 			talents: ['laplus'],
@@ -1235,7 +1339,7 @@ export const cards = {
 			tags: ['#JP', '#holoX', '#Shooter'],
 			hp: 140,
 			bloomLevel: '1st',
-			arts: [{ text: 'You Dare Challenge Me?　30' }],
+			effects: [{ type: 'arts_1', text: 'You Dare Challenge Me?　30' }],
 			officialId: 921,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-058_R.png',
@@ -1247,6 +1351,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-059',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル)',
 			nameEn: 'La+ Darknesss (Parallel)',
 			talents: ['laplus'],
@@ -1260,8 +1365,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Legend of My Supremacy　120\nDeal 10 special damage to your opponent's center holomem for each time a die was rolled by your abilities this turn."
 				}
 			],
@@ -1276,6 +1382,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-060',
 			isReprint: false,
+			isErrata: false,
 			name: '紫咲シオン(パラレル)',
 			nameEn: 'Murasaki Shion (Parallel)',
 			talents: ['shion'],
@@ -1289,12 +1396,13 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Game Streaming　40\nDeal 10 special damage to your opponent's center holomem and collab holomem for each of your opponent's center holomem's cheers."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 923,
 			officialName: 'Murasaki Shion',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-060_R.png',
@@ -1306,6 +1414,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-061',
 			isReprint: false,
+			isErrata: false,
 			name: 'クレイジー・オリー(パラレル)',
 			nameEn: 'Kureiji Ollie (Parallel)',
 			talents: ['ollie'],
@@ -1319,8 +1428,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'HOLORO Soul　80+\nThis Arts gets +20 for each 2nd holomem with #ID Gen 2 on your stage other than this holomem.'
 				}
 			],
@@ -1335,6 +1445,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-062',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ(パラレル)',
 			nameEn: 'Mori Calliope (Parallel)',
 			talents: ['calliope'],
@@ -1348,12 +1459,13 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'One Final Drink　50\nLook at the top 2 cards of your deck. Archive 1 card from among them. Then, return the rest to the top of the deck.'
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 925,
 			officialName: 'Mori Calliope',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-062_R.png',
@@ -1365,6 +1477,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-066',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー(パラレル)',
 			nameEn: 'Koseki Bijou (Parallel)',
 			talents: ['bijou'],
@@ -1378,8 +1491,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "I Hope You'll Feel My Radiance!　80+\nThis Arts gets +10 for each cheer in your opponent's archive."
 				}
 			],
@@ -1394,6 +1508,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-071',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -1407,9 +1522,12 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Shuba!　20\nSend the top card of your cheer deck to this holomem.' },
-				{ text: 'Our Strongest, Happiest Days　90' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'Shuba!　20\nSend the top card of your cheer deck to this holomem.'
+				},
+				{ type: 'arts_2', text: 'Our Strongest, Happiest Days　90' }
 			],
 			officialId: 934,
 			officialName: 'Oozora Subaru',
@@ -1422,6 +1540,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-072',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -1435,8 +1554,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Sunshine Girl　100+\nThis Arts gets +10 for each cheer on both players' stage. However, only up to 8 cheers are counted."
 				}
 			],
@@ -1451,6 +1571,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-077',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ(パラレル)',
 			nameEn: 'Anya Melfissa (Parallel)',
 			talents: ['anya'],
@@ -1464,7 +1585,7 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Yellow Rose　50' }],
+			effects: [{ type: 'arts_1', text: 'Yellow Rose　50' }],
 			officialId: 940,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-077_R.png',
@@ -1476,6 +1597,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-078',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ(パラレル)',
 			nameEn: 'Anya Melfissa (Parallel)',
 			talents: ['anya'],
@@ -1489,7 +1611,7 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Dungeon Adventure　160' }],
+			effects: [{ type: 'arts_1', text: 'Dungeon Adventure　160' }],
 			officialId: 941,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-078_RR.png',
@@ -1501,6 +1623,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-082',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -1514,8 +1637,11 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: "Found a Favorite　60+\nThis Arts gets +20 for each of this holomem's cheers." }
+			effects: [
+				{
+					type: 'arts_1',
+					text: "Found a Favorite　60+\nThis Arts gets +20 for each of this holomem's cheers."
+				}
 			],
 			officialId: 945,
 			officialName: 'Natsuiro Matsuri',
@@ -1528,6 +1654,7 @@ export const cards = {
 			rarity: 'SR',
 			number: 'hBP04-086',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね(パラレル)',
 			nameEn: 'Momosuzu Nene (Parallel)',
 			talents: ['nene'],
@@ -1541,9 +1668,10 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Lots of Husbands　50' },
+			effects: [
+				{ type: 'arts_1', text: 'Lots of Husbands　50' },
 				{
+					type: 'arts_2',
 					text: 'Dazzling Power　50+\nThis Arts gets +20 for each cheer in your archive. However, only up to 5 cheers are counted.'
 				}
 			],
@@ -1558,6 +1686,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-009',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより(パラレル)',
 			nameEn: 'Hakui Koyori (Parallel)',
 			talents: ['koyori'],
@@ -1571,8 +1700,9 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Oh, You Poor Souls Lost within an Eternal Cycle　20\nLook at the top 3 cards of your deck. Reveal 1 [Debut holomem with #holoX or support card with #KOYO LABO] from among them, and add it to hand. Then, return the remaining cards to the bottom of the deck in any order.'
 				}
 			],
@@ -1587,6 +1717,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-010',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより(パラレル)',
 			nameEn: 'Hakui Koyori (Parallel)',
 			talents: ['koyori'],
@@ -1600,9 +1731,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Assistants~ Are You Tired?　40' },
-				{ text: 'Will You Let Koyo Sleep Beside You?　60' }
+			effects: [
+				{ type: 'arts_1', text: 'Assistants~ Are You Tired?　40' },
+				{ type: 'arts_2', text: 'Will You Let Koyo Sleep Beside You?　60' }
 			],
 			officialId: 873,
 			officialName: 'Hakui Koyori',
@@ -1615,6 +1746,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-011',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより(パラレル)',
 			nameEn: 'Hakui Koyori (Parallel)',
 			talents: ['koyori'],
@@ -1628,8 +1760,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Assistants, Pay Attention!　30\nYou may attach 1 〈Koyori's Assistants〉 from your archive to your other 〈Hakui Koyori〉."
 				}
 			],
@@ -1644,6 +1777,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-017',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ(パラレル)',
 			nameEn: 'Raora Panthera (Parallel)',
 			talents: ['raora'],
@@ -1657,7 +1791,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Pink Panther of Justice　40' }],
+			effects: [{ type: 'arts_1', text: 'Pink Panther of Justice　40' }],
 			officialId: 880,
 			officialName: 'Raora Panthera',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-017_C.png',
@@ -1669,6 +1803,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-018',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ(パラレル)',
 			nameEn: 'Raora Panthera (Parallel)',
 			talents: ['raora'],
@@ -1682,7 +1817,7 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Information Gathering Is My Specialty　50' }],
+			effects: [{ type: 'arts_1', text: 'Information Gathering Is My Specialty　50' }],
 			officialId: 881,
 			officialName: 'Raora Panthera',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-018_U.png',
@@ -1694,6 +1829,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-021',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -1707,7 +1843,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Raden Standby　30' }],
+			effects: [{ type: 'arts_1', text: 'Raden Standby　30' }],
 			officialId: 884,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-021_U.png',
@@ -1719,6 +1855,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-022',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -1732,7 +1869,10 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Knowledgeable Clapback　30' }, { text: 'Well, Something Like That　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'Knowledgeable Clapback　30' },
+				{ type: 'arts_2', text: 'Well, Something Like That　50' }
+			],
 			officialId: 885,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-022_C.png',
@@ -1744,6 +1884,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-023',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん(パラレル)',
 			nameEn: 'Juufuutei Raden (Parallel)',
 			talents: ['raden'],
@@ -1757,7 +1898,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Jokester　40' }],
+			effects: [{ type: 'arts_1', text: 'Jokester　40' }],
 			officialId: 886,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-023_U.png',
@@ -1769,6 +1910,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-029',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン(パラレル)',
 			nameEn: 'Cecilia Immergreen (Parallel)',
 			talents: ['cecilia'],
@@ -1782,7 +1924,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'An Ancient Automaton　60' }],
+			effects: [{ type: 'arts_1', text: 'An Ancient Automaton　60' }],
 			officialId: 892,
 			officialName: 'Cecilia Immergreen',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-029_C.png',
@@ -1794,6 +1936,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-030',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン(パラレル)',
 			nameEn: 'Cecilia Immergreen (Parallel)',
 			talents: ['cecilia'],
@@ -1807,7 +1950,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Would You Like to Listen?　50' }],
+			effects: [{ type: 'arts_1', text: 'Would You Like to Listen?　50' }],
 			officialId: 893,
 			officialName: 'Cecilia Immergreen',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-030_U.png',
@@ -1819,6 +1962,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-033',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1832,9 +1976,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Ririka Standby　20' },
+			effects: [
+				{ type: 'arts_1', text: 'Ririka Standby　20' },
 				{
+					type: 'arts_2',
 					text: "Limit Over　30\nIf you used 〈Struggle Meal〉 this turn, deal 20 special damage to your opponent's collab holomem."
 				}
 			],
@@ -1849,6 +1994,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-034',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1862,7 +2008,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: "Let's Dance　40" }, { text: 'Subscribe or Die!　60' }],
+			effects: [
+				{ type: 'arts_1', text: "Let's Dance　40" },
+				{ type: 'arts_2', text: 'Subscribe or Die!　60' }
+			],
 			officialId: 897,
 			officialName: 'Ichijou Ririka',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-034_C.png',
@@ -1874,6 +2023,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-035',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華(パラレル)',
 			nameEn: 'Ichijou Ririka (Parallel)',
 			talents: ['ririka'],
@@ -1887,8 +2037,9 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Entrepreneur Punch　50\nDeal 20 special damage to your opponent's collab holomem."
 				}
 			],
@@ -1903,6 +2054,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-040',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -1916,7 +2068,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'When Life is Hard　30' }, { text: 'DAHLAH　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'When Life is Hard　30' },
+				{ type: 'arts_2', text: 'DAHLAH　50' }
+			],
 			officialId: 903,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-040_C.png',
@@ -1928,6 +2083,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-041',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア(パラレル)',
 			nameEn: 'Kaela Kovalskia (Parallel)',
 			talents: ['kaela'],
@@ -1941,7 +2097,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Silent Laugh　20' }],
+			effects: [{ type: 'arts_1', text: 'Silent Laugh　20' }],
 			officialId: 904,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-041_U.png',
@@ -1953,6 +2109,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-044',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -1966,7 +2123,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Ugh…　30' }],
+			effects: [{ type: 'arts_1', text: 'Ugh…　30' }],
 			officialId: 907,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-044_U.png',
@@ -1978,6 +2135,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-045',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -1991,7 +2149,10 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Lamy Later　30' }, { text: "I Can't Defeat the Boss~　50" }],
+			effects: [
+				{ type: 'arts_1', text: 'Lamy Later　30' },
+				{ type: 'arts_2', text: "I Can't Defeat the Boss~　50" }
+			],
 			officialId: 908,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-045_C.png',
@@ -2003,6 +2164,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-046',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ(パラレル)',
 			nameEn: 'Yukihana Lamy (Parallel)',
 			talents: ['lamy'],
@@ -2016,8 +2178,9 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "I'll Work Very Hard!　30\nIf you have a holomem with a fan attached, deal 10 special damage to 1 of your opponent's holomem."
 				}
 			],
@@ -2032,6 +2195,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-051',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ(パラレル)',
 			nameEn: 'Shiori Novella (Parallel)',
 			talents: ['novella'],
@@ -2045,9 +2209,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: "Don't You Think That's a Wonderful Story?　30" },
-				{ text: 'Thirst for Knowledge　50' }
+			effects: [
+				{ type: 'arts_1', text: "Don't You Think That's a Wonderful Story?　30" },
+				{ type: 'arts_2', text: 'Thirst for Knowledge　50' }
 			],
 			officialId: 914,
 			officialName: 'Shiori Novella',
@@ -2060,6 +2224,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-052',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ(パラレル)',
 			nameEn: 'Shiori Novella (Parallel)',
 			talents: ['novella'],
@@ -2073,7 +2238,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Fascinating Story　20' }],
+			effects: [{ type: 'arts_1', text: 'Fascinating Story　20' }],
 			officialId: 915,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-052_U.png',
@@ -2085,6 +2250,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-054',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル)',
 			nameEn: 'La+ Darknesss (Parallel)',
 			talents: ['laplus'],
@@ -2097,8 +2263,10 @@ export const cards = {
 			tags: ['#JP', '#holoX', '#Shooter'],
 			hp: 100,
 			bloomLevel: 'Debut',
-			arts: [{ text: 'See Me, Hear Me, All of You!!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'See Me, Hear Me, All of You!!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 917,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-054_C.png',
@@ -2110,6 +2278,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-055',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル)',
 			nameEn: 'La+ Darknesss (Parallel)',
 			talents: ['laplus'],
@@ -2122,8 +2291,9 @@ export const cards = {
 			tags: ['#JP', '#holoX', '#Shooter'],
 			hp: 100,
 			bloomLevel: 'Debut',
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "We Who Rule the Star of Eden!　30+\nThis Arts gets +10 for each of your opponent's resting holomem."
 				}
 			],
@@ -2138,6 +2308,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-056',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル)(エラッタ前)',
 			nameEn: 'La+ Darknesss (Parallel) (Pre-errata)',
 			talents: ['laplus'],
@@ -2151,7 +2322,10 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'I Love Strawberries!　40' }, { text: 'Thank You, +mate!　70' }],
+			effects: [
+				{ type: 'arts_1', text: 'I Love Strawberries!　40' },
+				{ type: 'arts_2', text: 'Thank You, +mate!　70' }
+			],
 			officialId: 919,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-056_C.png',
@@ -2163,6 +2337,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-057',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(パラレル)',
 			nameEn: 'La+ Darknesss (Parallel)',
 			talents: ['laplus'],
@@ -2175,7 +2350,7 @@ export const cards = {
 			tags: ['#JP', '#holoX', '#Shooter'],
 			hp: 130,
 			bloomLevel: '1st',
-			arts: [{ text: "I'll Show You the Best Stage Ever!!　40" }],
+			effects: [{ type: 'arts_1', text: "I'll Show You the Best Stage Ever!!　40" }],
 			officialId: 920,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-057_U.png',
@@ -2187,6 +2362,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-064',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー(パラレル)',
 			nameEn: 'Koseki Bijou (Parallel)',
 			talents: ['bijou'],
@@ -2200,7 +2376,7 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Shining Jewel　30' }],
+			effects: [{ type: 'arts_1', text: 'Shining Jewel　30' }],
 			officialId: 927,
 			officialName: 'Koseki Bijou',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-064_C.png',
@@ -2212,6 +2388,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-065',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー(パラレル)',
 			nameEn: 'Koseki Bijou (Parallel)',
 			talents: ['bijou'],
@@ -2225,8 +2402,11 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'The Ore and the Miner　30+\nIf your archive has a Red cheer, this Arts gets +20.' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'The Ore and the Miner　30+\nIf your archive has a Red cheer, this Arts gets +20.'
+				}
 			],
 			officialId: 928,
 			officialName: 'Koseki Bijou',
@@ -2239,6 +2419,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-068',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -2252,7 +2433,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'From Subaru to You!　20' }],
+			effects: [{ type: 'arts_1', text: 'From Subaru to You!　20' }],
 			officialId: 931,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-068_U.png',
@@ -2264,6 +2445,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-069',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -2277,7 +2459,10 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Good Morning Subaru　30' }, { text: "But I'm Sleepy　50" }],
+			effects: [
+				{ type: 'arts_1', text: 'Good Morning Subaru　30' },
+				{ type: 'arts_2', text: "But I'm Sleepy　50" }
+			],
 			officialId: 932,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-069_C.png',
@@ -2289,6 +2474,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-070',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル(パラレル)',
 			nameEn: 'Oozora Subaru (Parallel)',
 			talents: ['subaru'],
@@ -2302,7 +2488,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Give Us All Your Support and Have Fun!　20' }],
+			effects: [{ type: 'arts_1', text: 'Give Us All Your Support and Have Fun!　20' }],
 			officialId: 933,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-070_U.png',
@@ -2314,6 +2500,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-074',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ(パラレル)',
 			nameEn: 'Anya Melfissa (Parallel)',
 			talents: ['anya'],
@@ -2327,7 +2514,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Do You Want to Sit Beside Me?　20' }],
+			effects: [{ type: 'arts_1', text: 'Do You Want to Sit Beside Me?　20' }],
 			officialId: 937,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-074_U.png',
@@ -2339,6 +2526,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-075',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ(パラレル)',
 			nameEn: 'Anya Melfissa (Parallel)',
 			talents: ['anya'],
@@ -2352,7 +2540,10 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: "Devil's Invitation　30" }, { text: "Devil's Whisper　50" }],
+			effects: [
+				{ type: 'arts_1', text: "Devil's Invitation　30" },
+				{ type: 'arts_2', text: "Devil's Whisper　50" }
+			],
 			officialId: 938,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-075_C.png',
@@ -2364,6 +2555,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-076',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ(パラレル)',
 			nameEn: 'Anya Melfissa (Parallel)',
 			talents: ['anya'],
@@ -2377,7 +2569,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Please Cheer for Me!　30' }],
+			effects: [{ type: 'arts_1', text: 'Please Cheer for Me!　30' }],
 			officialId: 939,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-076_U.png',
@@ -2389,6 +2581,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-080',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -2402,7 +2595,10 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Natsuiro Supporters　30' }, { text: 'Fight! Blood for Blood!　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'Natsuiro Supporters　30' },
+				{ type: 'arts_2', text: 'Fight! Blood for Blood!　50' }
+			],
 			officialId: 943,
 			officialName: 'Natsuiro Matsuri',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-080_C.png',
@@ -2414,6 +2610,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-081',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり(パラレル)',
 			nameEn: 'Natsuiro Matsuri (Parallel)',
 			talents: ['matsuri'],
@@ -2427,7 +2624,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Sing with All My Heart!!　20' }],
+			effects: [{ type: 'arts_1', text: 'Sing with All My Heart!!　20' }],
 			officialId: 944,
 			officialName: 'Natsuiro Matsuri',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-081_U.png',
@@ -2439,6 +2636,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-084',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね(パラレル)',
 			nameEn: 'Momosuzu Nene (Parallel)',
 			talents: ['nene'],
@@ -2452,7 +2650,10 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'HAAAN　30' }, { text: 'Mata-Nene　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'HAAAN　30' },
+				{ type: 'arts_2', text: 'Mata-Nene　50' }
+			],
 			officialId: 947,
 			officialName: 'Momosuzu Nene',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-084_C.png',
@@ -2464,6 +2665,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-085',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね(パラレル)',
 			nameEn: 'Momosuzu Nene (Parallel)',
 			talents: ['nene'],
@@ -2477,7 +2679,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'I’m Gonna Do My Best!!!!!　20' }],
+			effects: [{ type: 'arts_1', text: 'I’m Gonna Do My Best!!!!!　20' }],
 			officialId: 948,
 			officialName: 'Momosuzu Nene',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-085_U.png',
@@ -2489,6 +2691,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-087',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム(パラレル)',
 			nameEn: 'Elizabeth Rose Bloodflame (Parallel)',
 			talents: ['bloodflame'],
@@ -2502,8 +2705,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ERB　20' }],
-			extra: 'This holomem cannot bloom',
+			effects: [
+				{ type: 'arts_1', text: 'ERB　20' },
+				{ type: 'extra', text: 'This holomem cannot bloom' }
+			],
 			officialId: 950,
 			officialName: 'Elizabeth Rose Bloodflame',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-087_C.png'
@@ -2514,6 +2719,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-088',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン(パラレル)',
 			nameEn: 'Gigi Murin (Parallel)',
 			talents: ['gigi'],
@@ -2526,8 +2732,10 @@ export const cards = {
 			tags: ['#EN', '#Justice'],
 			hp: 130,
 			bloomLevel: 'Spot',
-			arts: [{ text: "Don't Get Mad at Me!　10" }],
-			extra: 'This holomem cannot bloom',
+			effects: [
+				{ type: 'arts_1', text: "Don't Get Mad at Me!　10" },
+				{ type: 'extra', text: 'This holomem cannot bloom' }
+			],
 			officialId: 951,
 			officialName: 'Gigi Murin',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-088_C.png',
@@ -2539,6 +2747,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-089',
 			isReprint: false,
+			isErrata: false,
 			name: 'ツートンカラーパソコン(パラレル)',
 			nameEn: 'Two-Tone PC (Parallel)',
 			talents: [],
@@ -2548,8 +2757,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 2 or more holomem on stage, each with only 1 color and is different color from each other.\n\nChoose 2 of your holomem on stage each with only 1 color and is different color from each other. Reveal 1 1st holomem with the same color as each of the chosen holomem other than Buzz from your deck, and add them to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 2 or more holomem on stage, each with only 1 color and is different color from each other.\n\nChoose 2 of your holomem on stage each with only 1 color and is different color from each other. Reveal 1 1st holomem with the same color as each of the chosen holomem other than Buzz from your deck, and add them to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 959,
 			officialName: 'Two-Tone PC',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-089_U.png',
@@ -2561,6 +2774,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-090',
 			isReprint: false,
+			isErrata: false,
 			name: '作業用パソコン(パラレル)',
 			nameEn: 'Work PC (Parallel)',
 			talents: [],
@@ -2570,8 +2784,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal 1 holomem and 1 [tool, mascot or fan] from among them, and add the revealed cards to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal 1 holomem and 1 [tool, mascot or fan] from among them, and add the revealed cards to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 960,
 			officialName: 'Work PC',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-090_U.png',
@@ -2583,6 +2801,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-091',
 			isReprint: false,
+			isErrata: false,
 			name: '限界飯(パラレル)',
 			nameEn: 'Struggle Meal (Parallel)',
 			talents: [],
@@ -2593,8 +2812,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#Food'],
-			abilityText:
-				'During this turn, 1 of your 〈Ichijou Ririka〉 requires -1 colorless for its Arts. You may only use 〈Struggle Meal〉 once a turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'During this turn, 1 of your 〈Ichijou Ririka〉 requires -1 colorless for its Arts. You may only use 〈Struggle Meal〉 once a turn.'
+				}
+			],
 			officialId: 961,
 			officialName: 'Struggle Meal',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-091_U.png',
@@ -2606,6 +2829,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-092',
 			isReprint: false,
+			isErrata: false,
 			name: 'ねぽらぼ(パラレル)',
 			nameEn: 'Nepolabo (Parallel)',
 			talents: [],
@@ -2615,8 +2839,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 5 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 5 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 962,
 			officialName: 'NePoLaBo',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-092_U.png',
@@ -2628,6 +2856,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-093',
 			isReprint: false,
+			isErrata: false,
 			name: 'ホロライブ2期生(パラレル)',
 			nameEn: 'hololive 2nd Generation (Parallel)',
 			talents: [],
@@ -2637,8 +2866,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 2 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 2 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 963,
 			officialName: 'hololive Gen 2',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-093_U.png',
@@ -2650,6 +2883,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-094',
 			isReprint: false,
+			isErrata: false,
 			name: 'まいたけダンス(パラレル)',
 			nameEn: 'Maitake Dance (Parallel)',
 			talents: [],
@@ -2660,8 +2894,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#Mushroom'],
-			abilityText:
-				'Choose 1 of your 〈Juufuutei Raden〉. You may reattach 1~2 cheers from your stage to the chosen holomem. If 3 or more cheers are attached to the chosen holomem, during this turn, the chosen holomem gets Arts+10.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Choose 1 of your 〈Juufuutei Raden〉. You may reattach 1~2 cheers from your stage to the chosen holomem. If 3 or more cheers are attached to the chosen holomem, during this turn, the chosen holomem gets Arts+10.'
+				}
+			],
 			officialId: 964,
 			officialName: 'Maitake Dance',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-094_U.png',
@@ -2673,6 +2911,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-095',
 			isReprint: false,
+			isErrata: false,
 			name: 'マスコットキャッチャー(パラレル)',
 			nameEn: 'Mascot Catcher (Parallel)',
 			talents: [],
@@ -2682,8 +2921,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'Reveal 1 mascot from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 mascot from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 965,
 			officialName: 'Mascot Catcher',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-095_U.png',
@@ -2695,6 +2938,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-096',
 			isReprint: false,
+			isErrata: false,
 			name: 'Advent(パラレル)',
 			nameEn: 'Advent (Parallel)',
 			talents: [],
@@ -2704,8 +2948,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Advent from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Advent from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 967,
 			officialName: 'Advent',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-096_U.png',
@@ -2717,6 +2965,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-097',
 			isReprint: false,
+			isErrata: false,
 			name: '緑の試験管(パラレル)',
 			nameEn: 'Green Test Tube (Parallel)',
 			talents: [],
@@ -2727,8 +2976,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ['#KOYO', 'LABO'],
-			abilityText:
-				'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater 〈Hakui Koyori〉\n\nDuring your main phase, you may archive 1 cheer from the holomem this tool is attached to:Set 1 of your resting holomem with #holoX to active.\n\nOnly 1 tool can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater 〈Hakui Koyori〉\n\nDuring your main phase, you may archive 1 cheer from the holomem this tool is attached to:Set 1 of your resting holomem with #holoX to active.\n\nOnly 1 tool can be attached to each of your holomem.'
+				}
+			],
 			officialId: 968,
 			officialName: 'Green Test Tube',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-097_U.png',
@@ -2740,6 +2993,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-098',
 			isReprint: false,
+			isErrata: false,
 			name: '鍛冶ハンマー(パラレル)',
 			nameEn: 'Smithing Hammer (Parallel)',
 			talents: [],
@@ -2750,8 +3004,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ["#Kaela's", 'Arms'],
-			abilityText:
-				'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater holomem with #IDGen 3\n\nThe holomem this tool is attached to gets Arts+10.\n\nOnly 1 tool can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater holomem with #IDGen 3\n\nThe holomem this tool is attached to gets Arts+10.\n\nOnly 1 tool can be attached to each of your holomem.'
+				}
+			],
 			officialId: 969,
 			officialName: 'Smithing Hammer',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-098_U.png',
@@ -2763,6 +3021,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-099',
 			isReprint: false,
+			isErrata: false,
 			name: '古代武器(パラレル)',
 			nameEn: 'Ancient Weapon (Parallel)',
 			talents: [],
@@ -2772,8 +3031,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			abilityText:
-				"During your opponent's turn, when the holomem this tool is attached to is downed, you may archive 1 card from your hand:Return this tool to hand.\n\n◆Additional ability if attached to 1st or greater 〈Anya Melfissa〉\n\nThe holomem this tool is attached to gets Arts+10 for each 〈Ancient Weapon〉 on your stage.\n\nOnly 1 tool can be attached to each of your holomem.",
+			effects: [
+				{
+					type: 'ability',
+					text: "During your opponent's turn, when the holomem this tool is attached to is downed, you may archive 1 card from your hand:Return this tool to hand.\n\n◆Additional ability if attached to 1st or greater 〈Anya Melfissa〉\n\nThe holomem this tool is attached to gets Arts+10 for each 〈Ancient Weapon〉 on your stage.\n\nOnly 1 tool can be attached to each of your holomem."
+				}
+			],
 			officialId: 970,
 			officialName: 'Ancient Weapon',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-099_U.png',
@@ -2785,6 +3048,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-100',
 			isReprint: false,
+			isErrata: false,
 			name: 'ココロ(パラレル)',
 			nameEn: 'Kokoro (Parallel)',
 			talents: [],
@@ -2795,8 +3059,12 @@ export const cards = {
 			cardSubType: 'mascot',
 			isLimited: false,
 			tags: ['#KOYO', 'LABO'],
-			abilityText:
-				'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Hakui Koyori〉\n\nWhen the holomem this mascot is attached to collabs, during this turn, this holomem gets Arts+10.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Hakui Koyori〉\n\nWhen the holomem this mascot is attached to collabs, during this turn, this holomem gets Arts+10.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 971,
 			officialName: 'Kokoro',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-100_C.png',
@@ -2808,6 +3076,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-101',
 			isReprint: false,
+			isErrata: false,
 			name: 'だいふく(パラレル)',
 			nameEn: 'Daifuku (Parallel)',
 			talents: [],
@@ -2817,8 +3086,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈Yukihana Lamy〉\n\nThe holomem this mascot is attached to gets +20 HP.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈Yukihana Lamy〉\n\nThe holomem this mascot is attached to gets +20 HP.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 972,
 			officialName: 'Daifuku',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-101_C.png',
@@ -2830,6 +3103,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-102',
 			isReprint: false,
+			isErrata: false,
 			name: 'やめなー(パラレル)',
 			nameEn: 'Yamenaa (Parallel)',
 			talents: [],
@@ -2839,8 +3113,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater holomem with #Gen 5\n\n[Back Position Only]The holomem this mascot is attached to does not take damage from your opponent.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater holomem with #Gen 5\n\n[Back Position Only]The holomem this mascot is attached to does not take damage from your opponent.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 973,
 			officialName: 'Yamena',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-102_C.png',
@@ -2852,6 +3130,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-103',
 			isReprint: false,
+			isErrata: false,
 			name: 'カラス(パラレル)',
 			nameEn: 'Crow (Parallel)',
 			talents: [],
@@ -2861,8 +3140,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈La+ Darknesss〉\n\n[Collab Position Only][1/Turn]During your main phase, you may roll a die once:If it is odd, move the holomem this mascot is attached to to the back position.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈La+ Darknesss〉\n\n[Collab Position Only][1/Turn]During your main phase, you may roll a die once:If it is odd, move the holomem this mascot is attached to to the back position.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 974,
 			officialName: 'Karasu',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-103_C.png',
@@ -2874,6 +3157,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-104',
 			isReprint: false,
+			isErrata: false,
 			name: 'スバルドダック(パラレル)',
 			nameEn: 'Subaruduck (Parallel)',
 			talents: ['subaru'],
@@ -2883,8 +3167,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				"The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Oozora Subaru〉\n\nWhile the total number of cheers on both players' stage is 10 or more, the holomem this mascot is attached to gets Arts+20.\n\nOnly 1 mascot can be attached to each of your holomem.",
+			effects: [
+				{
+					type: 'ability',
+					text: "The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Oozora Subaru〉\n\nWhile the total number of cheers on both players' stage is 10 or more, the holomem this mascot is attached to gets Arts+20.\n\nOnly 1 mascot can be attached to each of your holomem."
+				}
+			],
 			officialId: 975,
 			officialName: 'Subaru Duck',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-104_C.png',
@@ -2896,6 +3184,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-105',
 			isReprint: false,
+			isErrata: false,
 			name: 'こよりの助手くん(パラレル)',
 			nameEn: "Koyori's Assistant (Parallel)",
 			talents: ['koyori'],
@@ -2906,8 +3195,12 @@ export const cards = {
 			cardSubType: 'fan',
 			isLimited: false,
 			tags: ['#KOYO', 'LABO'],
-			abilityText:
-				'When this fan is attached to holomem from hand or archive, you may reattach 1 cheer from your stage to the holomem this fan is attached to.\n\nYou may only attach this fan to your 〈Hakui Koyori〉, and you may attach any number of this fan per holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'When this fan is attached to holomem from hand or archive, you may reattach 1 cheer from your stage to the holomem this fan is attached to.\n\nYou may only attach this fan to your 〈Hakui Koyori〉, and you may attach any number of this fan per holomem.'
+				}
+			],
 			officialId: 976,
 			officialName: "Koyori's Assistants",
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-105_U.png',
@@ -2919,6 +3212,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hBP04-106',
 			isReprint: false,
+			isErrata: false,
 			name: '雪民(パラレル)',
 			nameEn: 'Yukimin (Parallel)',
 			talents: ['lamy'],
@@ -2928,8 +3222,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'fan',
 			isLimited: false,
-			abilityText:
-				"The holomem this fan is attached to deals +10 special damage to your opponent's center holomem.\n\nYou may only attach this fan to your 〈Yukihana Lamy〉, and you may attach any number of this fan per holomem.",
+			effects: [
+				{
+					type: 'ability',
+					text: "The holomem this fan is attached to deals +10 special damage to your opponent's center holomem.\n\nYou may only attach this fan to your 〈Yukihana Lamy〉, and you may attach any number of this fan per holomem."
+				}
+			],
 			officialId: 977,
 			officialName: 'Yukimin',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-106_U.png',
@@ -2941,6 +3239,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hSD01-017',
 			isReprint: false,
+			isErrata: false,
 			name: 'マネちゃん(パラレル/hBP04)',
 			nameEn: 'Mane-chan (Parallel/hBP04)',
 			talents: [],
@@ -2950,8 +3249,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'staff',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 958,
 			officialName: 'Manager-chan',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hSD01-017_02_C.png',
@@ -2963,6 +3266,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP04-001',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -2973,14 +3277,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Koyori Experimenting',
-				text: '[holo Power：-2]Koyori Experimenting[1/Turn]During this turn, 1 of your 〈Hakui Koyori〉 that has a support card with #KOYO LABO attached gets Arts+30.'
-			},
-			spOshiSkill: {
-				name: 'Assistants, mmmwah!',
-				text: "[holo Power：-2]Assistants, mmmwah![1/Game]Usable if your 〈Hakui Koyori〉 with 〈Koyori's Assistants〉 attached would take damage from the opponent during the opponent's turn:1 of those holomem takes -100 damage."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Koyori Experimenting[1/Turn]During this turn, 1 of your 〈Hakui Koyori〉 that has a support card with #KOYO LABO attached gets Arts+30.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-2]Assistants, mmmwah![1/Game]Usable if your 〈Hakui Koyori〉 with 〈Koyori's Assistants〉 attached would take damage from the opponent during the opponent's turn:1 of those holomem takes -100 damage."
+				}
+			],
 			officialId: 864,
 			officialName: 'Hakui Koyori',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-001_OSR.png',
@@ -2992,6 +3298,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP04-002',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -3002,14 +3309,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 6,
-			oshiSkill: {
-				name: "ReGLOSS's Elegant Girl",
-				text: "[holo Power：-2]ReGLOSS's Elegant Girl[1/Turn]Send 1 cheer from your archive to your holomem with #ReGLOSS."
-			},
-			spOshiSkill: {
-				name: 'With the Extra Time, Round and Round',
-				text: '[holo Power：-2]With the Extra Time, Round and Round[1/Game]Return 1~4 events with #Mushroom from your archive to hand. Then, draw 1 card for every 2 cards returned to hand.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]ReGLOSS's Elegant Girl[1/Turn]Send 1 cheer from your archive to your holomem with #ReGLOSS."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-2]With the Extra Time, Round and Round[1/Game]Return 1~4 events with #Mushroom from your archive to hand. Then, draw 1 card for every 2 cards returned to hand.'
+				}
+			],
 			officialId: 865,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-002_OSR.png',
@@ -3021,6 +3330,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP04-003',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -3031,14 +3341,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Reach the Top!',
-				text: "[holo Power：-3]Reach the Top![1/Turn]If your center holomem has #ReGLOSS, deal 50 special damage to your opponent's collab holomem."
-			},
-			spOshiSkill: {
-				name: 'Cute! Positive! Genius!',
-				text: "[holo Power：-1]Cute! Positive! Genius![1/Game]Usable when your 〈Ichijou Ririka〉 is downed during the opponent's turn:Reveal 1 [〈Ichijou Ririka〉 and/or 〈Struggle Meal〉] each from your deck, and add them to hand. Then, shuffle the deck."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-3]Reach the Top![1/Turn]If your center holomem has #ReGLOSS, deal 50 special damage to your opponent's collab holomem."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-1]Cute! Positive! Genius![1/Game]Usable when your 〈Ichijou Ririka〉 is downed during the opponent's turn:Reveal 1 [〈Ichijou Ririka〉 and/or 〈Struggle Meal〉] each from your deck, and add them to hand. Then, shuffle the deck."
+				}
+			],
 			officialId: 866,
 			officialName: 'Ichijou Ririka',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-003_OSR.png',
@@ -3050,6 +3362,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP04-004',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -3060,14 +3373,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'I Love You',
-				text: "[holo Power：-1]I Love You[1/Turn]Usable when your holomem is downed during the opponent's turn:Return 1 fan attached to that holomem to hand."
-			},
-			spOshiSkill: {
-				name: 'Vroom, Bari Bari Bari Bari',
-				text: "[holo Power：-3]Vroom, Bari Bari Bari Bari[1/Game]Choose 1 of your 〈Yukihana Lamy〉. During this turn, the chosen holomem deals +100 special damage to 1 of your opponent's holomem, and if the chosen holomem downed an opponent's holomem, draw 2 cards."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-1]I Love You[1/Turn]Usable when your holomem is downed during the opponent's turn:Return 1 fan attached to that holomem to hand."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-3]Vroom, Bari Bari Bari Bari[1/Game]Choose 1 of your 〈Yukihana Lamy〉. During this turn, the chosen holomem deals +100 special damage to 1 of your opponent's holomem, and if the chosen holomem downed an opponent's holomem, draw 2 cards."
+				}
+			],
 			officialId: 867,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-004_OSR.png',
@@ -3079,6 +3394,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP04-005',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -3089,14 +3405,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: "Leader's Work",
-				text: "[holo Power：-2]Leader's Work[1/Turn]During this turn, if you would roll a die 3 times for 1 ability of your holomem, regard all numbers on the faces of that die as 5."
-			},
-			spOshiSkill: {
-				name: 'We Are Secret Society holoX!',
-				text: "[holo Power：-3]We Are Secret Society holoX![1/Game]Choose 1 of your holomem with #holoX. During this turn, the chosen holomem's Arts may be used without cheer requirements."
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]Leader's Work[1/Turn]During this turn, if you would roll a die 3 times for 1 ability of your holomem, regard all numbers on the faces of that die as 5."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: "[holo Power：-3]We Are Secret Society holoX![1/Game]Choose 1 of your holomem with #holoX. During this turn, the chosen holomem's Arts may be used without cheer requirements."
+				}
+			],
 			officialId: 868,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-005_OSR.png',
@@ -3108,6 +3426,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP04-006',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -3118,14 +3437,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Mental! Physical! Passion!',
-				text: "[holo Power：-2]Mental! Physical! Passion![1/Turn]Usable if your 〈Oozora Subaru〉 would take damage from the opponent during the opponent's turn:All of your 〈Oozora Subaru〉 take -30 damage."
-			},
-			spOshiSkill: {
-				name: 'Comedic Reactions',
-				text: '[holo Power：-2]Comedic Reactions[1/Game]Usable if your life is 3 or less:During this turn, your center holomem 〈Oozora Subaru〉 gets Arts+100.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: "[holo Power：-2]Mental! Physical! Passion![1/Turn]Usable if your 〈Oozora Subaru〉 would take damage from the opponent during the opponent's turn:All of your 〈Oozora Subaru〉 take -30 damage."
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-2]Comedic Reactions[1/Game]Usable if your life is 3 or less:During this turn, your center holomem 〈Oozora Subaru〉 gets Arts+100.'
+				}
+			],
 			officialId: 869,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-006_OSR.png',
@@ -3137,6 +3458,7 @@ export const cards = {
 			rarity: 'OSR',
 			number: 'hBP04-007',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ',
 			nameEn: 'Anya Melfissa',
 			talents: ['anya'],
@@ -3147,14 +3469,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Mystical Ritual',
-				text: '[holo Power：-2]Mystical Ritual[1/Turn]Reveal 1 〈Ancient Weapon〉 from your deck, and attach it to your holomem. Then, shuffle the deck.'
-			},
-			spOshiSkill: {
-				name: 'Those Who Think about Life Win',
-				text: '[holo Power：-2]Those Who Think about Life Win[1/Game]Send 1 cheer each from your archive to all of your holomem with 〈Ancient Weapon〉 attached.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Mystical Ritual[1/Turn]Reveal 1 〈Ancient Weapon〉 from your deck, and attach it to your holomem. Then, shuffle the deck.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-2]Those Who Think about Life Win[1/Game]Send 1 cheer each from your archive to all of your holomem with 〈Ancient Weapon〉 attached.'
+				}
+			],
 			officialId: 870,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-007_OSR.png',
@@ -3166,6 +3490,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-013',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -3179,8 +3504,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Koyori's Awakening　160\nIf a support card with #KOYO LABO is attached to this holomem, reveal 1 support card with #KOYO LABO from your deck, and add it to hand. Then, shuffle the deck."
 				}
 			],
@@ -3195,6 +3521,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-025',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -3208,8 +3535,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Looks Like the Next Act Is Ready　140+\nIf your Oshi holomem is 〈Juufuutei Raden〉, you may reattach 2 cheers from this holomem each to 2 of your back holomem:This Arts gets +30.'
 				}
 			],
@@ -3224,6 +3552,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-037',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -3237,8 +3566,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Oh? Wanna Fight?　80\nDeal 50 special damage to your opponent's center holomem. If you used 〈Struggle Meal〉 this turn, deal 30 special damage to your opponent's center holomem or collab holomem."
 				}
 			],
@@ -3253,6 +3583,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-042',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -3266,13 +3597,17 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'holoh3ro　30\nIf your stage has other holomem with #ID Gen 3, draw 1 card.' },
+			effects: [
 				{
+					type: 'arts_1',
+					text: 'holoh3ro　30\nIf your stage has other holomem with #ID Gen 3, draw 1 card.'
+				},
+				{
+					type: 'arts_2',
 					text: "Certified Masterpiece　90\nIf you have a holomem that has a tool with #Kaela's Arms attached, deal 30 special damage to your opponent's collab holomem."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 905,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-042_RR.png',
@@ -3284,6 +3619,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-048',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -3297,8 +3633,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "May Today Be a Blessed Day　130\nYou may archive 1 cheer from this holomem:Deal 30 special damage to 1 of your opponent's center holomem or back holomem."
 				}
 			],
@@ -3313,6 +3650,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-053',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -3326,12 +3664,13 @@ export const cards = {
 			hp: 230,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Bookmark of a Memory　70\nYou may reveal the top card of your holo Power:If the revealed card is a holomem with #EN, deal 20 special damage to 1 of your opponent's holomem. Then, return the revealed card to the bottom of the holo Power face down."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 916,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-053_RR.png',
@@ -3343,6 +3682,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-059',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -3356,8 +3696,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Legend of My Supremacy　120\nDeal 10 special damage to your opponent's center holomem for each time a die was rolled by your abilities this turn."
 				}
 			],
@@ -3372,6 +3713,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-066',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -3385,8 +3727,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "I Hope You'll Feel My Radiance!　80+\nThis Arts gets +10 for each cheer in your opponent's archive."
 				}
 			],
@@ -3401,6 +3744,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-072',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -3414,8 +3758,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Sunshine Girl　100+\nThis Arts gets +10 for each cheer on both players' stage. However, only up to 8 cheers are counted."
 				}
 			],
@@ -3430,6 +3775,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-078',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ',
 			nameEn: 'Anya Melfissa',
 			talents: ['anya'],
@@ -3443,7 +3789,7 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Dungeon Adventure　160' }],
+			effects: [{ type: 'arts_1', text: 'Dungeon Adventure　160' }],
 			officialId: 941,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-078_RR.png',
@@ -3455,6 +3801,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-082',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -3468,8 +3815,11 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: "Found a Favorite　60+\nThis Arts gets +20 for each of this holomem's cheers." }
+			effects: [
+				{
+					type: 'arts_1',
+					text: "Found a Favorite　60+\nThis Arts gets +20 for each of this holomem's cheers."
+				}
 			],
 			officialId: 945,
 			officialName: 'Natsuiro Matsuri',
@@ -3482,6 +3832,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hBP04-086',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね',
 			nameEn: 'Momosuzu Nene',
 			talents: ['nene'],
@@ -3495,9 +3846,10 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Lots of Husbands　50' },
+			effects: [
+				{ type: 'arts_1', text: 'Lots of Husbands　50' },
 				{
+					type: 'arts_2',
 					text: 'Dazzling Power　50+\nThis Arts gets +20 for each cheer in your archive. However, only up to 5 cheers are counted.'
 				}
 			],
@@ -3512,6 +3864,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-012',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -3525,8 +3878,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Koyo and Her Assistants Will Always Be Together!　30\nIf 〈Koyori's Assistants〉 is attached to this holomem, draw 1 card."
 				}
 			],
@@ -3541,6 +3895,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-014',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -3554,8 +3909,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'My Precious One　100+\nIf your stage has a holomem with #GAMERS other than 〈Shirakami Fubuki〉, this Arts gets +50.'
 				}
 			],
@@ -3570,6 +3926,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-015',
 			isReprint: false,
+			isErrata: false,
 			name: 'IRyS',
 			nameEn: 'IRyS',
 			talents: ['irys'],
@@ -3583,12 +3940,13 @@ export const cards = {
 			hp: 230,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'The Race Queen　30+\nThis Arts gets +10 for each holomem with #Promise on your stage. However, only up to 4 holomem are counted.'
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 878,
 			officialName: 'IRyS',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-015_R.png',
@@ -3600,6 +3958,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-019',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ',
 			nameEn: 'Raora Panthera',
 			talents: ['raora'],
@@ -3613,8 +3972,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Art Streamer　70+\n[Collab Position Only]If your center holomem has #Painting, this Arts gets +80.'
 				}
 			],
@@ -3629,6 +3989,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-024',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -3642,8 +4003,9 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Reminiscing Applause　30\nYou may send 1 cheer from your archive to this holomem.'
 				}
 			],
@@ -3658,6 +4020,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-026',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ',
 			nameEn: 'Ookami Mio',
 			talents: ['mio'],
@@ -3671,8 +4034,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Wait, I Belong to Fubuki?　100+\nIf your stage has a holomem with #GAMERS other than 〈Ookami Mio〉, this Arts gets +50.'
 				}
 			],
@@ -3687,6 +4051,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-027',
 			isReprint: false,
+			isErrata: false,
 			name: 'パヴォリア・レイネ',
 			nameEn: 'Pavolia Reine',
 			talents: ['reine'],
@@ -3700,7 +4065,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Terima Kasih　30' }],
+			effects: [{ type: 'arts_1', text: 'Terima Kasih　30' }],
 			officialId: 890,
 			officialName: 'Pavolia Reine',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-027_R.png',
@@ -3712,6 +4077,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-031',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン',
 			nameEn: 'Cecilia Immergreen',
 			talents: ['cecilia'],
@@ -3725,8 +4091,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Multilingual　80\nChoose 1 of your back holomem with #Language. Reveal 1 cheer from your cheer deck with the same color as the chosen holomem, and send it to the chosen holomem. Then, shuffle the cheer deck.'
 				}
 			],
@@ -3741,6 +4108,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-036',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -3754,8 +4122,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Heehee　30\nIf the target of this Arts is your opponent's collab holomem, draw 1 card."
 				}
 			],
@@ -3770,6 +4139,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-038',
 			isReprint: false,
+			isErrata: false,
 			name: '宝鐘マリン',
 			nameEn: 'Houshou Marine',
 			talents: ['marine'],
@@ -3783,8 +4153,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Perv♥♥　50+\nThis Arts gets +20 for each holomem that is stacked to this holomem.'
 				}
 			],
@@ -3799,6 +4170,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-047',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -3812,7 +4184,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Bouquet of Shimmering Snow　50' }],
+			effects: [{ type: 'arts_1', text: 'Bouquet of Shimmering Snow　50' }],
 			officialId: 910,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-047_R.png',
@@ -3824,6 +4196,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-049',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ',
 			nameEn: 'Moona Hoshinova',
 			talents: ['moona'],
@@ -3837,9 +4210,10 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Stage of Moon and Stars　50' },
+			effects: [
+				{ type: 'arts_1', text: 'Stage of Moon and Stars　50' },
 				{
+					type: 'arts_2',
 					text: "Shining Moon　80+\nDeal 20 special damage to 1 of your opponent's back holomem. If your stage has a holomem with different color as this holomem, this Arts gets +50."
 				}
 			],
@@ -3854,6 +4228,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-058',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -3866,7 +4241,7 @@ export const cards = {
 			tags: ['#JP', '#holoX', '#Shooter'],
 			hp: 140,
 			bloomLevel: '1st',
-			arts: [{ text: 'You Dare Challenge Me?　30' }],
+			effects: [{ type: 'arts_1', text: 'You Dare Challenge Me?　30' }],
 			officialId: 921,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-058_R.png',
@@ -3878,6 +4253,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-060',
 			isReprint: false,
+			isErrata: false,
 			name: '紫咲シオン',
 			nameEn: 'Murasaki Shion',
 			talents: ['shion'],
@@ -3891,12 +4267,13 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Game Streaming　40\nDeal 10 special damage to your opponent's center holomem and collab holomem for each of your opponent's center holomem's cheers."
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 923,
 			officialName: 'Murasaki Shion',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-060_R.png',
@@ -3908,6 +4285,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-061',
 			isReprint: false,
+			isErrata: false,
 			name: 'クレイジー・オリー',
 			nameEn: 'Kureiji Ollie',
 			talents: ['ollie'],
@@ -3921,8 +4299,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'HOLORO Soul　80+\nThis Arts gets +20 for each 2nd holomem with #ID Gen 2 on your stage other than this holomem.'
 				}
 			],
@@ -3937,6 +4316,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-062',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -3950,12 +4330,13 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'One Final Drink　50\nLook at the top 2 cards of your deck. Archive 1 card from among them. Then, return the rest to the top of the deck.'
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 925,
 			officialName: 'Mori Calliope',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-062_R.png',
@@ -3967,6 +4348,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-071',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -3980,9 +4362,12 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Shuba!　20\nSend the top card of your cheer deck to this holomem.' },
-				{ text: 'Our Strongest, Happiest Days　90' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'Shuba!　20\nSend the top card of your cheer deck to this holomem.'
+				},
+				{ type: 'arts_2', text: 'Our Strongest, Happiest Days　90' }
 			],
 			officialId: 934,
 			officialName: 'Oozora Subaru',
@@ -3995,6 +4380,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hBP04-077',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ',
 			nameEn: 'Anya Melfissa',
 			talents: ['anya'],
@@ -4008,7 +4394,7 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Yellow Rose　50' }],
+			effects: [{ type: 'arts_1', text: 'Yellow Rose　50' }],
 			officialId: 940,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-077_R.png',
@@ -4020,6 +4406,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP02-084',
 			isReprint: true,
+			isErrata: false,
 			name: 'みっころね24(hBP04)',
 			nameEn: 'Mikkorone 24 (hBP04)',
 			talents: ['korone'],
@@ -4029,8 +4416,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'Draw 2 cards, and roll a die once:If it is 3, 5 or 6, reveal 1 Debut holomem from your deck, and add it to hand. Then, shuffle the deck. If it is 2 or 4, draw 1 card.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 2 cards, and roll a die once:If it is 3, 5 or 6, reveal 1 Debut holomem from your deck, and add it to hand. Then, shuffle the deck. If it is 2 or 4, draw 1 card.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 384,
 			officialName: 'Mikkorone 24',
 			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-084_U.png',
@@ -4042,6 +4433,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-009',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -4055,8 +4447,9 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Oh, You Poor Souls Lost within an Eternal Cycle　20\nLook at the top 3 cards of your deck. Reveal 1 [Debut holomem with #holoX or support card with #KOYO LABO] from among them, and add it to hand. Then, return the remaining cards to the bottom of the deck in any order.'
 				}
 			],
@@ -4071,6 +4464,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-011',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -4084,8 +4478,9 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Assistants, Pay Attention!　30\nYou may attach 1 〈Koyori's Assistants〉 from your archive to your other 〈Hakui Koyori〉."
 				}
 			],
@@ -4100,6 +4495,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-018',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ',
 			nameEn: 'Raora Panthera',
 			talents: ['raora'],
@@ -4113,7 +4509,7 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Information Gathering Is My Specialty　50' }],
+			effects: [{ type: 'arts_1', text: 'Information Gathering Is My Specialty　50' }],
 			officialId: 881,
 			officialName: 'Raora Panthera',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-018_U.png',
@@ -4125,6 +4521,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-021',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -4138,7 +4535,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Raden Standby　30' }],
+			effects: [{ type: 'arts_1', text: 'Raden Standby　30' }],
 			officialId: 884,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-021_U.png',
@@ -4150,6 +4547,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-023',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -4163,7 +4561,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Jokester　40' }],
+			effects: [{ type: 'arts_1', text: 'Jokester　40' }],
 			officialId: 886,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-023_U.png',
@@ -4175,6 +4573,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-030',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン',
 			nameEn: 'Cecilia Immergreen',
 			talents: ['cecilia'],
@@ -4188,7 +4587,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Would You Like to Listen?　50' }],
+			effects: [{ type: 'arts_1', text: 'Would You Like to Listen?　50' }],
 			officialId: 893,
 			officialName: 'Cecilia Immergreen',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-030_U.png',
@@ -4200,6 +4599,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-033',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -4213,9 +4613,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Ririka Standby　20' },
+			effects: [
+				{ type: 'arts_1', text: 'Ririka Standby　20' },
 				{
+					type: 'arts_2',
 					text: "Limit Over　30\nIf you used 〈Struggle Meal〉 this turn, deal 20 special damage to your opponent's collab holomem."
 				}
 			],
@@ -4230,6 +4631,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-035',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -4243,8 +4645,9 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Entrepreneur Punch　50\nDeal 20 special damage to your opponent's collab holomem."
 				}
 			],
@@ -4259,6 +4662,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-041',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -4272,7 +4676,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Silent Laugh　20' }],
+			effects: [{ type: 'arts_1', text: 'Silent Laugh　20' }],
 			officialId: 904,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-041_U.png',
@@ -4284,6 +4688,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-044',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -4297,7 +4702,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Ugh…　30' }],
+			effects: [{ type: 'arts_1', text: 'Ugh…　30' }],
 			officialId: 907,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-044_U.png',
@@ -4309,6 +4714,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-046',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -4322,8 +4728,9 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "I'll Work Very Hard!　30\nIf you have a holomem with a fan attached, deal 10 special damage to 1 of your opponent's holomem."
 				}
 			],
@@ -4338,6 +4745,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-052',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -4351,7 +4759,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Fascinating Story　20' }],
+			effects: [{ type: 'arts_1', text: 'Fascinating Story　20' }],
 			officialId: 915,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-052_U.png',
@@ -4363,6 +4771,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-055',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -4375,8 +4784,9 @@ export const cards = {
 			tags: ['#JP', '#holoX', '#Shooter'],
 			hp: 100,
 			bloomLevel: 'Debut',
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "We Who Rule the Star of Eden!　30+\nThis Arts gets +10 for each of your opponent's resting holomem."
 				}
 			],
@@ -4391,6 +4801,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-057',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -4403,7 +4814,7 @@ export const cards = {
 			tags: ['#JP', '#holoX', '#Shooter'],
 			hp: 130,
 			bloomLevel: '1st',
-			arts: [{ text: "I'll Show You the Best Stage Ever!!　40" }],
+			effects: [{ type: 'arts_1', text: "I'll Show You the Best Stage Ever!!　40" }],
 			officialId: 920,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-057_U.png',
@@ -4415,6 +4826,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-065',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -4428,8 +4840,11 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'The Ore and the Miner　30+\nIf your archive has a Red cheer, this Arts gets +20.' }
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'The Ore and the Miner　30+\nIf your archive has a Red cheer, this Arts gets +20.'
+				}
 			],
 			officialId: 928,
 			officialName: 'Koseki Bijou',
@@ -4442,6 +4857,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-068',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -4455,7 +4871,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'From Subaru to You!　20' }],
+			effects: [{ type: 'arts_1', text: 'From Subaru to You!　20' }],
 			officialId: 931,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-068_U.png',
@@ -4467,6 +4883,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-070',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -4480,7 +4897,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Give Us All Your Support and Have Fun!　20' }],
+			effects: [{ type: 'arts_1', text: 'Give Us All Your Support and Have Fun!　20' }],
 			officialId: 933,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-070_U.png',
@@ -4492,6 +4909,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-074',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ',
 			nameEn: 'Anya Melfissa',
 			talents: ['anya'],
@@ -4505,7 +4923,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Do You Want to Sit Beside Me?　20' }],
+			effects: [{ type: 'arts_1', text: 'Do You Want to Sit Beside Me?　20' }],
 			officialId: 937,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-074_U.png',
@@ -4517,6 +4935,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-076',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ',
 			nameEn: 'Anya Melfissa',
 			talents: ['anya'],
@@ -4530,7 +4949,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Please Cheer for Me!　30' }],
+			effects: [{ type: 'arts_1', text: 'Please Cheer for Me!　30' }],
 			officialId: 939,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-076_U.png',
@@ -4542,6 +4961,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-081',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -4555,7 +4975,7 @@ export const cards = {
 			hp: 120,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Sing with All My Heart!!　20' }],
+			effects: [{ type: 'arts_1', text: 'Sing with All My Heart!!　20' }],
 			officialId: 944,
 			officialName: 'Natsuiro Matsuri',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-081_U.png',
@@ -4567,6 +4987,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-085',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね',
 			nameEn: 'Momosuzu Nene',
 			talents: ['nene'],
@@ -4580,7 +5001,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'I’m Gonna Do My Best!!!!!　20' }],
+			effects: [{ type: 'arts_1', text: 'I’m Gonna Do My Best!!!!!　20' }],
 			officialId: 948,
 			officialName: 'Momosuzu Nene',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-085_U.png',
@@ -4592,6 +5013,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-089',
 			isReprint: false,
+			isErrata: false,
 			name: 'ツートンカラーパソコン',
 			nameEn: 'Two-Tone PC',
 			talents: [],
@@ -4601,8 +5023,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 2 or more holomem on stage, each with only 1 color and is different color from each other.\n\nChoose 2 of your holomem on stage each with only 1 color and is different color from each other. Reveal 1 1st holomem with the same color as each of the chosen holomem other than Buzz from your deck, and add them to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 2 or more holomem on stage, each with only 1 color and is different color from each other.\n\nChoose 2 of your holomem on stage each with only 1 color and is different color from each other. Reveal 1 1st holomem with the same color as each of the chosen holomem other than Buzz from your deck, and add them to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 959,
 			officialName: 'Two-Tone PC',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-089_U.png',
@@ -4614,6 +5040,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-090',
 			isReprint: false,
+			isErrata: false,
 			name: '作業用パソコン',
 			nameEn: 'Work PC',
 			talents: [],
@@ -4623,8 +5050,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal 1 holomem and 1 [tool, mascot or fan] from among them, and add the revealed cards to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal 1 holomem and 1 [tool, mascot or fan] from among them, and add the revealed cards to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 960,
 			officialName: 'Work PC',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-090_U.png',
@@ -4636,6 +5067,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-091',
 			isReprint: false,
+			isErrata: false,
 			name: '限界飯',
 			nameEn: 'Struggle Meal',
 			talents: [],
@@ -4646,8 +5078,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#Food'],
-			abilityText:
-				'During this turn, 1 of your 〈Ichijou Ririka〉 requires -1 colorless for its Arts. You may only use 〈Struggle Meal〉 once a turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'During this turn, 1 of your 〈Ichijou Ririka〉 requires -1 colorless for its Arts. You may only use 〈Struggle Meal〉 once a turn.'
+				}
+			],
 			officialId: 961,
 			officialName: 'Struggle Meal',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-091_U.png',
@@ -4659,6 +5095,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-092',
 			isReprint: false,
+			isErrata: false,
 			name: 'ねぽらぼ',
 			nameEn: 'Nepolabo',
 			talents: [],
@@ -4668,8 +5105,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 5 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 5 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 962,
 			officialName: 'NePoLaBo',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-092_U.png',
@@ -4681,6 +5122,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-093',
 			isReprint: false,
+			isErrata: false,
 			name: 'ホロライブ2期生',
 			nameEn: 'hololive 2nd Generation',
 			talents: [],
@@ -4690,8 +5132,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 2 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 2 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 963,
 			officialName: 'hololive Gen 2',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-093_U.png',
@@ -4703,6 +5149,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-094',
 			isReprint: false,
+			isErrata: false,
 			name: 'まいたけダンス',
 			nameEn: 'Maitake Dance',
 			talents: [],
@@ -4713,8 +5160,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#Mushroom'],
-			abilityText:
-				'Choose 1 of your 〈Juufuutei Raden〉. You may reattach 1~2 cheers from your stage to the chosen holomem. If 3 or more cheers are attached to the chosen holomem, during this turn, the chosen holomem gets Arts+10.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Choose 1 of your 〈Juufuutei Raden〉. You may reattach 1~2 cheers from your stage to the chosen holomem. If 3 or more cheers are attached to the chosen holomem, during this turn, the chosen holomem gets Arts+10.'
+				}
+			],
 			officialId: 964,
 			officialName: 'Maitake Dance',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-094_U.png',
@@ -4726,6 +5177,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-095',
 			isReprint: false,
+			isErrata: false,
 			name: 'マスコットキャッチャー',
 			nameEn: 'Mascot Catcher',
 			talents: [],
@@ -4735,8 +5187,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'Reveal 1 mascot from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 mascot from your deck, and add it to hand. Then, shuffle the deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 965,
 			officialName: 'Mascot Catcher',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-095_U.png',
@@ -4748,6 +5204,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-096',
 			isReprint: false,
+			isErrata: false,
 			name: 'Advent',
 			nameEn: 'Advent',
 			talents: [],
@@ -4757,8 +5214,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Advent from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Advent from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 967,
 			officialName: 'Advent',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-096_U.png',
@@ -4770,6 +5231,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-097',
 			isReprint: false,
+			isErrata: false,
 			name: '緑の試験管',
 			nameEn: 'Green Test Tube',
 			talents: [],
@@ -4780,8 +5242,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ['#KOYO', 'LABO'],
-			abilityText:
-				'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater 〈Hakui Koyori〉\n\nDuring your main phase, you may archive 1 cheer from the holomem this tool is attached to:Set 1 of your resting holomem with #holoX to active.\n\nOnly 1 tool can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater 〈Hakui Koyori〉\n\nDuring your main phase, you may archive 1 cheer from the holomem this tool is attached to:Set 1 of your resting holomem with #holoX to active.\n\nOnly 1 tool can be attached to each of your holomem.'
+				}
+			],
 			officialId: 968,
 			officialName: 'Green Test Tube',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-097_U.png',
@@ -4793,6 +5259,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-098',
 			isReprint: false,
+			isErrata: false,
 			name: '鍛冶ハンマー',
 			nameEn: 'Smithing Hammer',
 			talents: [],
@@ -4803,8 +5270,12 @@ export const cards = {
 			cardSubType: 'tool',
 			isLimited: false,
 			tags: ["#Kaela's", 'Arms'],
-			abilityText:
-				'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater holomem with #IDGen 3\n\nThe holomem this tool is attached to gets Arts+10.\n\nOnly 1 tool can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater holomem with #IDGen 3\n\nThe holomem this tool is attached to gets Arts+10.\n\nOnly 1 tool can be attached to each of your holomem.'
+				}
+			],
 			officialId: 969,
 			officialName: 'Smithing Hammer',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-098_U.png',
@@ -4816,6 +5287,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-099',
 			isReprint: false,
+			isErrata: false,
 			name: '古代武器',
 			nameEn: 'Ancient Weapon',
 			talents: [],
@@ -4825,8 +5297,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			abilityText:
-				"During your opponent's turn, when the holomem this tool is attached to is downed, you may archive 1 card from your hand:Return this tool to hand.\n\n◆Additional ability if attached to 1st or greater 〈Anya Melfissa〉\n\nThe holomem this tool is attached to gets Arts+10 for each 〈Ancient Weapon〉 on your stage.\n\nOnly 1 tool can be attached to each of your holomem.",
+			effects: [
+				{
+					type: 'ability',
+					text: "During your opponent's turn, when the holomem this tool is attached to is downed, you may archive 1 card from your hand:Return this tool to hand.\n\n◆Additional ability if attached to 1st or greater 〈Anya Melfissa〉\n\nThe holomem this tool is attached to gets Arts+10 for each 〈Ancient Weapon〉 on your stage.\n\nOnly 1 tool can be attached to each of your holomem."
+				}
+			],
 			officialId: 970,
 			officialName: 'Ancient Weapon',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-099_U.png',
@@ -4838,6 +5314,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-105',
 			isReprint: false,
+			isErrata: false,
 			name: 'こよりの助手くん',
 			nameEn: "Koyori's Assistant",
 			talents: ['koyori'],
@@ -4848,8 +5325,12 @@ export const cards = {
 			cardSubType: 'fan',
 			isLimited: false,
 			tags: ['#KOYO', 'LABO'],
-			abilityText:
-				'When this fan is attached to holomem from hand or archive, you may reattach 1 cheer from your stage to the holomem this fan is attached to.\n\nYou may only attach this fan to your 〈Hakui Koyori〉, and you may attach any number of this fan per holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'When this fan is attached to holomem from hand or archive, you may reattach 1 cheer from your stage to the holomem this fan is attached to.\n\nYou may only attach this fan to your 〈Hakui Koyori〉, and you may attach any number of this fan per holomem.'
+				}
+			],
 			officialId: 976,
 			officialName: "Koyori's Assistants",
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-105_U.png',
@@ -4861,6 +5342,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP04-106',
 			isReprint: false,
+			isErrata: false,
 			name: '雪民',
 			nameEn: 'Yukimin',
 			talents: ['lamy'],
@@ -4870,8 +5352,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'fan',
 			isLimited: false,
-			abilityText:
-				"The holomem this fan is attached to deals +10 special damage to your opponent's center holomem.\n\nYou may only attach this fan to your 〈Yukihana Lamy〉, and you may attach any number of this fan per holomem.",
+			effects: [
+				{
+					type: 'ability',
+					text: "The holomem this fan is attached to deals +10 special damage to your opponent's center holomem.\n\nYou may only attach this fan to your 〈Yukihana Lamy〉, and you may attach any number of this fan per holomem."
+				}
+			],
 			officialId: 977,
 			officialName: 'Yukimin',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-106_U.png',
@@ -4883,6 +5369,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-008',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -4896,8 +5383,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Konkoyo~　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Konkoyo~　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 871,
 			officialName: 'Hakui Koyori',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-008_C.png',
@@ -4909,6 +5398,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-010',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -4922,9 +5412,9 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Assistants~ Are You Tired?　40' },
-				{ text: 'Will You Let Koyo Sleep Beside You?　60' }
+			effects: [
+				{ type: 'arts_1', text: 'Assistants~ Are You Tired?　40' },
+				{ type: 'arts_2', text: 'Will You Let Koyo Sleep Beside You?　60' }
 			],
 			officialId: 873,
 			officialName: 'Hakui Koyori',
@@ -4937,6 +5427,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-016',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ',
 			nameEn: 'Raora Panthera',
 			talents: ['raora'],
@@ -4950,12 +5441,13 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Ciaora　10\nIf your stage has 5 or less holomem, reveal 1 Spot holomem with #Justice from your deck, and you may place it on stage. Then, shuffle the deck.'
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 879,
 			officialName: 'Raora Panthera',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-016_C.png',
@@ -4967,6 +5459,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-017',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ',
 			nameEn: 'Raora Panthera',
 			talents: ['raora'],
@@ -4980,7 +5473,7 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Pink Panther of Justice　40' }],
+			effects: [{ type: 'arts_1', text: 'Pink Panther of Justice　40' }],
 			officialId: 880,
 			officialName: 'Raora Panthera',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-017_C.png',
@@ -4992,6 +5485,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-020',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -5005,11 +5499,11 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'The Juufuutei Family Are Still Apprentice Curtain Raisers!　20' },
-				{ text: 'I am Juufuutei Raden!　40' }
+			effects: [
+				{ type: 'arts_1', text: 'The Juufuutei Family Are Still Apprentice Curtain Raisers!　20' },
+				{ type: 'arts_2', text: 'I am Juufuutei Raden!　40' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 883,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-020_C.png',
@@ -5021,6 +5515,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-022',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -5034,7 +5529,10 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Knowledgeable Clapback　30' }, { text: 'Well, Something Like That　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'Knowledgeable Clapback　30' },
+				{ type: 'arts_2', text: 'Well, Something Like That　50' }
+			],
 			officialId: 885,
 			officialName: 'Juufuutei Raden',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-022_C.png',
@@ -5046,6 +5544,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-028',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン',
 			nameEn: 'Cecilia Immergreen',
 			talents: ['cecilia'],
@@ -5059,8 +5558,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Melody of Justice　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Melody of Justice　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 891,
 			officialName: 'Cecilia Immergreen',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-028_C.png',
@@ -5072,6 +5573,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-029',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン',
 			nameEn: 'Cecilia Immergreen',
 			talents: ['cecilia'],
@@ -5085,7 +5587,7 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'An Ancient Automaton　60' }],
+			effects: [{ type: 'arts_1', text: 'An Ancient Automaton　60' }],
 			officialId: 892,
 			officialName: 'Cecilia Immergreen',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-029_C.png',
@@ -5097,6 +5599,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-032',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -5110,8 +5613,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Kon-Riri　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Kon-Riri　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 895,
 			officialName: 'Ichijou Ririka',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-032_C.png',
@@ -5123,6 +5628,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-034',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Ichijou Ririka',
 			talents: ['ririka'],
@@ -5136,7 +5642,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: "Let's Dance　40" }, { text: 'Subscribe or Die!　60' }],
+			effects: [
+				{ type: 'arts_1', text: "Let's Dance　40" },
+				{ type: 'arts_2', text: 'Subscribe or Die!　60' }
+			],
 			officialId: 897,
 			officialName: 'Ichijou Ririka',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-034_C.png',
@@ -5148,6 +5657,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-039',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -5161,8 +5671,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Oha-Ela　20' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Oha-Ela　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 902,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-039_C.png',
@@ -5174,6 +5686,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-040',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -5187,7 +5700,10 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'When Life is Hard　30' }, { text: 'DAHLAH　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'When Life is Hard　30' },
+				{ type: 'arts_2', text: 'DAHLAH　50' }
+			],
 			officialId: 903,
 			officialName: 'Kaela Kovalskia',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-040_C.png',
@@ -5199,6 +5715,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-043',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -5212,12 +5729,13 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Lamyoohoo　20\nDeal 10 special damage to 1 of your opponent's holomem. However, your opponent's life does not reduce even if downed."
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 906,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-043_C.png',
@@ -5229,6 +5747,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-045',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -5242,7 +5761,10 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Lamy Later　30' }, { text: "I Can't Defeat the Boss~　50" }],
+			effects: [
+				{ type: 'arts_1', text: 'Lamy Later　30' },
+				{ type: 'arts_2', text: "I Can't Defeat the Boss~　50" }
+			],
 			officialId: 908,
 			officialName: 'Yukihana Lamy',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-045_C.png',
@@ -5254,6 +5776,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-050',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -5267,8 +5790,10 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Shiori~n!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Shiori~n!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 913,
 			officialName: 'Shiori Novella',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-050_C.png',
@@ -5280,6 +5805,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-051',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -5293,9 +5819,9 @@ export const cards = {
 			hp: 150,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: "Don't You Think That's a Wonderful Story?　30" },
-				{ text: 'Thirst for Knowledge　50' }
+			effects: [
+				{ type: 'arts_1', text: "Don't You Think That's a Wonderful Story?　30" },
+				{ type: 'arts_2', text: 'Thirst for Knowledge　50' }
 			],
 			officialId: 914,
 			officialName: 'Shiori Novella',
@@ -5308,6 +5834,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-054',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -5320,8 +5847,10 @@ export const cards = {
 			tags: ['#JP', '#holoX', '#Shooter'],
 			hp: 100,
 			bloomLevel: 'Debut',
-			arts: [{ text: 'See Me, Hear Me, All of You!!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'See Me, Hear Me, All of You!!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 917,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-054_C.png',
@@ -5333,6 +5862,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-056',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス(エラッタ前)',
 			nameEn: 'La+ Darknesss (Pre-errata)',
 			talents: ['laplus'],
@@ -5346,7 +5876,10 @@ export const cards = {
 			hp: 160,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'I Love Strawberries!　40' }, { text: 'Thank You, +mate!　70' }],
+			effects: [
+				{ type: 'arts_1', text: 'I Love Strawberries!　40' },
+				{ type: 'arts_2', text: 'Thank You, +mate!　70' }
+			],
 			officialId: 919,
 			officialName: 'La+ Darknesss',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-056_C.png',
@@ -5358,6 +5891,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-063',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -5371,8 +5905,10 @@ export const cards = {
 			hp: 110,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Bon-Bijou!　20' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Bon-Bijou!　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 926,
 			officialName: 'Koseki Bijou',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-063_C.png',
@@ -5384,6 +5920,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-064',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -5397,7 +5934,7 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Shining Jewel　30' }],
+			effects: [{ type: 'arts_1', text: 'Shining Jewel　30' }],
 			officialId: 927,
 			officialName: 'Koseki Bijou',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-064_C.png',
@@ -5409,6 +5946,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-067',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -5422,11 +5960,11 @@ export const cards = {
 			hp: 130,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'Ajimaru! Ajimaru!　20' },
-				{ text: "Sup! I'm Oozora Subaru from hololive 2nd Generation!!　60" }
+			effects: [
+				{ type: 'arts_1', text: 'Ajimaru! Ajimaru!　20' },
+				{ type: 'arts_2', text: "Sup! I'm Oozora Subaru from hololive 2nd Generation!!　60" },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 930,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-067_C.png',
@@ -5438,6 +5976,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-069',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -5451,7 +5990,10 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Good Morning Subaru　30' }, { text: "But I'm Sleepy　50" }],
+			effects: [
+				{ type: 'arts_1', text: 'Good Morning Subaru　30' },
+				{ type: 'arts_2', text: "But I'm Sleepy　50" }
+			],
 			officialId: 932,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-069_C.png',
@@ -5463,6 +6005,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-073',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ',
 			nameEn: 'Anya Melfissa',
 			talents: ['anya'],
@@ -5476,8 +6019,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Good Day!　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Good Day!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 936,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-073_C.png',
@@ -5489,6 +6034,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-075',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ',
 			nameEn: 'Anya Melfissa',
 			talents: ['anya'],
@@ -5502,7 +6048,10 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: "Devil's Invitation　30" }, { text: "Devil's Whisper　50" }],
+			effects: [
+				{ type: 'arts_1', text: "Devil's Invitation　30" },
+				{ type: 'arts_2', text: "Devil's Whisper　50" }
+			],
 			officialId: 938,
 			officialName: 'Anya Melfissa',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-075_C.png',
@@ -5514,6 +6063,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-079',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -5527,8 +6077,10 @@ export const cards = {
 			hp: 120,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: "hololive's Symbol of Purity　10" }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: "hololive's Symbol of Purity　10" },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 942,
 			officialName: 'Natsuiro Matsuri',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-079_C.png',
@@ -5540,6 +6092,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-080',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -5553,7 +6106,10 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Natsuiro Supporters　30' }, { text: 'Fight! Blood for Blood!　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'Natsuiro Supporters　30' },
+				{ type: 'arts_2', text: 'Fight! Blood for Blood!　50' }
+			],
 			officialId: 943,
 			officialName: 'Natsuiro Matsuri',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-080_C.png',
@@ -5565,6 +6121,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-083',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね',
 			nameEn: 'Momosuzu Nene',
 			talents: ['nene'],
@@ -5578,12 +6135,13 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'Kon-Nene~　10\nIf your stage has 5 or less holomem, reveal 1 Debut holomem with #Gen 5 from your deck, and you may place it on stage. Then, shuffle the deck.'
-				}
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
 			],
-			extra: 'You may include any number of this holomem in the deck',
 			officialId: 946,
 			officialName: 'Momosuzu Nene',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-083_C.png',
@@ -5595,6 +6153,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-084',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね',
 			nameEn: 'Momosuzu Nene',
 			talents: ['nene'],
@@ -5608,7 +6167,10 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'HAAAN　30' }, { text: 'Mata-Nene　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'HAAAN　30' },
+				{ type: 'arts_2', text: 'Mata-Nene　50' }
+			],
 			officialId: 947,
 			officialName: 'Momosuzu Nene',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-084_C.png',
@@ -5620,6 +6182,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-087',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム',
 			nameEn: 'Elizabeth Rose Bloodflame',
 			talents: ['bloodflame'],
@@ -5633,8 +6196,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ERB　20' }],
-			extra: 'This holomem cannot bloom',
+			effects: [
+				{ type: 'arts_1', text: 'ERB　20' },
+				{ type: 'extra', text: 'This holomem cannot bloom' }
+			],
 			officialId: 950,
 			officialName: 'Elizabeth Rose Bloodflame',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-087_C.png'
@@ -5645,6 +6210,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-088',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -5657,8 +6223,10 @@ export const cards = {
 			tags: ['#EN', '#Justice'],
 			hp: 130,
 			bloomLevel: 'Spot',
-			arts: [{ text: "Don't Get Mad at Me!　10" }],
-			extra: 'This holomem cannot bloom',
+			effects: [
+				{ type: 'arts_1', text: "Don't Get Mad at Me!　10" },
+				{ type: 'extra', text: 'This holomem cannot bloom' }
+			],
 			officialId: 951,
 			officialName: 'Gigi Murin',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-088_C.png',
@@ -5670,6 +6238,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-100',
 			isReprint: false,
+			isErrata: false,
 			name: 'ココロ',
 			nameEn: 'Kokoro',
 			talents: [],
@@ -5680,8 +6249,12 @@ export const cards = {
 			cardSubType: 'mascot',
 			isLimited: false,
 			tags: ['#KOYO', 'LABO'],
-			abilityText:
-				'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Hakui Koyori〉\n\nWhen the holomem this mascot is attached to collabs, during this turn, this holomem gets Arts+10.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Hakui Koyori〉\n\nWhen the holomem this mascot is attached to collabs, during this turn, this holomem gets Arts+10.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 971,
 			officialName: 'Kokoro',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-100_C.png',
@@ -5693,6 +6266,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-101',
 			isReprint: false,
+			isErrata: false,
 			name: 'だいふく',
 			nameEn: 'Daifuku',
 			talents: [],
@@ -5702,8 +6276,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈Yukihana Lamy〉\n\nThe holomem this mascot is attached to gets +20 HP.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈Yukihana Lamy〉\n\nThe holomem this mascot is attached to gets +20 HP.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 972,
 			officialName: 'Daifuku',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-101_C.png',
@@ -5715,6 +6293,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-102',
 			isReprint: false,
+			isErrata: false,
 			name: 'やめなー',
 			nameEn: 'Yamenaa',
 			talents: [],
@@ -5724,8 +6303,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater holomem with #Gen 5\n\n[Back Position Only]The holomem this mascot is attached to does not take damage from your opponent.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 1st or greater holomem with #Gen 5\n\n[Back Position Only]The holomem this mascot is attached to does not take damage from your opponent.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 973,
 			officialName: 'Yamena',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-102_C.png',
@@ -5737,6 +6320,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-103',
 			isReprint: false,
+			isErrata: false,
 			name: 'カラス',
 			nameEn: 'Crow',
 			talents: [],
@@ -5746,8 +6330,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈La+ Darknesss〉\n\n[Collab Position Only][1/Turn]During your main phase, you may roll a die once:If it is odd, move the holomem this mascot is attached to to the back position.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets Arts+10.\n\n◆Additional ability if attached to 〈La+ Darknesss〉\n\n[Collab Position Only][1/Turn]During your main phase, you may roll a die once:If it is odd, move the holomem this mascot is attached to to the back position.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 974,
 			officialName: 'Karasu',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-103_C.png',
@@ -5759,6 +6347,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP04-104',
 			isReprint: false,
+			isErrata: false,
 			name: 'スバルドダック',
 			nameEn: 'Subaruduck',
 			talents: ['subaru'],
@@ -5768,8 +6357,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				"The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Oozora Subaru〉\n\nWhile the total number of cheers on both players' stage is 10 or more, the holomem this mascot is attached to gets Arts+20.\n\nOnly 1 mascot can be attached to each of your holomem.",
+			effects: [
+				{
+					type: 'ability',
+					text: "The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Oozora Subaru〉\n\nWhile the total number of cheers on both players' stage is 10 or more, the holomem this mascot is attached to gets Arts+20.\n\nOnly 1 mascot can be attached to each of your holomem."
+				}
+			],
 			officialId: 975,
 			officialName: 'Subaru Duck',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hBP04-104_C.png',
@@ -5781,6 +6374,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-017',
 			isReprint: true,
+			isErrata: false,
 			name: 'マネちゃん(hBP04)',
 			nameEn: 'Mane-chan (hBP04)',
 			talents: [],
@@ -5790,8 +6384,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'staff',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 1 or more cards in hand excluding this card.\n\nReturn all of the cards in your hand to the deck and shuffle it. Then, draw 5 cards.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 958,
 			officialName: 'Manager-chan',
 			officialImage: '/wp-content/images/cardlist/hBP04/EN_hSD01-017_02_C.png',
@@ -5803,6 +6401,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY01-006',
 			isReprint: false,
+			isErrata: false,
 			name: '白エール(博衣こより)',
 			nameEn: 'White Cheer (Hakui Koyori)',
 			talents: ['koyori'],
@@ -5811,7 +6410,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY01-006_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp04',
@@ -5819,6 +6419,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY02-005',
 			isReprint: false,
+			isErrata: false,
 			name: '緑エール(アキ・ローゼンタール)',
 			nameEn: 'Green Cheer (Aki Rosenthal)',
 			talents: ['aki'],
@@ -5827,7 +6428,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY02-005_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp04',
@@ -5835,6 +6437,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY03-004',
 			isReprint: false,
+			isErrata: false,
 			name: '赤エール(鷹嶺ルイ)',
 			nameEn: 'Red Cheer (Takane Lui)',
 			talents: ['lui'],
@@ -5843,7 +6446,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY03-004_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp04',
@@ -5851,6 +6455,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY04-005',
 			isReprint: false,
+			isErrata: false,
 			name: '青エール(雪花ラミィ)',
 			nameEn: 'Blue Cheer (Yukihana Lamy)',
 			talents: ['lamy'],
@@ -5859,7 +6464,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-005_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp04',
@@ -5867,6 +6473,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY05-004',
 			isReprint: false,
+			isErrata: false,
 			name: '紫エール(ラプラス・ダークネス)',
 			nameEn: 'Purple Cheer (La+ Darknesss)',
 			talents: ['laplus'],
@@ -5875,7 +6482,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-004_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'hbp04',
@@ -5883,6 +6491,7 @@ export const cards = {
 			rarity: 'SY',
 			number: 'hY06-004',
 			isReprint: false,
+			isErrata: false,
 			name: '黄エール(大空スバル)',
 			nameEn: 'Yellow Cheer (Oozora Subaru)',
 			talents: ['subaru'],
@@ -5891,7 +6500,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY06-004_SY.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		}
 	]
 };

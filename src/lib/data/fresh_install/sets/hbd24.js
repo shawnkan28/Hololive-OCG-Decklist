@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-001',
 			isReprint: false,
+			isErrata: false,
 			name: 'パヴォリア・レイネ',
 			nameEn: 'Pavolia Reine',
 			talents: ['reine'],
@@ -26,7 +27,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -34,6 +36,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-002',
 			isReprint: false,
+			isErrata: false,
 			name: '獅白ぼたん',
 			nameEn: 'Shishiro Botan',
 			talents: ['botan'],
@@ -43,7 +46,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -51,6 +55,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-003',
 			isReprint: false,
+			isErrata: false,
 			name: '戌神ころね',
 			nameEn: 'Inugami Korone',
 			talents: ['korone'],
@@ -60,7 +65,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -68,6 +74,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-004',
 			isReprint: false,
+			isErrata: false,
 			name: '白上フブキ',
 			nameEn: 'Shirakami Fubuki',
 			talents: ['fubuki'],
@@ -77,7 +84,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -85,6 +93,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-005',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ',
 			nameEn: 'Himemori Luna',
 			talents: ['luna'],
@@ -94,7 +103,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -102,6 +112,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-006',
 			isReprint: false,
+			isErrata: false,
 			name: 'クレイジー・オリー',
 			nameEn: 'Kureiji Ollie',
 			talents: ['ollie'],
@@ -111,7 +122,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -119,6 +131,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-007',
 			isReprint: false,
+			isErrata: false,
 			name: 'ジジ・ムリン',
 			nameEn: 'Gigi Murin',
 			talents: ['gigi'],
@@ -128,7 +141,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -136,6 +150,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-008',
 			isReprint: false,
+			isErrata: false,
 			name: 'ベスティア・ゼータ',
 			nameEn: 'Vestia Zeta',
 			talents: ['zeta'],
@@ -145,7 +160,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -153,6 +169,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-009',
 			isReprint: false,
+			isErrata: false,
 			name: 'セシリア・イマーグリーン',
 			nameEn: 'Cecilia Immergreen',
 			talents: ['cecilia'],
@@ -162,7 +179,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -170,6 +188,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-010',
 			isReprint: false,
+			isErrata: false,
 			name: '雪花ラミィ',
 			nameEn: 'Yukihana Lamy',
 			talents: ['lamy'],
@@ -179,7 +198,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -187,6 +207,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-011',
 			isReprint: false,
+			isErrata: false,
 			name: 'ネリッサ・レイヴンクロフト',
 			nameEn: 'Nerissa Ravencroft',
 			talents: ['nerissa'],
@@ -196,7 +217,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -204,6 +226,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-012',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -213,7 +236,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -221,6 +245,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-013',
 			isReprint: false,
+			isErrata: false,
 			name: '紫咲シオン',
 			nameEn: 'Murasaki Shion',
 			talents: ['shion'],
@@ -230,7 +255,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -238,6 +264,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-014',
 			isReprint: false,
+			isErrata: false,
 			name: 'こぼ・かなえる',
 			nameEn: 'Kobo Kanaeru',
 			talents: ['kobo'],
@@ -247,7 +274,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -255,6 +283,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-015',
 			isReprint: false,
+			isErrata: false,
 			name: '百鬼あやめ',
 			nameEn: 'Nakiri Ayame',
 			talents: ['ayame'],
@@ -264,7 +293,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -272,6 +302,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-016',
 			isReprint: false,
+			isErrata: false,
 			name: '沙花叉クロヱ',
 			nameEn: 'Sakamata Chloe',
 			talents: ['chloe'],
@@ -281,7 +312,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -289,6 +321,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-017',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら',
 			nameEn: 'Usada Pekora',
 			talents: ['pekora'],
@@ -298,7 +331,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -306,6 +340,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-018',
 			isReprint: false,
+			isErrata: false,
 			name: 'アユンダ・リス',
 			nameEn: 'Ayunda Risu',
 			talents: ['risu'],
@@ -315,7 +350,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -323,6 +359,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-019',
 			isReprint: false,
+			isErrata: false,
 			name: '尾丸ポルカ',
 			nameEn: 'Omaru Polka',
 			talents: ['polka'],
@@ -332,7 +369,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -340,6 +378,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-020',
 			isReprint: false,
+			isErrata: false,
 			name: 'フワワ・アビスガード',
 			nameEn: 'Fuwawa Abyssgard',
 			talents: ['fuwawa'],
@@ -349,7 +388,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -357,6 +397,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-021',
 			isReprint: false,
+			isErrata: false,
 			name: 'モココ・アビスガード',
 			nameEn: 'Mococo Abyssgard',
 			talents: ['mococo'],
@@ -366,7 +407,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -374,6 +416,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-022',
 			isReprint: false,
+			isErrata: false,
 			name: '儒烏風亭らでん',
 			nameEn: 'Juufuutei Raden',
 			talents: ['raden'],
@@ -383,7 +426,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -391,6 +435,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-023',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -400,7 +445,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -408,6 +454,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-024',
 			isReprint: false,
+			isErrata: false,
 			name: 'ムーナ・ホシノヴァ',
 			nameEn: 'Moona Hoshinova',
 			talents: ['moona'],
@@ -417,7 +464,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -425,6 +473,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-025',
 			isReprint: false,
+			isErrata: false,
 			name: 'アキ・ローゼンタール',
 			nameEn: 'Aki Rosenthal',
 			talents: ['aki'],
@@ -434,7 +483,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -442,6 +492,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-026',
 			isReprint: false,
+			isErrata: false,
 			name: '猫又おかゆ',
 			nameEn: 'Nekomata Okayu',
 			talents: ['okayu'],
@@ -451,7 +502,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -459,6 +511,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-027',
 			isReprint: false,
+			isErrata: false,
 			name: '火威青',
 			nameEn: 'Hiodoshi Ao',
 			talents: ['ao'],
@@ -468,7 +521,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -476,6 +530,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-028',
 			isReprint: false,
+			isErrata: false,
 			name: 'ハコス・ベールズ',
 			nameEn: 'Hakos Baelz',
 			talents: ['baelz'],
@@ -485,7 +540,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -493,6 +549,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-029',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -502,7 +559,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -510,6 +568,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-030',
 			isReprint: false,
+			isErrata: false,
 			name: 'アーニャ・メルフィッサ',
 			nameEn: 'Anya Melfissa',
 			talents: ['anya'],
@@ -519,7 +578,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -527,6 +587,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-031',
 			isReprint: false,
+			isErrata: false,
 			name: 'オーロ・クロニー',
 			nameEn: 'Ouro Kronii',
 			talents: ['kronii'],
@@ -536,7 +597,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -544,6 +606,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-032',
 			isReprint: false,
+			isErrata: false,
 			name: '博衣こより',
 			nameEn: 'Hakui Koyori',
 			talents: ['koyori'],
@@ -553,7 +616,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -561,6 +625,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-033',
 			isReprint: false,
+			isErrata: false,
 			name: 'IRyS',
 			nameEn: 'IRyS',
 			talents: ['irys'],
@@ -570,7 +635,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -578,6 +644,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-034',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -587,7 +654,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -595,6 +663,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-035',
 			isReprint: false,
+			isErrata: false,
 			name: '桃鈴ねね',
 			nameEn: 'Momosuzu Nene',
 			talents: ['nene'],
@@ -604,7 +673,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -612,6 +682,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-036',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -621,7 +692,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -629,6 +701,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-037',
 			isReprint: false,
+			isErrata: false,
 			name: '森カリオペ',
 			nameEn: 'Mori Calliope',
 			talents: ['calliope'],
@@ -638,7 +711,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -646,6 +720,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-038',
 			isReprint: false,
+			isErrata: false,
 			name: '古石ビジュー',
 			nameEn: 'Koseki Bijou',
 			talents: ['bijou'],
@@ -655,7 +730,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -663,6 +739,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-039',
 			isReprint: false,
+			isErrata: false,
 			name: '音乃瀬奏',
 			nameEn: 'Otonose Kanade',
 			talents: ['kanade'],
@@ -672,7 +749,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -680,6 +758,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-040',
 			isReprint: false,
+			isErrata: false,
 			name: '天音かなた',
 			nameEn: 'Amane Kanata',
 			talents: ['kanata'],
@@ -689,7 +768,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -697,6 +777,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-041',
 			isReprint: false,
+			isErrata: false,
 			name: 'エリザベス・ローズ・ブラッドフレイム',
 			nameEn: 'Elizabeth Rose Bloodflame',
 			talents: ['bloodflame'],
@@ -706,7 +787,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -714,6 +796,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-042',
 			isReprint: false,
+			isErrata: false,
 			name: 'シオリ・ノヴェラ',
 			nameEn: 'Shiori Novella',
 			talents: ['novella'],
@@ -723,7 +806,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -731,6 +815,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-043',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラオーラ・パンテーラ',
 			nameEn: 'Raora Panthera',
 			talents: ['raora'],
@@ -740,7 +825,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -748,6 +834,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-044',
 			isReprint: false,
+			isErrata: false,
 			name: '一条莉々華',
 			nameEn: 'Rurine Luna',
 			talents: ['ririka'],
@@ -757,7 +844,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -765,6 +853,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-045',
 			isReprint: false,
+			isErrata: false,
 			name: 'ときのそら',
 			nameEn: 'Tokino Sora',
 			talents: ['sora'],
@@ -774,7 +863,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -782,6 +872,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-046',
 			isReprint: false,
+			isErrata: false,
 			name: '一伊那尓栖',
 			nameEn: "Ninomae Ina'nis",
 			talents: ['inanis'],
@@ -791,7 +882,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -799,6 +891,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-047',
 			isReprint: false,
+			isErrata: false,
 			name: 'ロボ子さん',
 			nameEn: 'Roboco-san',
 			talents: ['roboco'],
@@ -808,7 +901,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -816,6 +910,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-048',
 			isReprint: false,
+			isErrata: false,
 			name: 'ラプラス・ダークネス',
 			nameEn: 'La+ Darknesss',
 			talents: ['laplus'],
@@ -825,7 +920,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -833,6 +929,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-049',
 			isReprint: false,
+			isErrata: false,
 			name: '響咲リオナ',
 			nameEn: 'Hibiki Riona',
 			talents: ['riona'],
@@ -842,7 +939,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -850,6 +948,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-050',
 			isReprint: false,
+			isErrata: false,
 			name: '角巻わため',
 			nameEn: 'Tsunomaki Watame',
 			talents: ['watame'],
@@ -859,7 +958,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -867,6 +967,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-051',
 			isReprint: false,
+			isErrata: false,
 			name: '轟はじめ',
 			nameEn: 'Todoki Hajime',
 			talents: ['hajime'],
@@ -876,7 +977,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -884,6 +986,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-052',
 			isReprint: false,
+			isErrata: false,
 			name: '鷹嶺ルイ',
 			nameEn: 'Takane Lui',
 			talents: ['lui'],
@@ -893,7 +996,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -901,6 +1005,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-053',
 			isReprint: false,
+			isErrata: false,
 			name: '水宮枢',
 			nameEn: 'Mizumiya Su',
 			talents: ['su'],
@@ -910,7 +1015,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -918,6 +1024,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-054',
 			isReprint: false,
+			isErrata: false,
 			name: '風真いろは',
 			nameEn: 'Kazama Iroha',
 			talents: ['iroha'],
@@ -927,7 +1034,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -935,6 +1043,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-055',
 			isReprint: false,
+			isErrata: false,
 			name: 'AZKi',
 			nameEn: 'AZKi',
 			talents: ['azki'],
@@ -944,7 +1053,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -952,6 +1062,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-056',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -961,7 +1072,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -969,6 +1081,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-057',
 			isReprint: false,
+			isErrata: false,
 			name: '小鳥遊キアラ',
 			nameEn: 'Takanashi Kiara',
 			talents: ['kiara'],
@@ -978,7 +1091,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -986,6 +1100,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-058',
 			isReprint: false,
+			isErrata: false,
 			name: '輪堂千速',
 			nameEn: 'Rindo Chihaya',
 			talents: ['chisato'],
@@ -995,7 +1110,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1003,6 +1119,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-059',
 			isReprint: false,
+			isErrata: false,
 			name: 'アイラニ・イオフィフティーン',
 			nameEn: 'Airani Iofifteen',
 			talents: ['iofi'],
@@ -1012,7 +1129,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1020,6 +1138,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-060',
 			isReprint: false,
+			isErrata: false,
 			name: '虎金妃笑虎',
 			nameEn: 'Koganei Shoko',
 			talents: ['niko'],
@@ -1029,7 +1148,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1037,6 +1157,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-061',
 			isReprint: false,
+			isErrata: false,
 			name: '宝鐘マリン',
 			nameEn: 'Houshou Marine',
 			talents: ['marine'],
@@ -1046,7 +1167,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1054,6 +1176,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-062',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -1063,7 +1186,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1071,6 +1195,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-063',
 			isReprint: false,
+			isErrata: false,
 			name: '赤井はあと',
 			nameEn: 'Akai Haato',
 			talents: ['haato'],
@@ -1080,7 +1205,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1088,6 +1214,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-064',
 			isReprint: false,
+			isErrata: false,
 			name: '大神ミオ',
 			nameEn: 'Ookami Mio',
 			talents: ['mio'],
@@ -1097,7 +1224,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1105,6 +1233,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-065',
 			isReprint: false,
+			isErrata: false,
 			name: '綺々羅々ヴィヴィ',
 			nameEn: 'Kikirara Vivi',
 			talents: ['vivi'],
@@ -1114,7 +1243,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1122,6 +1252,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-066',
 			isReprint: false,
+			isErrata: false,
 			name: 'カエラ・コヴァルスキア',
 			nameEn: 'Kaela Kovalskia',
 			talents: ['kaela'],
@@ -1131,7 +1262,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		},
 		{
 			set: 'hbd24',
@@ -1139,6 +1271,7 @@ export const cards = {
 			rarity: 'P',
 			number: 'hBD24-067',
 			isReprint: false,
+			isErrata: false,
 			name: '夏色まつり',
 			nameEn: 'Natsuiro Matsuri',
 			talents: ['matsuri'],
@@ -1148,7 +1281,8 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			life: 5
+			life: 5,
+			effects: []
 		}
 	]
 };

@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD08-001',
 			isReprint: false,
+			isErrata: false,
 			name: '天音かなた',
 			nameEn: 'Amane Kanata',
 			talents: ['kanata'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'ホワイトマイク',
-				text: '[ホロパワー:-2]ホワイトマイク[ターンに1回]このターンの間、自分の白センターホロメンのアーツ+20。'
-			},
-			spOshiSkill: {
-				name: 'クイックガード',
-				text: '[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトマイク[ターンに1回]このターンの間、自分の白センターホロメンのアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-1]クイックガード[ゲームに1回]相手のターンで、自分の白ホロメンが相手からダメージを受ける時に使える:そのホロメン1人が受けるダメージ-20。'
+				}
+			],
 			officialId: 1138,
 			officialName: '天音かなた',
 			officialImage: '/wp-content/images/cardlist/hSD08/hSD08-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD08-004',
 			isReprint: false,
+			isErrata: false,
 			name: '天音かなた',
 			nameEn: 'Amane Kanata',
 			talents: ['kanata'],
@@ -59,8 +63,9 @@ export const cards = {
 			hp: 180,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'きみの背中に追いつけるように　120\n[ターンに1回]このアーツで相手のセンターホロメンをダウンさせた時、相手の2ndホロメン1人に特殊ダメージ40を与える。'
 				}
 			],
@@ -75,6 +80,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD08-003',
 			isReprint: false,
+			isErrata: false,
 			name: '天音かなた',
 			nameEn: 'Amane Kanata',
 			talents: ['kanata'],
@@ -88,8 +94,9 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'みんなのスパダリ　100+\n自分のステージの#サマーを持つホロメン1人につき、このアーツ+10。'
 				}
 			],
@@ -104,6 +111,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP03-093',
 			isReprint: true,
+			isErrata: false,
 			name: 'ホロライブ4期生(パラレル/SD08)',
 			nameEn: 'hololive 4th Generation',
 			talents: [],
@@ -113,8 +121,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 4 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 4 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 672,
 			officialName: 'hololive Gen 4',
 			officialImage: '/wp-content/images/cardlist/hBP03/EN_hBP03-093_U.png',
@@ -126,6 +138,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD08-002',
 			isReprint: false,
+			isErrata: false,
 			name: '天音かなた',
 			nameEn: 'Amane Kanata',
 			talents: ['kanata'],
@@ -139,7 +152,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '浴衣似合うでしょ　20' }],
+			effects: [{ type: 'arts_1', text: '浴衣似合うでしょ　20' }],
 			officialId: 1139,
 			officialName: '天音かなた',
 			officialImage: '/wp-content/images/cardlist/hSD08/hSD08-002_U.png',
@@ -151,6 +164,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD01-016',
 			isReprint: true,
+			isErrata: false,
 			name: '春先のどか(パラレル/SD08・SD09)',
 			nameEn: 'Harusaki Nodoka',
 			talents: [],
@@ -160,7 +174,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'staff',
 			isLimited: true,
-			abilityText: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Draw 3 cards from your deck.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 16,
 			officialName: 'Harusaki Nodoka',
 			officialImage: '/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png',
@@ -172,6 +191,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD08-005',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ',
 			nameEn: 'Himemori Luna',
 			talents: ['luna'],
@@ -185,7 +205,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'お祭りなのら　30' }],
+			effects: [{ type: 'arts_1', text: 'お祭りなのら　30' }],
 			officialId: 1142,
 			officialName: '姫森ルーナ',
 			officialImage: '/wp-content/images/cardlist/hSD08/hSD08-005_C.png',
@@ -197,6 +217,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD08-006',
 			isReprint: false,
+			isErrata: false,
 			name: '常闇トワ',
 			nameEn: 'Tokoyami Towa',
 			talents: ['towa'],
@@ -210,7 +231,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'トワに見惚れちゃった？　20' }],
+			effects: [{ type: 'arts_1', text: 'トワに見惚れちゃった？　20' }],
 			officialId: 1143,
 			officialName: '常闇トワ',
 			officialImage: '/wp-content/images/cardlist/hSD08/hSD08-006_C.png',
@@ -222,6 +243,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD08-007',
 			isReprint: false,
+			isErrata: false,
 			name: '角巻わため',
 			nameEn: 'Tsunomaki Watame',
 			talents: ['watame'],
@@ -235,7 +257,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'わたあめおいしいねぇ　10' }],
+			effects: [{ type: 'arts_1', text: 'わたあめおいしいねぇ　10' }],
 			officialId: 1144,
 			officialName: '角巻わため',
 			officialImage: '/wp-content/images/cardlist/hSD08/hSD08-007_C.png',

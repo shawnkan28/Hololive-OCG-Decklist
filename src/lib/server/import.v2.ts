@@ -1,7 +1,10 @@
 import { dev } from '$app/environment';
 
-import type { DB, TableName, SetFile, SQLCard } from './table';
+import type { DB, TableName, SetFile, SQLCard, Effects } from './table';
 import { isEmpty, insert, TABLENAMES, tableExists, getSetFiles } from './table';
+
+type CardAttribute = { card_id: string; a_id: string };
+type CardEffect = { card_id: string; effect_type_id: string; effect_text: string };
 
 export function importIfEmpty(db: DB) {
 	if (dev) {
@@ -32,7 +35,13 @@ function importCategories(db: DB) {
 		if (isEmpty(t, db)) {
 			// import specialized Tables
 			if (t === 'sets') insert(t, db, getSets());
-			else if (t === 'cards' || t === 'card_talents' || t === 'card_colors')
+			else if (
+				t === 'cards' ||
+				t === 'card_talents' ||
+				t === 'card_colors' ||
+				t === 'card_effects' ||
+				t === 'effects'
+			)
 				insert(t, db, mainData[t]);
 			// Generic Import statement
 			else insert(t, db);
@@ -54,9 +63,10 @@ function getSets() {
 // Then finally we need to link them up.
 function getMainTables() {
 	let results: SQLCard[] = [];
-	let card_talents: { card_id: string; a_id: string }[] = [];
-	let card_colors: { card_id: string; a_id: string }[] = [];
-	let effects: object[] = [];
+	let card_talents: CardAttribute[] = [];
+	let card_colors: CardAttribute[] = [];
+	let effects: Effects[] = [];
+	let card_effects: CardEffect[] = [];
 
 	// Get Card Table Data
 	const setContent: SetFile[] = getSetFiles('content') as SetFile[];
@@ -67,33 +77,41 @@ function getMainTables() {
 		}));
 
 		// Prcess each card item to extract data for link tables
-		const talentData: { card_id: string; a_id: string }[] = getArrayAttribute(cards, 'talents');
-		const cardColors: { card_id: string; a_id: string }[] = getArrayAttribute(cards, 'colors');
-		// const effectData: object[] = get
+		const talentData: CardAttribute[] = getArrayAttribute(cards, 'talents');
+		const cardColors: CardAttribute[] = getArrayAttribute(cards, 'colors');
+		const effectData: (Effects & { card_id: string })[] = getEffects(cards);
+		const cardEffect: CardEffect[] = effectData.map((e) => ({
+			card_id: e.card_id,
+			effect_type_id: e.effect_type_id,
+			effect_text: e.effect_text
+		}));
 
 		results = [...results, ...cards];
 		card_talents = [...card_talents, ...talentData];
 		card_colors = [...card_colors, ...cardColors];
+		effects = [...effects, ...effectData];
+		card_effects = [...card_effects, ...cardEffect];
 	}
 
 	// Get only unique cards with unique card number
 	results = [...new Map(results.map((c) => [c.number, c])).values()];
 	card_talents = [...new Map(card_talents.map((c) => [c.card_id, c])).values()];
 	card_colors = [...new Map(card_colors.map((c) => [c.card_id, c])).values()];
-
+	effects = [...new Map(effects.map((r) => [`${r.effect_text}|${r.effect_type_id}`, r])).values()];
+	card_effects = [...new Map(card_effects.map((c) => [c.card_id, c])).values()];
+	console.log(card_effects);
 	return {
 		cards: results,
 		card_talents,
-		card_colors
+		card_colors,
+		effects,
+		card_effects
 	};
 }
 
 // JSON object in sets fresh_install has arrays so to break down arrays like talents and colors, we can use this.
-function getArrayAttribute(
-	cards: SQLCard[],
-	type: 'colors' | 'talents'
-): { card_id: string; a_id: string }[] {
-	const talents: { card_id: string; a_id: string }[] = [];
+function getArrayAttribute(cards: SQLCard[], type: 'colors' | 'talents'): CardAttribute[] {
+	const talents: CardAttribute[] = [];
 	for (const c of cards) {
 		for (const t of c[type]) {
 			talents.push({
@@ -103,4 +121,19 @@ function getArrayAttribute(
 		}
 	}
 	return talents;
+}
+
+function getEffects(cards: SQLCard[]): (Effects & { card_id: string })[] {
+	const results: (Effects & { card_id: string })[] = [];
+	for (const c of cards) {
+		for (const e of c.effects) {
+			results.push({
+				card_id: c.number.toLowerCase(),
+				effect_text: e.text,
+				effect_type_id: e.type,
+				effect_ver: c.isErrata ? 2 : 1
+			});
+		}
+	}
+	return results;
 }

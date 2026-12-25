@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hY01-001',
 			isReprint: false,
+			isErrata: false,
 			name: '白エール(S仕様)',
 			nameEn: 'White Cheer (S仕様)',
 			talents: [],
@@ -25,7 +26,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY01-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -33,6 +35,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hY02-001',
 			isReprint: false,
+			isErrata: false,
 			name: '緑エール(S仕様)',
 			nameEn: 'Green Cheer (S仕様)',
 			talents: [],
@@ -41,7 +44,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY02-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -49,6 +53,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hY03-001',
 			isReprint: false,
+			isErrata: false,
 			name: '赤エール(S仕様)',
 			nameEn: 'Red Cheer (S仕様)',
 			talents: [],
@@ -57,7 +62,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY03-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -65,6 +71,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hY04-001',
 			isReprint: false,
+			isErrata: false,
 			name: '青エール(S仕様)',
 			nameEn: 'Blue Cheer (S仕様)',
 			talents: [],
@@ -73,7 +80,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -81,6 +89,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hY05-001',
 			isReprint: false,
+			isErrata: false,
 			name: '紫エール(S仕様)',
 			nameEn: 'Purple Cheer (S仕様)',
 			talents: [],
@@ -89,7 +98,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -97,6 +107,7 @@ export const cards = {
 			rarity: 'S',
 			number: 'hY06-001',
 			isReprint: false,
+			isErrata: false,
 			name: '黄エール(S仕様)',
 			nameEn: 'Yellow Cheer (S仕様)',
 			talents: [],
@@ -105,7 +116,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY06-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -113,6 +125,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hY01-001',
 			isReprint: false,
+			isErrata: false,
 			name: '白エール',
 			nameEn: 'White Cheer',
 			talents: [],
@@ -121,7 +134,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY01-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -129,6 +143,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hY02-001',
 			isReprint: false,
+			isErrata: false,
 			name: '緑エール',
 			nameEn: 'Green Cheer',
 			talents: [],
@@ -137,7 +152,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY02-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -145,6 +161,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hY03-001',
 			isReprint: false,
+			isErrata: false,
 			name: '赤エール',
 			nameEn: 'Red Cheer',
 			talents: [],
@@ -153,7 +170,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY03-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -161,6 +179,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hY04-001',
 			isReprint: false,
+			isErrata: false,
 			name: '青エール',
 			nameEn: 'Blue Cheer',
 			talents: [],
@@ -169,7 +188,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -177,6 +197,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hY05-001',
 			isReprint: false,
+			isErrata: false,
 			name: '紫エール',
 			nameEn: 'Purple Cheer',
 			talents: [],
@@ -185,7 +206,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY05-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		},
 		{
 			set: 'yell01',
@@ -193,6 +215,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hY06-001',
 			isReprint: false,
+			isErrata: false,
 			name: '黄エール',
 			nameEn: 'Yellow Cheer',
 			talents: [],
@@ -201,7 +224,8 @@ export const cards = {
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY06-001_C.png',
 			cardType: 'cheer',
 			cardSubType: null,
-			isLimited: false
+			isLimited: false,
+			effects: []
 		}
 	]
 };

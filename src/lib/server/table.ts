@@ -21,6 +21,12 @@ type TableSchema = {
 	index?: string;
 };
 
+export type Effects = {
+	effect_text: string;
+	effect_type_id: string;
+	effect_ver: number;
+};
+
 export type SQLCard = {
 	set: string;
 	setLabel: string;
@@ -33,6 +39,8 @@ export type SQLCard = {
 	url: string;
 	cardType: string;
 	image: string;
+	isErrata: boolean;
+	effects: { type: string; text: string }[];
 };
 export type SetFile = { set: { code: string }; cards: SQLCard[] };
 
@@ -151,6 +159,36 @@ const SCHEMA: Record<string, TableSchema> = {
 			);
 		`,
 		insert: `INSERT INTO card_colors (card_id, color_id) VALUES (@card_id, @a_id)`
+	},
+	effects: {
+		create: `
+			CREATE TABLE effects (
+				id INTEGER PRIMARY KEY AUTOINCREMENT,
+				effect_text TEXT NOT NULL,
+				effect_type_id TEXT NOT NULL,
+				effect_ver INTEGER NOT NULL DEFAULT 1,
+				FOREIGN KEY (effect_type_id) REFERENCES effect_types(id) ON DELETE RESTRICT
+			);
+		`,
+		insert: `
+			INSERT INTO effects (effect_text, effect_type_id, effect_ver) 
+			VALUES (@effect_text, @effect_type_id, @effect_ver)
+		`
+	},
+	card_effects: {
+		create: `
+			CREATE TABLE card_effects (
+				card_id TEXT NOT NULL,
+				effect_id INTEGER NOT NULL,
+				PRIMARY KEY (card_id, effect_id),
+				FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE CASCADE,
+				FOREIGN KEY (effect_id) REFERENCES effects(id) ON DELETE RESTRICT 
+			);
+		`,
+		insert: `
+			INSERT INTO card_effects (card_id, effect_id)
+			SELECT @card_id, id FROM effects WHERE effect_type_id = @effect_type_id AND effect_text = @effect_text
+		`
 	}
 };
 

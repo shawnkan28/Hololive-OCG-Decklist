@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD09-001',
 			isReprint: false,
+			isErrata: false,
 			name: '宝鐘マリン',
 			nameEn: 'Houshou Marine',
 			talents: ['marine'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'レッドマイク',
-				text: '[ホロパワー:-2]レッドマイク[ターンに1回]このターンの間、自分の赤センターホロメンのアーツ+20。'
-			},
-			spOshiSkill: {
-				name: 'さあ！もう一度！',
-				text: '[ホロパワー:-1]さあ！もう一度！[ゲームに1回]自分のアーカイブの赤ホロメン1枚を手札に戻す。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドマイク[ターンに1回]このターンの間、自分の赤センターホロメンのアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-1]さあ！もう一度！[ゲームに1回]自分のアーカイブの赤ホロメン1枚を手札に戻す。'
+				}
+			],
 			officialId: 1147,
 			officialName: '宝鐘マリン',
 			officialImage: '/wp-content/images/cardlist/hSD09/hSD09-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD09-004',
 			isReprint: false,
+			isErrata: false,
 			name: '宝鐘マリン',
 			nameEn: 'Houshou Marine',
 			talents: ['marine'],
@@ -59,11 +63,13 @@ export const cards = {
 			hp: 200,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: '3期生の絆　60\n自分のステージに〈宝鐘マリン〉以外の#3期生を持つホロメンがいるなら、自分のデッキを1枚引く。'
 				},
 				{
+					type: 'arts_2',
 					text: 'キミたちと水平線の向こう側へ　120\n相手のセンターホロメンとコラボホロメンに、自分のステージの異なるカード名の#3期生を持つホロメン1人につき、特殊ダメージ10を与える。'
 				}
 			],
@@ -78,6 +84,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD09-003',
 			isReprint: false,
+			isErrata: false,
 			name: '宝鐘マリン',
 			nameEn: 'Houshou Marine',
 			talents: ['marine'],
@@ -91,8 +98,10 @@ export const cards = {
 			hp: 240,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'マリンに任せろってマジで　50' }],
-			extra: 'このホロメンがダウンした時、自分のライフ-2',
+			effects: [
+				{ type: 'arts_1', text: 'マリンに任せろってマジで　50' },
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			],
 			officialId: 1149,
 			officialName: '宝鐘マリン',
 			officialImage: '/wp-content/images/cardlist/hSD09/hSD09-003_R.png',
@@ -104,6 +113,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hBP02-085',
 			isReprint: true,
+			isErrata: false,
 			name: 'HOLOLIVE FANTASY(パラレル/SD09)',
 			nameEn: 'HOLOLIVE FANTASY',
 			talents: [],
@@ -113,8 +123,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 3 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of holomem with #Gen 3 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 385,
 			officialName: 'HOLOLIVE FANTASY',
 			officialImage: '/wp-content/images/cardlist/hBP02/EN_hBP02-085_U.png',
@@ -126,6 +140,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD09-002',
 			isReprint: false,
+			isErrata: false,
 			name: '宝鐘マリン',
 			nameEn: 'Houshou Marine',
 			talents: ['marine'],
@@ -139,7 +154,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '船長も一緒にい・か・が？　20' }],
+			effects: [{ type: 'arts_1', text: '船長も一緒にい・か・が？　20' }],
 			officialId: 1148,
 			officialName: '宝鐘マリン',
 			officialImage: '/wp-content/images/cardlist/hSD09/hSD09-002_U.png',
@@ -151,6 +166,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD09-005',
 			isReprint: false,
+			isErrata: false,
 			name: '白銀ノエル',
 			nameEn: 'Shirogane Noel',
 			talents: ['noel'],
@@ -164,7 +180,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '夏が来たぞー！　20' }],
+			effects: [{ type: 'arts_1', text: '夏が来たぞー！　20' }],
 			officialId: 1151,
 			officialName: '白銀ノエル',
 			officialImage: '/wp-content/images/cardlist/hSD09/hSD09-005_C.png',
@@ -176,6 +192,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD09-006',
 			isReprint: false,
+			isErrata: false,
 			name: '兎田ぺこら',
 			nameEn: 'Usada Pekora',
 			talents: ['pekora'],
@@ -189,7 +206,7 @@ export const cards = {
 			hp: 90,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'ご注文のかき氷ぺこ！　10' }],
+			effects: [{ type: 'arts_1', text: 'ご注文のかき氷ぺこ！　10' }],
 			officialId: 1152,
 			officialName: '兎田ぺこら',
 			officialImage: '/wp-content/images/cardlist/hSD09/hSD09-006_C.png',
@@ -201,6 +218,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD09-007',
 			isReprint: false,
+			isErrata: false,
 			name: '不知火フレア',
 			nameEn: 'Shiranui Flare',
 			talents: ['flare'],
@@ -214,7 +232,7 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '冷たいものお待ちどうさま♪　80' }],
+			effects: [{ type: 'arts_1', text: '冷たいものお待ちどうさま♪　80' }],
 			officialId: 1153,
 			officialName: '不知火フレア',
 			officialImage: '/wp-content/images/cardlist/hSD09/hSD09-007_C.png',

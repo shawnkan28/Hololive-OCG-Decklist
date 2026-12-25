@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD17-001',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 4,
-			oshiSkill: {
-				name: '張り切ってがんばろーー!!!',
-				text: '[ホロパワー:-3]張り切ってがんばろーー!!![ターンに1回]自分のエールデッキの上から1枚を自分のホロメンに送る。'
-			},
-			spOshiSkill: {
-				name: '流れ星',
-				text: '[ホロパワー:-2]流れ星[ゲームに1回]自分のセンターホロメンが〈星街すいせい〉なら、相手のバックホロメン1人に特殊ダメージ50を与える。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-3]張り切ってがんばろーー!!![ターンに1回]自分のエールデッキの上から1枚を自分のホロメンに送る。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]流れ星[ゲームに1回]自分のセンターホロメンが〈星街すいせい〉なら、相手のバックホロメン1人に特殊ダメージ50を与える。'
+				}
+			],
 			officialId: 2098,
 			officialName: '星街すいせい',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD17-009',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -59,7 +63,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'キラキラの向こう側へ　110' }],
+			effects: [{ type: 'arts_1', text: 'キラキラの向こう側へ　110' }],
 			officialId: 2106,
 			officialName: '星街すいせい',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-009_RR.png',
@@ -71,6 +75,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD17-008',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -84,7 +89,12 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'あなたの一番星　40\n相手のバックホロメン1人に特殊ダメージ10を与える。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'あなたの一番星　40\n相手のバックホロメン1人に特殊ダメージ10を与える。'
+				}
+			],
 			officialId: 2105,
 			officialName: '星街すいせい',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-008_R.png',
@@ -96,6 +106,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD17-005',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -109,8 +120,9 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'よーし、レッスン開始だー！　20\n相手のバックホロメン1人に特殊ダメージ10を与える。'
 				}
 			],
@@ -125,6 +137,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD17-007',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -138,7 +151,7 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'バレンタイン……か……　30' }],
+			effects: [{ type: 'arts_1', text: 'バレンタイン……か……　30' }],
 			officialId: 2104,
 			officialName: '星街すいせい',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-007_U.png',
@@ -150,6 +163,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-104',
 			isReprint: true,
+			isErrata: false,
 			name: 'ふつうのパソコン(パラレル/hSD17 星街すいせい)',
 			nameEn: 'Regular PC',
 			talents: [],
@@ -159,8 +173,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
 			officialId: 18,
 			officialName: 'Normal PC',
 			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
@@ -172,6 +190,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD17-002',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -185,7 +204,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'バーチャルアイドル・星街すいせい　20' }],
+			effects: [{ type: 'arts_1', text: 'バーチャルアイドル・星街すいせい　20' }],
 			officialId: 2099,
 			officialName: '星街すいせい',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-002_C.png',
@@ -197,6 +216,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD17-003',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -210,7 +230,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '今日もあなたのそばに -すいせい-　30' }],
+			effects: [{ type: 'arts_1', text: '今日もあなたのそばに -すいせい-　30' }],
 			officialId: 2100,
 			officialName: '星街すいせい',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-003_C.png'
@@ -221,6 +241,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD17-004',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -234,7 +255,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '私だけの輝き　20' }],
+			effects: [{ type: 'arts_1', text: '私だけの輝き　20' }],
 			officialId: 2101,
 			officialName: '星街すいせい',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-004_C.png',
@@ -246,6 +267,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD17-006',
 			isReprint: false,
+			isErrata: false,
 			name: '星街すいせい',
 			nameEn: 'Hoshimachi Suisei',
 			talents: ['suisei'],
@@ -259,7 +281,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'そろそろ始まるよ！　30' }, { text: 'みんな準備はできてる？　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'そろそろ始まるよ！　30' },
+				{ type: 'arts_2', text: 'みんな準備はできてる？　50' }
+			],
 			officialId: 2103,
 			officialName: '星街すいせい',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-006_C.png',
@@ -271,6 +296,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD17-010',
 			isReprint: false,
+			isErrata: false,
 			name: 'ステラ',
 			nameEn: 'Stella',
 			talents: [],
@@ -280,8 +306,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			abilityText:
-				'相手のDebut以外のバックホロメン1人に特殊ダメージ20を与える。自分の〈ステラ〉はターンに1回しか使えない。',
+			effects: [
+				{
+					type: 'ability',
+					text: '相手のDebut以外のバックホロメン1人に特殊ダメージ20を与える。自分の〈ステラ〉はターンに1回しか使えない。'
+				}
+			],
 			officialId: 2107,
 			officialName: 'ステラ',
 			officialImage: '/wp-content/images/cardlist/hSD17/hSD17-010_C.png',

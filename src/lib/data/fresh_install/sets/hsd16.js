@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD16-001',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 4,
-			oshiSkill: {
-				name: '35Pこっちこっちー',
-				text: '[ホロパワー:-2]35Pこっちこっちー[ターンに1回]自分の〈35P〉が付いているホロメンがいるなら、自分のデッキを1枚引く。'
-			},
-			spOshiSkill: {
-				name: '35Pいくぞー！',
-				text: '[ホロパワー:-2]35Pいくぞー！[ゲームに1回]自分のファンが付いている〈さくらみこ〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+50。'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]35Pこっちこっちー[ターンに1回]自分の〈35P〉が付いているホロメンがいるなら、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]35Pいくぞー！[ゲームに1回]自分のファンが付いている〈さくらみこ〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+50。'
+				}
+			],
 			officialId: 2088,
 			officialName: 'さくらみこ',
 			officialImage: '/wp-content/images/cardlist/hSD16/hSD16-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD16-009',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -59,7 +63,7 @@ export const cards = {
 			hp: 170,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [{ text: 'この瞬間を見せてあげたいなって　100' }],
+			effects: [{ type: 'arts_1', text: 'この瞬間を見せてあげたいなって　100' }],
 			officialId: 2096,
 			officialName: 'さくらみこ',
 			officialImage: '/wp-content/images/cardlist/hSD16/hSD16-009_RR.png',
@@ -71,6 +75,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD16-008',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -84,7 +89,7 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'いっぱい遊ぼっ　30' }],
+			effects: [{ type: 'arts_1', text: 'いっぱい遊ぼっ　30' }],
 			officialId: 2095,
 			officialName: 'さくらみこ',
 			officialImage: '/wp-content/images/cardlist/hSD16/hSD16-008_R.png',
@@ -96,6 +101,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD16-005',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -109,7 +115,12 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: '桜風ランニング　20\nサイコロを1回振る。3か5なら、自分のデッキを1枚引く。' }],
+			effects: [
+				{
+					type: 'arts_1',
+					text: '桜風ランニング　20\nサイコロを1回振る。3か5なら、自分のデッキを1枚引く。'
+				}
+			],
 			officialId: 2092,
 			officialName: 'さくらみこ',
 			officialImage: '/wp-content/images/cardlist/hSD16/hSD16-005_U.png',
@@ -121,6 +132,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD16-007',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -134,8 +146,9 @@ export const cards = {
 			hp: 130,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: 'みこの耳かきスキルに蕩けちゃえ　30+\n[センターポジション限定]サイコロを1回振る。3か5なら、このアーツ+10。'
 				}
 			],
@@ -150,6 +163,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hBP01-104',
 			isReprint: true,
+			isErrata: false,
 			name: 'ふつうのパソコン(パラレル/hSD16 さくらみこ)',
 			nameEn: 'Regular PC',
 			talents: [],
@@ -159,8 +173,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			abilityText:
-				'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Reveal 1 Debut holomem from your deck, and place it on Stage. Then, shuffle the deck.'
+				}
+			],
 			officialId: 18,
 			officialName: 'Normal PC',
 			officialImage: '/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png',
@@ -172,6 +190,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD16-002',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -185,7 +204,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'さくらみこだよ～　20' }],
+			effects: [{ type: 'arts_1', text: 'さくらみこだよ～　20' }],
 			officialId: 2089,
 			officialName: 'さくらみこ',
 			officialImage: '/wp-content/images/cardlist/hSD16/hSD16-002_C.png',
@@ -197,6 +216,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD16-003',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -210,7 +230,7 @@ export const cards = {
 			hp: 70,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'エリート巫女アイドル！ さくらみこだよ～　30' }],
+			effects: [{ type: 'arts_1', text: 'エリート巫女アイドル！ さくらみこだよ～　30' }],
 			officialId: 2090,
 			officialName: 'さくらみこ',
 			officialImage: '/wp-content/images/cardlist/hSD16/hSD16-003_C.png'
@@ -221,6 +241,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD16-004',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -234,7 +255,7 @@ export const cards = {
 			hp: 80,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'でゃまれ！　20' }],
+			effects: [{ type: 'arts_1', text: 'でゃまれ！　20' }],
 			officialId: 2091,
 			officialName: 'さくらみこ',
 			officialImage: '/wp-content/images/cardlist/hSD16/hSD16-004_C.png',
@@ -246,6 +267,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD16-006',
 			isReprint: false,
+			isErrata: false,
 			name: 'さくらみこ',
 			nameEn: 'Sakura Miko',
 			talents: ['miko'],
@@ -259,7 +281,10 @@ export const cards = {
 			hp: 140,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'みんなみててにぇ　20' }, { text: 'いっくぞぉおおおお　50' }],
+			effects: [
+				{ type: 'arts_1', text: 'みんなみててにぇ　20' },
+				{ type: 'arts_2', text: 'いっくぞぉおおおお　50' }
+			],
 			officialId: 2093,
 			officialName: 'さくらみこ',
 			officialImage: '/wp-content/images/cardlist/hSD16/hSD16-006_C.png',

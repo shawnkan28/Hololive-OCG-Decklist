@@ -17,6 +17,7 @@ export const cards = {
 			rarity: 'OC',
 			number: 'hSD04-001',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -27,14 +28,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			oshiSkill: {
-				name: 'Purple Microphone',
-				text: '[holo Power：-2]Purple Microphone[1/Turn]During this turn, your purple center holomem gets Arts+20.'
-			},
-			spOshiSkill: {
-				name: 'Card Change',
-				text: '[holo Power：-1]Card Change[1/Game]Draw 2 cards, and archive 1 card from hand.'
-			},
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[holo Power：-2]Purple Microphone[1/Turn]During this turn, your purple center holomem gets Arts+20.'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[holo Power：-1]Card Change[1/Game]Draw 2 cards, and archive 1 card from hand.'
+				}
+			],
 			officialId: 544,
 			officialName: 'Yuzuki Choco',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-001_OC.png',
@@ -46,6 +49,7 @@ export const cards = {
 			rarity: 'RR',
 			number: 'hSD04-009',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -59,9 +63,9 @@ export const cards = {
 			hp: 190,
 			bloomLevel: '2nd',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: '33… 22… 11…　50' },
-				{ text: 'Act-　60+\nThis Arts gets +40 for each event you used this turn.' }
+			effects: [
+				{ type: 'arts_1', text: '33… 22… 11…　50' },
+				{ type: 'arts_2', text: 'Act-　60+\nThis Arts gets +40 for each event you used this turn.' }
 			],
 			officialId: 552,
 			officialName: 'Yuzuki Choco',
@@ -74,6 +78,7 @@ export const cards = {
 			rarity: 'R',
 			number: 'hSD04-008',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -87,13 +92,14 @@ export const cards = {
 			hp: 230,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [
-				{ text: 'I Worked Hard to Make This　40' },
+			effects: [
+				{ type: 'arts_1', text: 'I Worked Hard to Make This　40' },
 				{
+					type: 'arts_2',
 					text: 'Bon Appétit　60+\nYou may return 1 event with #Food from your archive to hand:This Arts gets +20.'
-				}
+				},
+				{ type: 'extra', text: 'If this holomem is downed, you get life-2' }
 			],
-			extra: 'If this holomem is downed, you get life-2',
 			officialId: 551,
 			officialName: 'Yuzuki Choco',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-008_R.png',
@@ -105,6 +111,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD04-004',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -118,7 +125,7 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Eat a Lot, Okay♡　20' }],
+			effects: [{ type: 'arts_1', text: 'Eat a Lot, Okay♡　20' }],
 			officialId: 547,
 			officialName: 'Yuzuki Choco',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-004_U.png',
@@ -130,6 +137,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD04-007',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -143,7 +151,9 @@ export const cards = {
 			hp: 110,
 			bloomLevel: '1st',
 			batonPass: ['colorless'],
-			arts: [{ text: 'I Love You! Mwah♡　30\nRestore 20 HP to 1 of your back holomem.' }],
+			effects: [
+				{ type: 'arts_1', text: 'I Love You! Mwah♡　30\nRestore 20 HP to 1 of your back holomem.' }
+			],
 			officialId: 550,
 			officialName: 'Yuzuki Choco',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-007_U.png'
@@ -154,6 +164,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD04-010',
 			isReprint: false,
+			isErrata: false,
 			name: '大空スバル',
 			nameEn: 'Oozora Subaru',
 			talents: ['subaru'],
@@ -167,8 +178,10 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [{ text: "I'll Make You Draw the Hell Lottery　20" }],
-			extra: 'This holomem cannot bloom',
+			effects: [
+				{ type: 'arts_1', text: "I'll Make You Draw the Hell Lottery　20" },
+				{ type: 'extra', text: 'This holomem cannot bloom' }
+			],
 			officialId: 553,
 			officialName: 'Oozora Subaru',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-010_U.png'
@@ -179,6 +192,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD04-011',
 			isReprint: false,
+			isErrata: false,
 			name: '姫森ルーナ',
 			nameEn: 'Himemori Luna',
 			talents: ['luna'],
@@ -192,8 +206,10 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Spot',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Nna~~~~~~~~　10' }],
-			extra: 'This holomem cannot bloom',
+			effects: [
+				{ type: 'arts_1', text: 'Nna~~~~~~~~　10' },
+				{ type: 'extra', text: 'This holomem cannot bloom' }
+			],
 			officialId: 554,
 			officialName: 'Himemori Luna',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-011_U.png'
@@ -204,6 +220,7 @@ export const cards = {
 			rarity: 'U',
 			number: 'hSD04-012',
 			isReprint: false,
+			isErrata: false,
 			name: 'スバちょこルーナ',
 			nameEn: 'SubaChocoLuna',
 			talents: [],
@@ -213,8 +230,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			abilityText:
-				'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Oozora Subaru〉, 〈Yuzuki Choco〉 and 〈Himemori Luna〉 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'This card can only be used if you have 6 or less cards in hand excluding this card.\n\nLook at the top 4 cards of your deck. Reveal any number of 〈Oozora Subaru〉, 〈Yuzuki Choco〉 and 〈Himemori Luna〉 from among them, and add the revealed holomem to hand. Then, return the remaining cards to the bottom of the deck in any order.\n\nLIMITED：Usable only 1 per turn.'
+				}
+			],
 			officialId: 555,
 			officialName: 'SubaChocoLuna',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-012_U.png',
@@ -226,6 +247,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD04-002',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -239,8 +261,10 @@ export const cards = {
 			hp: 100,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'Nurse of the Underworld　30' }],
-			extra: 'You may include any number of this holomem in the deck',
+			effects: [
+				{ type: 'arts_1', text: 'Nurse of the Underworld　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 545,
 			officialName: 'Yuzuki Choco',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-002_C.png'
@@ -251,6 +275,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD04-003',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -264,7 +289,7 @@ export const cards = {
 			hp: 60,
 			bloomLevel: 'Debut',
 			batonPass: ['colorless'],
-			arts: [{ text: 'My Cute Students~　30' }],
+			effects: [{ type: 'arts_1', text: 'My Cute Students~　30' }],
 			officialId: 546,
 			officialName: 'Yuzuki Choco',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-003_C.png',
@@ -276,6 +301,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD04-005',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -288,7 +314,10 @@ export const cards = {
 			tags: ['#JP', '#Gen 2', '#Cooking'],
 			hp: 140,
 			bloomLevel: '1st',
-			arts: [{ text: 'Good Workolate……　20' }, { text: 'Nom~ (Mwah)　40' }],
+			effects: [
+				{ type: 'arts_1', text: 'Good Workolate……　20' },
+				{ type: 'arts_2', text: 'Nom~ (Mwah)　40' }
+			],
 			officialId: 548,
 			officialName: 'Yuzuki Choco',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-005_C.png',
@@ -300,6 +329,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD04-006',
 			isReprint: false,
+			isErrata: false,
 			name: '癒月ちょこ',
 			nameEn: 'Yuzuki Choco',
 			talents: ['choco'],
@@ -312,8 +342,9 @@ export const cards = {
 			tags: ['#JP', '#Gen 2', '#Cooking'],
 			hp: 130,
 			bloomLevel: '1st',
-			arts: [
+			effects: [
 				{
+					type: 'arts_1',
 					text: "Forbidden Kiss　30\nWhen this Arts deals damage to your opponent's holomem, restore 10 HP to this holomem for every 10 damage dealt."
 				}
 			],
@@ -328,6 +359,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD04-013',
 			isReprint: false,
+			isErrata: false,
 			name: 'ちょこのオムライス',
 			nameEn: "Choco's Omurice",
 			talents: [],
@@ -338,8 +370,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: false,
 			tags: ['#Food'],
-			abilityText:
-				'Choose 1 of your holomem. Restore 20 HP to the chosen holomem. Then, if your stage has a holomem with #Cooking, during this turn, the chosen holomem gets Arts+20.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'Choose 1 of your holomem. Restore 20 HP to the chosen holomem. Then, if your stage has a holomem with #Cooking, during this turn, the chosen holomem gets Arts+20.'
+				}
+			],
 			officialId: 556,
 			officialName: "Choco's Omurice",
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-013_C.png',
@@ -351,6 +387,7 @@ export const cards = {
 			rarity: 'C',
 			number: 'hSD04-014',
 			isReprint: false,
+			isErrata: false,
 			name: 'しょこら',
 			nameEn: 'Chocolat',
 			talents: [],
@@ -360,8 +397,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'mascot',
 			isLimited: false,
-			abilityText:
-				'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Yuzuki Choco〉\n\nWhen the holomem this mascot is attached to blooms, restore 20 HP to this holomem.\n\nOnly 1 mascot can be attached to each of your holomem.',
+			effects: [
+				{
+					type: 'ability',
+					text: 'The holomem this mascot is attached to gets +20 HP.\n\n◆Additional ability if attached to 〈Yuzuki Choco〉\n\nWhen the holomem this mascot is attached to blooms, restore 20 HP to this holomem.\n\nOnly 1 mascot can be attached to each of your holomem.'
+				}
+			],
 			officialId: 557,
 			officialName: 'Chocolat',
 			officialImage: '/wp-content/images/cardlist/hSD04/EN_hSD04-014_C.png',
