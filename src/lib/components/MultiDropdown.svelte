@@ -22,8 +22,13 @@
 	} = $props();
 
 	let root: HTMLElement;
+	let searchInput = $state<HTMLInputElement | null>(null);
 	let isExpanded = $state(false);
 	let searchText = $state('');
+
+	$effect(() => {
+		if (isExpanded) searchInput?.focus();
+	});
 
 	function onDocumentClick(event: MouseEvent) {
 		if (isExpanded && root && !root.contains(event.target as Node)) {
@@ -66,7 +71,7 @@
 	{#if isExpanded}
 		<div class="g-dropdown-panel">
 			<div>
-				<input type="text" {placeholder} bind:value={searchText} />
+				<input type="text" {placeholder} bind:value={searchText} bind:this={searchInput} />
 			</div>
 			<div class="g-dropdown-panel-list">
 				{#each elements.filter((e) => e.label
