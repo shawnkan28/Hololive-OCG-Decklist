@@ -29,6 +29,18 @@
 			location = '';
 			quantity = '';
 			owned = '';
+
+			fetch(`/api/${printing_id}`, { method: 'GET' })
+				.then((r) => {
+					return r.json();
+				})
+				.then((c: DisplayModal) => {
+					card = c;
+				});
+
+			// const formData = new FormData();
+			// formData.append('printing_id', String(printing_id));
+			// fetch('?/getCard', { method: 'POST', body: formData }).then((r) => r.json());
 		}
 	});
 

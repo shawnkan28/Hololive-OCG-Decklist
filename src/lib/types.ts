@@ -31,8 +31,8 @@ export type DisplayCard = {
 };
 // This is used to identify fields that can be edited by users.
 export type DisplayModal = DisplayCard & {
-	effect_text: string;
-}
+	effects: { effect_text: string; effect_type_id: string }[];
+};
 export type Card = {
 	id: number;
 	set_id: string;
