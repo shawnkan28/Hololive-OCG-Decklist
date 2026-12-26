@@ -1,6 +1,13 @@
 import db from './db';
 import type { DisplayCard } from '$lib/types';
 
+type Props = {
+	page_size?: number;
+	start_num?: number;
+	rarities?: string[];
+	search_text?: string;
+};
+
 // Sql statement that loads when server initialize so that subsequent calls will be quick and doesnt
 // consume much in memory. This process just allows the sql server to check if query is valid, it doesnt run it.
 const gallery_stmt = db.prepare(`		
@@ -9,7 +16,9 @@ const gallery_stmt = db.prepare(`
 		printings.id AS printing_id, sets.label AS set_label,
 		sets.color AS set_color,
 		cards.card_number, JSON_GROUP_ARRAY(cards.color) AS color_id_json 
+		
 		FROM printings 
+		
 		LEFT JOIN (
 			SELECT 
 				cards.id AS card_id, colors.hex AS color, 
@@ -22,7 +31,10 @@ const gallery_stmt = db.prepare(`
 		LEFT JOIN printing_sets ON printing_sets.printing_id = printings.id
 		LEFT JOIN sets ON sets.id = printing_sets.set_id
 		LEFT JOIN rarities ON rarities.id = printings.rarity_id
+		
 		WHERE (@rarities IS NULL OR rarities.id IN (SELECT value FROM JSON_EACH(@rarities)))
+		AND (@search_text IS NULL OR printings.name_en LIKE @search_text OR set_label LIKE @search_text OR cards.card_number LIKE @search_text)
+
 		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
 		ORDER BY sets.sort_order ASC, rarities.sort_order ASC, printings.id ASC
 		LIMIT @page_size OFFSET @start_num
@@ -36,17 +48,14 @@ const gallery_stmt = db.prepare(`
 export const getGalleryCards = ({
 	page_size = 99,
 	start_num = 0,
-	rarities = []
-}: {
-	page_size?: number;
-	start_num?: number;
-	rarities?: string[];
-} = {}): DisplayCard[] => {
-
+	rarities = [],
+	search_text = ''
+}: Props = {}): DisplayCard[] => {
 	let data = gallery_stmt.all({
 		page_size,
 		start_num,
-		rarities: rarities.length > 0 ? JSON.stringify(rarities) : null
+		rarities: rarities.length > 0 ? JSON.stringify(rarities) : null,
+		search_text: search_text === "" ? null : "%" + search_text + "%"
 	}) as (DisplayCard & {
 		color_id_json?: string;
 	})[];

@@ -51,8 +51,8 @@
 
 	// Fetch data after user performs a filtering.
 	$effect(() => {
-		if (r) {
-			const params = new SvelteURLSearchParams({ size: String(page_size), start: '0' });
+		if (r || q) {
+			const params = new SvelteURLSearchParams({ size: String(page_size), start: '0', search: q });
 			for (const v of r) {
 				params.append('rarity', v);
 			}
