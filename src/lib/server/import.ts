@@ -118,7 +118,11 @@ function getMainTables() {
 	card_talents = [...new Map(card_talents.map((r) => [`${r.card_id}|${r.a_id}`, r])).values()];
 	card_colors = [...new Map(card_colors.map((r) => [`${r.card_id}|${r.a_id}`, r])).values()];
 	effects = [...new Map(effects.map((r) => [`${r.effect_text}|${r.effect_type_id}`, r])).values()];
-	card_effects = [...new Map(card_effects.map((c) => [c.card_id, c])).values()];
+	card_effects = [
+		...new Map(
+			card_effects.map((c) => [`${c.card_id}|${c.effect_type_id}|${c.effect_text}`, c])
+		).values()
+	];
 	printings = [
 		...new Map(
 			printings.map((r) => [`${r.name_en}|${r.art_url}|${r.rarity_id}|${r.card_id}`, r])
