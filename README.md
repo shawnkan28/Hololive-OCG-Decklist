@@ -59,7 +59,8 @@ CREATE TABLE colors (
 CREATE TABLE talents (
     --- so the id will be the short form name of the talent. E.g. subaru | choco-sensei | ayame | okayu | suisei
     id TEXT PRIMARY KEY,
-    name TEXT NOT NULL,
+    name_en TEXT NOT NULL,
+    name_jp TEXT NOT NULL,
     unit TEXT NOT NULL
 );
 

@@ -5,7 +5,7 @@
 	// import { CARDS } from '$lib/data/card_data';
 	import CardModal from './CardModal.svelte';
 	import type { Resp } from './+page.server.ts';
-	import type { Card as CardData, CardType, DisplayCard, OwnedCard, SortField } from '$lib/types';
+	import type { CardType, DisplayCard, SortField } from '$lib/types';
 	import { getIdentifier, search } from '$lib/format';
 	import Gallery from './Gallery.svelte';
 	import DisplayFilter from '$lib/components/DisplayFilter.svelte';
@@ -27,19 +27,11 @@
 	let sortBy: SortField = $state('rarity');
 	let display_cards: DisplayCard[] = $state([]);
 	let hasMore = $state(false);
-	// let cardLimit = $state(PAGE);
 	let modalOpen = $state(false);
 
 	// States
 	let modal_id: number | null = $state(null);
 	let navBarComponent = $state<ReturnType<typeof Navbar> | null>(null);
-
-	// Manage Card List
-	// const cardList = $derived(
-	// 	search(card_data['cardList'], card_data['ownedCards'], { q, r, t, s, ct, sortBy })
-	// );
-	// const cards = $derived(cardList.slice(0, cardLimit));
-	// const hasMore = $derived(cardLimit < cardList.length);
 
 	// Copy the server data into the list, re-runs on page loads when data from $props is changed.
 	$effect(() => {
@@ -58,7 +50,7 @@
 			for (const v of r) params.append('rarity', v);
 			for (const v of t) params.append('talent', v);
 			for (const v of s) params.append('set', v);
-			
+
 			fetch(`/api/printings?${params}`, { method: 'GET' })
 				.then((r) => r.json())
 				.then((d: { data: DisplayCard[]; has_more: boolean }) => {
@@ -129,7 +121,13 @@
 	searchEscape={() => console.log('ESC Press')}
 />
 <div class="wrapper">
-	<Sidebar bind:rarity={r} bind:talents={t} bind:setNum={s} />
+	<Sidebar
+		bind:rarity={r}
+		bind:talents={t}
+		bind:setNum={s}
+		talent_options={data.options.talents}
+		set_options={data.options.sets}
+	/>
 	<div class="scroll-section">
 		<DisplayFilter
 			total={data.totalCards}

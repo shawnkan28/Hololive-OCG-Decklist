@@ -33,6 +33,21 @@ export type DisplayCard = {
 export type DisplayModal = DisplayCard & {
 	effects: { effect_text: string; effect_type_id: string }[];
 };
+// Talents Columns used
+export type TalentOption = {
+	id: string;
+	name_en: string;
+	name_jp: string;
+	unit: string;
+};
+// Set Details used
+export type SetOption = {
+	id: string;
+	label: string;
+	name_jp: string;
+	name_en: string;
+};
+
 export type Card = {
 	id: number;
 	set_id: string;

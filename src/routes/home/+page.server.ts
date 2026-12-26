@@ -1,11 +1,12 @@
 import type { PageServerLoad, Actions } from './$types';
-import type { DisplayCard } from '$lib/types';
+import type { DisplayCard, SetOption, TalentOption } from '$lib/types';
 import { getGalleryCards } from '$lib/server/queries';
 import db from '$lib/server/db';
 
 export type Resp = {
 	cardList: DisplayCard[];
 	totalCards: number;
+	options: { talents: TalentOption[]; sets: SetOption[] };
 	has_more: boolean;
 };
 
@@ -21,6 +22,14 @@ export const load: PageServerLoad = async ({ url }): Promise<Resp> => {
 	return {
 		cardList: cardData.slice(0, size),
 		has_more,
+		options: {
+			talents: db
+				.prepare('SELECT id, name_en, name_jp, unit FROM talents ORDER BY name_en ASC')
+				.all() as TalentOption[],
+			sets: db
+				.prepare('SELECT id, label, name_jp, name_en FROM sets ORDER BY sort_order ASC')
+				.all() as SetOption[]
+		},
 		totalCards: count_stmt
 	};
 };

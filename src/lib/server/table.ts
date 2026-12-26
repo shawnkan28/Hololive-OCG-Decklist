@@ -77,11 +77,12 @@ const SCHEMA: Record<string, TableSchema> = {
 		create: `
 			CREATE TABLE talents (
 				id TEXT PRIMARY KEY,
-				name TEXT NOT NULL,
+				name_en TEXT NOT NULL,
+				name_jp TEXT NOT NULL,
 				unit TEXT NOT NULL
 			);
 		`,
-		insert: `INSERT INTO talents (id, name, unit) VALUES (@id, @name, @unit)`,
+		insert: `INSERT INTO talents (id, name_en, name_jp, unit) VALUES (@id, @name, @name_jp, @unit)`,
 		values: talents
 	},
 	rarities: {

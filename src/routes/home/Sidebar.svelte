@@ -1,13 +1,23 @@
 <script lang="ts">
 	import FilterRarity from '$lib/components/FilterRarity.svelte';
 	import MultiDropdown from '$lib/components/MultiDropdown.svelte';
-	import { SETS, TALENTS } from '$lib/data/card_data';
+	import type { TalentOption, SetOption } from '$lib/types';
+
+	type Props = {
+		rarity?: string[];
+		talents?: string[];
+		setNum?: string[];
+		talent_options: TalentOption[];
+		set_options: SetOption[];
+	};
 
 	let {
 		rarity = $bindable([]),
 		talents = $bindable([]),
-		setNum = $bindable([])
-	}: { rarity?: string[]; talents?: string[]; setNum?: string[] } = $props();
+		setNum = $bindable([]),
+		talent_options,
+		set_options
+	}: Props = $props();
 </script>
 
 <div class="wrapper">
@@ -33,14 +43,14 @@
 		bind:values={talents}
 		placeholder="Find talent - mumei, fauna, ina..."
 		defaultText="talent"
-		elements={TALENTS.map((t) => ({ label: t.en, value: t.id, sublabel: t.jp }))}
+		elements={talent_options.map((t) => ({ label: t.name_en, value: t.id, sublabel: t.unit }))}
 	/>
 	<div class="sub-labels" style="margin-top: var(--gap);">SET NUMBER</div>
 	<MultiDropdown
 		bind:values={setNum}
 		placeholder="Find set - hbp01, Diva Fever ... "
 		defaultText="set number"
-		elements={SETS.map((s) => ({ label: s.nameEn, value: s.code, sublabel: s.label }))}
+		elements={set_options.map((s) => ({ label: s.name_en, value: s.id, sublabel: s.label }))}
 	/>
 </div>
 
