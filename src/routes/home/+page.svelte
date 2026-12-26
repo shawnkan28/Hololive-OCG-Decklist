@@ -9,9 +9,7 @@
 	import { getIdentifier, search } from '$lib/format';
 	import Gallery from './Gallery.svelte';
 	import DisplayFilter from '$lib/components/DisplayFilter.svelte';
-	import { derived } from 'svelte/store';
 	import { page } from '$app/state';
-	import { cards } from '$lib/data/fresh_install/sets/hbd24.js';
 
 	// Data loaded
 	let { data }: { data: Resp } = $props();
@@ -27,6 +25,7 @@
 	let ct: CardType = $state('all cards'); // Search Card Type
 	let sortBy: SortField = $state('rarity');
 	let display_cards: DisplayCard[] = $state([]);
+	let hasMore = $state(false);
 	// let cardLimit = $state(PAGE);
 	let modalOpen = $state(false);
 
@@ -40,11 +39,11 @@
 	// );
 	// const cards = $derived(cardList.slice(0, cardLimit));
 	// const hasMore = $derived(cardLimit < cardList.length);
-	const hasMore = $derived(data.has_more);
 
 	$effect(() => {
 		if (data.cardList.length > 0) {
 			display_cards = data.cardList;
+			hasMore = data.has_more;
 		}
 		// if (q || r || t || s || ct || sortBy) {
 		// 	cardLimit = PAGE;
@@ -71,8 +70,9 @@
 	function loadMore() {
 		fetch(`/api/printings?size=${page_size}&start=${display_cards.length}`)
 			.then((r) => r.json())
-			.then((d: DisplayCard[]) => {
-				display_cards.push(...d);
+			.then((d: { data: DisplayCard[]; has_more: boolean }) => {
+				display_cards.push(...d.data);
+				hasMore = d.has_more;
 			});
 	}
 

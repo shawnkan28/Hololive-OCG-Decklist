@@ -11,7 +11,8 @@ export const GET: RequestHandler = ({ url }) => {
 	if (!page_size)
 		error(404, `Either page_size or start_num is invalid. size: ${page_size}, start: ${start_num}`);
 
-	const data = getGalleryCards({ page_size, start_num });
+	const data = getGalleryCards({ page_size: page_size + 1, start_num });
+	const has_more = data.length > page_size;
 
-	return json(data);
+	return json({ data: data.slice(0, page_size), has_more });
 };
