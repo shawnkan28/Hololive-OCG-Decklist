@@ -29,7 +29,10 @@ export const load: PageServerLoad = async (): Promise<Resp> => {
 		ON cards.card_id = printings.card_id
 		LEFT JOIN printing_sets ON printing_sets.printing_id = printings.id
 		LEFT JOIN sets ON sets.id = printing_sets.set_id
-		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number	
+		LEFT JOIN rarities ON rarities.id = printings.rarity_id
+		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
+		ORDER BY sets.id ASC, rarities.sort_order ASC
+		LIMIT 10
 	`;
 
 	let cardData = db.prepare(query).all() as (DisplayCard & { color_id_json?: string })[];

@@ -1,30 +1,18 @@
 <script lang="ts">
 	import Card from '$lib/components/Card.svelte';
-	import type { Card as CardData, DisplayCard } from '$lib/types';
+	import type { DisplayCard } from '$lib/types';
 
-	let {
-		owned,
-		cards,
-		callback
-	}: { owned?: DisplayCard[]; cards: DisplayCard[]; callback?: (card: CardData) => void } =
-		$props();
+	let { cards, clickCard }: { cards: DisplayCard[]; clickCard?: (id: number) => void } = $props();
 </script>
 
 <div class="cards-list">
 	{#each cards as card (card.printing_id)}
 		<Card
-			// isOwned={owned.filter(o => o.id === `${card.number.toLowerCase()}-${card.rarity.toLowerCase()}-${card.set.toLowerCase()}-${card.nameEn.toLowerCase().includes("post-errata") ? "v2" : "v1"}`).length > 0}
-			isOwned={false}
+			isOwned={card.is_owned === 1}
 			data={card}
-			callback={() => {
-				if (callback) {
-					// card['owned'] =
-					// 	owned.filter(
-					// 		(o) =>
-					// 			o.id ===
-					// 			`${card.number.toLowerCase()}-${card.rarity.toLowerCase()}-${card.set.toLowerCase()}-${card.nameEn.toLowerCase().includes('post-errata') ? 'v2' : 'v1'}`
-					// 	).length > 0;
-					// callback(card);
+			clickCard={(id: number) => {
+				if (clickCard) {
+					clickCard(id);
 				}
 			}}
 		/>

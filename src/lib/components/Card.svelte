@@ -4,10 +4,12 @@
 	// -----------------------------------------------------------------------------------------
 	// PROPERTIES / LOCAL STATES
 	// -----------------------------------------------------------------------------------------
-	let { isOwned, data, callback }: { isOwned: boolean; data: DisplayCard; callback?: () => void } =
-		$props();
+	let {
+		isOwned,
+		data,
+		clickCard,
+	}: { isOwned: boolean; data: DisplayCard; clickCard?: (printing_id: number) => void } = $props();
 
-	// const hexColor = $derived(colorToHex(data.color_id));
 	const styleStr = $derived(
 		data.colors
 			.map((c, i) => {
@@ -21,7 +23,7 @@
 	const setStyle = $derived(`--color: ${data.set_color};`);
 
 	function clicked() {
-		if (callback) callback();
+		if (clickCard) clickCard(data.printing_id);
 		else window.location.href = data.ref_url;
 	}
 </script>

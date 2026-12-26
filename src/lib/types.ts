@@ -27,7 +27,12 @@ export type DisplayCard = {
 	colors: string[];
 	set_label: string;
 	set_color: string;
+	is_owned: number; // 0 is false, 1 is true
 };
+// This is used to identify fields that can be edited by users.
+export type DisplayModal = DisplayCard & {
+	effect_text: string;
+}
 export type Card = {
 	id: number;
 	set_id: string;

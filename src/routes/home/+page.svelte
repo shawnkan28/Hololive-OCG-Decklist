@@ -25,7 +25,7 @@
 	let modalOpen = $state(false);
 
 	// States
-	let selectedCard: OwnedCard | null = $state(null);
+	let modal_id: number | null = $state(null);
 	let navBarComponent = $state<ReturnType<typeof Navbar> | null>(null);
 
 	// Manage Card List
@@ -104,22 +104,17 @@
 			bind:cardType={ct}
 		/>
 		<Gallery
-			// owned={data['ownedCards']}
 			cards={data.cardList}
-			callback={(c) => {
-				const cardId = getIdentifier(c);
-				const ownedCard = data['ownedCards'].filter((d) => d.id === cardId);
-				// selectedCard = c;
-				// selectedCard.qty = ownedCard.length > 0 ? ownedCard[0].qty : 0;
-				// selectedCard.location = ownedCard.length > 0 ? ownedCard[0].location : '';
-				// modalOpen = true;
+			clickCard={(id: number) => {
+				modal_id = id;
+				modalOpen = true;
 			}}
 		/>
 
 		<CardModal
 			modalEnter={() => handleModal('enter')}
 			modalEscape={() => handleModal('esc')}
-			bind:card={selectedCard}
+			bind:printing_id={modal_id}
 			bind:isOpen={modalOpen}
 		/>
 

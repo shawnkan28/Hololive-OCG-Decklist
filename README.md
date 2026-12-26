@@ -202,7 +202,7 @@ When the home page first loads, the front end will try to query the database for
 
 # TODOs
 ## UI TODOs
-- [ ] store color hex in colors table.
+- [x] store color hex in colors table.
 
 # TODOs
 ## Framework TODOs

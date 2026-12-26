@@ -1,19 +1,18 @@
 <script lang="ts">
 	import Modal from '$lib/components/Modal.svelte';
 	import Input from '$lib/components/Input.svelte';
-	import type { Card as cardData } from '$lib/types';
+	import type { DisplayModal } from '$lib/types';
 	import { lookupRarity } from '$lib/format';
 	import Toggle from '$lib/components/Toggle.svelte';
-	import { getIdentifier } from '$lib/format';
 	import { invalidateAll } from '$app/navigation';
 
 	let {
-		card = $bindable(),
+		printing_id = $bindable(),
 		isOpen = $bindable(),
 		modalEscape,
 		modalEnter
 	}: {
-		card?: cardData | null;
+		printing_id?: number | null;
 		isOpen: boolean;
 		modalEscape?: () => void;
 		modalEnter?: () => void;
@@ -23,12 +22,13 @@
 	let location = $state('');
 	let quantity = $state('0');
 	let qtyInput = $state<ReturnType<typeof Input> | null>(null);
+	let card = $state<DisplayModal | null>(null);
 
 	$effect(() => {
-		if (card) {
-			owned = card.owned ? 'Owned' : 'Not owned';
-			location = card.location ?? '';
-			quantity = card.qty?.toString() ?? '0';
+		if (printing_id) {
+			location = '';
+			quantity = '';
+			owned = '';
 		}
 	});
 
@@ -41,7 +41,7 @@
 
 	async function save() {
 		const formData = new FormData();
-		if (card) formData.append('identifier', getIdentifier(card));
+		if (printing_id) formData.append('identifier', `${printing_id}`);
 		formData.append('owned', owned);
 		formData.append('location', location);
 		formData.append('quantity', quantity);
@@ -82,32 +82,32 @@
 		<div class="modal-content">
 			<!-- Card General Details -->
 			<div class="info-section">
-				<img src={card.image} alt={card.number} />
+				<img src={card.art_url} alt={card.card_number} />
 				<div style="display: flex; flex-direction: column; gap: 0.3rem;">
 					<span
 						style="font-size: 0.72rem; color: var(--color-neutral-mid); font-family: Consolas, monospace;"
-						>{card.number}</span
+						>{card.card_number}</span
 					>
 					<span
 						style="line-height: 1; font-size: 1.02rem; font-weight: 700; text-transform: uppercase;"
-						>{card.nameEn}</span
+						>{card.name_en}</span
 					>
 					<div style="display: flex; gap: var(--gap); margin-top: 2px;">
 						<div
 							class="tag active"
-							style={`--color: ${lookupRarity(card.rarity)}; cursor: default;`}
+							style={`--color: ${lookupRarity(card.rarity_id)}; cursor: default;`}
 						>
-							<div>{card.rarity}</div>
+							<div>{card.rarity_id}</div>
 						</div>
 						<div
 							class="tag active"
 							style="--color: var(--color-main); text-transform: uppercase; cursor: default;"
 						>
-							<div>{card.set}</div>
+							<div>{card.set_label}</div>
 						</div>
 					</div>
 					<div style="display: flex;">
-						<a href={card.url} rel="external">View on Yuyutei</a>
+						<a href={card.ref_url} rel="external">View on Yuyutei</a>
 					</div>
 				</div>
 			</div>
