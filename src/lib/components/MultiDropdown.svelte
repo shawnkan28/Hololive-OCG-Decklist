@@ -70,8 +70,10 @@
 			</div>
 			<div class="g-dropdown-panel-list">
 				{#each elements.filter((e) => e.label
-						.toLowerCase()
-						.includes(searchText)) as element (element.value)}
+							.toLowerCase()
+							.includes(searchText.toLowerCase()) || e.sublabel
+							.toLowerCase()
+							.includes(searchText.toLowerCase())) as element (element.value)}
 					<button
 						class="element"
 						onclick={() => {
