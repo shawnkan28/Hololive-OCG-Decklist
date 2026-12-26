@@ -94,7 +94,7 @@
 		<div class="modal-content">
 			<!-- Card General Details -->
 			<div class="info-section">
-				<img src={card.art_url} alt={card.card_number} />
+				<img src={card.art_url} alt={card.card_number} loading="lazy" />
 				<div style="display: flex; flex-direction: column; gap: 0.3rem;">
 					<span
 						style="font-size: 0.72rem; color: var(--color-neutral-mid); font-family: Consolas, monospace;"
