@@ -17,7 +17,7 @@ export const load: PageServerLoad = async ({ url }): Promise<Resp> => {
 
 	// Total Count of Printing
 	const count_stmt = db.prepare('SELECT COUNT(*) FROM printings').pluck().get() as number;
-	console.log(count_stmt);
+
 	return {
 		cardList: cardData.slice(0, size),
 		has_more,

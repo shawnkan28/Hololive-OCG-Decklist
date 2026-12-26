@@ -5,6 +5,7 @@ type Props = {
 	page_size?: number;
 	start_num?: number;
 	rarities?: string[];
+	talents?: string[];
 	search_text?: string;
 };
 
@@ -31,8 +32,11 @@ const gallery_stmt = db.prepare(`
 		LEFT JOIN printing_sets ON printing_sets.printing_id = printings.id
 		LEFT JOIN sets ON sets.id = printing_sets.set_id
 		LEFT JOIN rarities ON rarities.id = printings.rarity_id
+		LEFT JOIN card_talents ON card_talents.card_id = printings.card_id
+		LEFT JOIN talents ON talents.id = card_talents.talent_id
 		
 		WHERE (@rarities IS NULL OR rarities.id IN (SELECT value FROM JSON_EACH(@rarities)))
+		AND (@talents IS NULL OR talents.id IN (SELECT value FROM JSON_EACH(@talents)))
 		AND (@search_text IS NULL OR printings.name_en LIKE @search_text OR set_label LIKE @search_text OR cards.card_number LIKE @search_text)
 
 		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
@@ -49,13 +53,15 @@ export const getGalleryCards = ({
 	page_size = 99,
 	start_num = 0,
 	rarities = [],
+	talents = [],
 	search_text = ''
 }: Props = {}): DisplayCard[] => {
 	let data = gallery_stmt.all({
 		page_size,
 		start_num,
 		rarities: rarities.length > 0 ? JSON.stringify(rarities) : null,
-		search_text: search_text === "" ? null : "%" + search_text + "%"
+		talents: talents.length > 0 ? JSON.stringify(talents) : null,
+		search_text: search_text === '' ? null : '%' + search_text + '%'
 	}) as (DisplayCard & {
 		color_id_json?: string;
 	})[];

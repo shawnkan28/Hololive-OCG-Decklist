@@ -51,11 +51,13 @@
 
 	// Fetch data after user performs a filtering.
 	$effect(() => {
-		if (r || q) {
+		if (r || q || t) {
+			// Add String as url
 			const params = new SvelteURLSearchParams({ size: String(page_size), start: '0', search: q });
-			for (const v of r) {
-				params.append('rarity', v);
-			}
+			// Add array as url
+			for (const v of r) params.append('rarity', v);
+			for (const v of t) params.append('talent', v);
+			
 			fetch(`/api/printings?${params}`, { method: 'GET' })
 				.then((r) => r.json())
 				.then((d: { data: DisplayCard[]; has_more: boolean }) => {
