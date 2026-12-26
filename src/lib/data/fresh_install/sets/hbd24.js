@@ -31,7 +31,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -50,7 +59,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -69,7 +87,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -88,7 +115,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -107,7 +143,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -126,7 +171,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -145,7 +199,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -164,7 +227,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -183,7 +255,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -202,7 +283,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -221,7 +311,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -240,7 +339,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -259,7 +367,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -278,7 +395,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -297,7 +423,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -316,7 +451,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Anniversary Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -335,7 +479,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -354,7 +507,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -373,7 +535,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -392,7 +563,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -411,7 +591,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -430,7 +619,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -449,7 +647,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -468,7 +675,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -487,7 +703,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -506,7 +731,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -525,7 +759,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -544,7 +787,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -563,7 +815,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -582,7 +843,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -601,7 +871,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -620,7 +899,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -639,7 +927,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -658,7 +955,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -677,7 +983,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -696,7 +1011,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -715,7 +1039,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -734,7 +1067,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -753,7 +1095,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -772,7 +1123,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -791,7 +1151,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -810,7 +1179,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -829,7 +1207,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -848,7 +1235,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -867,7 +1263,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -886,7 +1291,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -905,7 +1319,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -924,7 +1347,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -943,7 +1375,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -962,7 +1403,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -981,7 +1431,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ホワイトエンハンス[ターンに1回]このターンの間、自分の白ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～White～[ゲームに1回]自分のデッキから、白ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1000,7 +1459,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1019,7 +1487,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]ブルーエンハンス[ターンに1回]このターンの間、自分の青ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Blue～[ゲームに1回]自分のデッキから、青ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1038,7 +1515,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1057,7 +1543,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1076,7 +1571,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1095,7 +1599,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1114,7 +1627,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1133,7 +1655,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1152,7 +1683,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1171,7 +1711,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1190,7 +1739,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1209,7 +1767,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1228,7 +1795,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]グリーンエンハンス[ターンに1回]このターンの間、自分の緑ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Green～[ゲームに1回]自分のデッキから、緑ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1247,7 +1823,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]パープルエンハンス[ターンに1回]このターンの間、自分の紫ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Purple～[ゲームに1回]自分のデッキから、紫ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1266,7 +1851,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]レッドエンハンス[ターンに1回]このターンの間、自分の赤ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Red～[ゲームに1回]自分のデッキから、赤ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbd24',
@@ -1285,7 +1879,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]イエローエンハンス[ターンに1回]このターンの間、自分の黄ホロメン1人のアーツ+20。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]Birthday Gift ～Yellow～[ゲームに1回]自分のデッキから、黄ホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		}
 	]
 };

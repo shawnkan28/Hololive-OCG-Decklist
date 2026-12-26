@@ -30,7 +30,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: 'クールなアユンダ[ターンに1回]自分のセンターが〈アユンダ・リス〉なら、自分のエールステップの後に、もう1回エールステップを開始する。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-5]天真爛漫なリス[ターンに1回]自分のアーカイブの[緑青黄]エールすべてを自分のセンターホロメンに送る。自分のステージにエールが10枚以上あるなら、このターンの間、自分のステージの〈アユンダ・リス〉全員のアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -48,7 +57,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]最強テイマー[ターンに1回]自分のデッキから、異なるカード名の#恐竜を持つツール2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-3]原始の洗礼[ゲームに1回]自分のセンターが2nd〈アキ・ローゼンタール〉なら、お互いの#恐竜を持つツールが付いていない[センターホロメンとコラボホロメン]に特殊ダメージ100を与える。ただし、この能力でダウンしてもライフは減らない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -66,7 +84,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '知識あふれる文化人ゲーム開始前に、自分のデッキの上から10枚をホロパワーにする（ホロパワーは1枚ずつ置く）。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-3]今日はこれだけ覚えて帰ってください[ターンに1回]自分の#ReGLOSSを持つコラボホロメンがいるなら、この能力でホロパワーからアーカイブしたカードの中から1枚を手札に加える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -84,7 +111,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '社長の一手自分のターンが終了する時、自分のライフの上から1枚をエールデッキの下に戻す。自分のライフが3以下で、自分のコラボが〈一条莉々華〉なら、戻さない。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]莉々華のスペシャリテ[ターンに1回]自分のデッキを3枚引く。その後、このターンに自分が〈限界飯〉を使っていないなら、自分の手札2枚をアーカイブする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -102,7 +138,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'La-lion♪　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -120,7 +159,11 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'The Juufuutei Family Are Still Apprentice Curtain Raisers!　20' },
+				{ type: 'arts_2', text: 'I am Juufuutei Raden!　40' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -138,7 +181,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'Kon-Riri　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -156,7 +202,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'Shiori~n!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -174,7 +223,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'ん〜〜〜〜〜ッヴィヴィ〜！　20' },
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -192,7 +244,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'GI MURIN!!!!　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -210,7 +265,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: 'ゲージ溜め自分の〈獅白ぼたん〉がこのターンに3回目のアーツを使った時、自分のデッキを1枚引く。自分の〈獅白ぼたん〉がこのターンに4回目のアーツを使う時、そのアーツ+30。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-3]ダウンボーナス[ターンに1回]自分の〈獅白ぼたん〉がこのターンに使った4回目のアーツで相手のホロメンをダウンさせた時に使える:自分のライフが2以上なら、自分のデッキを3枚引く。自分のライフが1なら、相手のライフ-1。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -228,7 +292,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: 'クールなアユンダ[ターンに1回]自分のセンターが〈アユンダ・リス〉なら、自分のエールステップの後に、もう1回エールステップを開始する。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-5]天真爛漫なリス[ターンに1回]自分のアーカイブの[緑青黄]エールすべてを自分のセンターホロメンに送る。自分のステージにエールが10枚以上あるなら、このターンの間、自分のステージの〈アユンダ・リス〉全員のアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -246,7 +319,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]最強テイマー[ターンに1回]自分のデッキから、異なるカード名の#恐竜を持つツール2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-3]原始の洗礼[ゲームに1回]自分のセンターが2nd〈アキ・ローゼンタール〉なら、お互いの#恐竜を持つツールが付いていない[センターホロメンとコラボホロメン]に特殊ダメージ100を与える。ただし、この能力でダウンしてもライフは減らない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -264,7 +346,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '知識あふれる文化人ゲーム開始前に、自分のデッキの上から10枚をホロパワーにする（ホロパワーは1枚ずつ置く）。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-3]今日はこれだけ覚えて帰ってください[ターンに1回]自分の#ReGLOSSを持つコラボホロメンがいるなら、この能力でホロパワーからアーカイブしたカードの中から1枚を手札に加える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -282,7 +373,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '社長の一手自分のターンが終了する時、自分のライフの上から1枚をエールデッキの下に戻す。自分のライフが3以下で、自分のコラボが〈一条莉々華〉なら、戻さない。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]莉々華のスペシャリテ[ターンに1回]自分のデッキを3枚引く。その後、このターンに自分が〈限界飯〉を使っていないなら、自分の手札2枚をアーカイブする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -300,7 +400,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]運び屋のお仕事[ターンに1回]相手のエールデッキの上から2枚を相手のホロメン1人に送る。この能力で送ったエール1枚につき、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]お届けの報酬[ゲームに1回]相手のステージのホロメン1人を選ぶ。選んだホロメンに、そのホロメンのエール1枚につき、特殊ダメージ30を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -318,7 +427,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'どんどん行こうか　20　特攻:赤+50\nこのアーツを使った後、このホロメンが持つ異なるアーツ名のアーツをもう1回使える。'
+				},
+				{
+					type: 'arts_2',
+					text: 'ずっと、ぼターン！　100+　特攻:赤+50\nこのアーツがこのターンに使う3回目のアーツなら、このアーツ+50。4回目のアーツなら、かわりに、このアーツ+70し、自分のデッキの上から1枚をホロパワーにする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -336,7 +454,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '汚くてもなんでも勝つ！\nこのターンの間、自分のSP推しスキル「幸運兎」の[ホロパワー：-3]を[ホロパワー：-1]に変更する。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ぺこちゃん、壊れちゃうよ～　160　特攻:紫+50\nサイコロを3回振る。出た目の合計数が15以上なら、手札が7枚になるまで、自分のデッキを引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -354,7 +481,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'The Rise of the NUT Warrior　\n自分のエールデッキの枚数が0枚なら、このホロメンのアーツダメージは軽減されない。'
+				},
+				{
+					type: 'arts_1',
+					text: 'エールの導き　240　特攻:青+50\n[センターポジション限定]このホロメンのエールすべてをアーカイブする。自分のデッキを2枚引き、自分のデッキの上から2枚をホロパワーにする。自分のアーカイブのエール2枚を#ID1期生を持つホロメン1人に送る。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -372,7 +508,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'ルーナイトに捧ぐ演奏\n自分の推しホロメンが〈姫森ルーナ〉なら、自分のアーカイブの〈ルーナイト〉1～2枚を選び、自分の〈姫森ルーナ〉に割り振って付けられる。'
+				},
+				{
+					type: 'arts_1',
+					text: '姫は強きパソコンを所望する　100+　特攻:黄+50\n自分の手札のカード名に「パソコン」を含むアイテム1～2枚をアーカイブできる:アーカイブしたアイテム1枚につき、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -390,7 +535,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'テイムの名手\nこのホロメンは、Buzzホロメンからアーツダメージを受けない。'
+				},
+				{
+					type: 'arts_1',
+					text: '恐竜ちゃんたち、やっちゃって！　170　特攻:緑+50\n[センターポジション限定]このホロメンに〈ティラノサウルス〉が付いているなら、相手のセンターホロメンとコラボホロメンに特殊ダメージ50を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -408,7 +562,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'お困りごとは解決あるのみ\n自分の推しホロメンが〈百灯キョーコ〉なら、自分のアーカイブのエール1～2枚をこのホロメンに送れる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ほとばしる情熱　150　特攻:紫+50\n自分の手札が自分のステージのエールの枚数と同じになるまで、自分のデッキを引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -426,7 +589,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '風情に誘われて\n自分のターンで、このホロメンがホロパワーからアーカイブに置かれた時、このホロメンを自分の手札に加える。'
+				},
+				{
+					type: 'arts_1',
+					text: 'マジ雅じゃんそれ～！　120　特攻:赤+50\n自分の推しホロメンが〈儒烏風亭らでん〉なら、自分のホロパワー3枚をアーカイブできる:自分のアーカイブに#文化を持つサポートが5枚以上あるなら、相手のDebut以外のホロメン2人に特殊ダメージ100を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -444,7 +616,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'もちうまい\n相手のHPが100以上減っているバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ぴゃーーーーーーーー　50　特攻:赤+50\n自分のアーカイブの〈けはい〉1枚をこのホロメンに付ける。その後、相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -462,7 +643,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '酔っぱらいわかめ\n[センターポジション限定]自分のライフが初期ライフから4以上減っているなら、相手のセンターホロメンのエール1枚をエールデッキの下に戻す。戻したなら、自分のエールデッキの上から1枚をこのホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ろんとうにすみせまんでした。　120+　特攻:黄+50\n自分のライフが初期ライフから4以上減っているなら、このアーツ+60。6以上減っているなら、かわりに、このアーツ+100。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -480,7 +670,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'タダでは転ばない\nこのホロメンがダウンした時、自分のアーカイブの〈熱千めら〉1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'わしは負けんのじゃー！　150　特攻:緑+50\n自分のアーカイブのギフトを持つホロメン20枚をデッキに戻してシャッフルできる:相手のライフ-1。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -498,7 +697,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '暗躍する運び屋\n[センターポジション限定]相手のターンで、自分のステージのエールの枚数が相手より少ないなら、このホロメンが受けるアーツダメージ-20。'
+				},
+				{
+					type: 'arts_1',
+					text: '「よしよし」担当　110+　特攻:青+50\n相手のステージにエールが5枚以上あるなら、このアーツ+50。相手のステージのエールが7枚以上あるなら、かわりに、このアーツ+80。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -516,7 +724,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '自分を虎だと思ってる成人女性\n自分のパフォーマンスステップの間、自分のセンターの〈虎金妃笑虎〉の黄エールすべては、2枚として扱う。'
+				},
+				{ type: 'arts_1', text: '研ぎ澄まされるセンス　140　特攻:青+50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -534,7 +748,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分のステージのホロメン全員が#ReGLOSSを持つホロメンでなければ使えない。\n\n 自分のデッキから、#ReGLOSSを持つホロメン2枚を公開し、手札に加える。そしてデッキをシャッフルする。その後、自分のステージのホロメンが相手より少ないなら、自分のデッキを1枚引いた後、手札1枚をアーカイブする。\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -552,7 +771,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '争え…\n自分のデッキから、〈獅白ぼたんのアケコン〉1枚を自分の〈獅白ぼたん〉に付ける。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: '連打！　10\n[ターンに1回]このアーツを使った後、同じアーツをもう1回使える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -570,7 +798,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'どんどん行こうか　20　特攻:赤+50\nこのアーツを使った後、このホロメンが持つ異なるアーツ名のアーツをもう1回使える。'
+				},
+				{
+					type: 'arts_2',
+					text: 'ずっと、ぼターン！　100+　特攻:赤+50\nこのアーツがこのターンに使う3回目のアーツなら、このアーツ+50。4回目のアーツなら、かわりに、このアーツ+70し、自分のデッキの上から1枚をホロパワーにする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -588,7 +825,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'こーうん！\n[センターポジション限定]このホロメン以外の自分の〈兎田ぺこら〉全員が受けるアーツダメージ-20。'
+				},
+				{
+					type: 'arts_1',
+					text: 'あわよくばもっていく　50\n自分のデッキの上から4枚を見る。その中から、〈兎田ぺこら〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -606,7 +853,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '汚くてもなんでも勝つ！\nこのターンの間、自分のSP推しスキル「幸運兎」の[ホロパワー：-3]を[ホロパワー：-1]に変更する。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ぺこちゃん、壊れちゃうよ～　160　特攻:紫+50\nサイコロを3回振る。出た目の合計数が15以上なら、手札が7枚になるまで、自分のデッキを引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -624,7 +880,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '響き渡る凱歌\n自分の推しホロメンが〈IRyS〉なら、自分のデッキの上から2枚をホロパワーにする。その後、自分のホロパワーを見る。その中から2枚を手札に加える。そしてホロパワーをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: '天使の加護、悪魔の気まぐれ　60　特攻:紫+50\n自分のアーカイブの[マスコットとファン]合計2枚を選び、自分の〈IRyS〉に割り振って付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -642,7 +907,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '走れ、青春の稲妻！\n自分のターンの間、自分のセンターホロメンのバトンタッチに必要な無色-2。'
+				},
+				{
+					type: 'arts_1',
+					text: 'あふれる青春パワー　130　特攻:赤+50\nこのアーツで相手のホロメンをダウンさせた時、与えたダメージが300以上なら、自分のデッキの上から4枚をホロパワーにする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -660,7 +934,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '可憐な旅人\nこのホロメンのエール1枚をアーカイブできる:自分のデッキの上から4枚を見る。その中から、〈アユンダ・リス〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: '魔法の森まで一緒にどう？　50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -678,7 +958,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'The Rise of the NUT Warrior　\n自分のエールデッキの枚数が0枚なら、このホロメンのアーツダメージは軽減されない。'
+				},
+				{
+					type: 'arts_1',
+					text: 'エールの導き　240　特攻:青+50\n[センターポジション限定]このホロメンのエールすべてをアーカイブする。自分のデッキを2枚引き、自分のデッキの上から2枚をホロパワーにする。自分のアーカイブのエール2枚を#ID1期生を持つホロメン1人に送る。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -696,7 +985,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '姫を守る騎士たち\n自分のステージの〈ルーナイト〉1枚をアーカイブできる:自分のデッキから、カード名に「パソコン」を含むアイテム1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'うむ、くるしゅうないぞ！　40\n自分のファンが付いているホロメンがいるなら、自分のエールデッキの上から1枚を自分のホロメンに送る。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -714,7 +1012,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'ルーナイトに捧ぐ演奏\n自分の推しホロメンが〈姫森ルーナ〉なら、自分のアーカイブの〈ルーナイト〉1～2枚を選び、自分の〈姫森ルーナ〉に割り振って付けられる。'
+				},
+				{
+					type: 'arts_1',
+					text: '姫は強きパソコンを所望する　100+　特攻:黄+50\n自分の手札のカード名に「パソコン」を含むアイテム1～2枚をアーカイブできる:アーカイブしたアイテム1枚につき、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -732,7 +1039,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '微睡みのトラウム\n自分の推しホロメンが〈セシリア・イマーグリーン〉なら、このホロメンをお休みさせ、自分のデッキの上から2枚を見る。その中から、1枚を手札に加える。そして残ったカードをデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: '古き時代より目覚めし者　90' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -750,7 +1063,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'FLOW GLOWとしての本懐　\nこのターンにステージに出た#FLOW GLOWを持つDebutホロメン1人を選ぶ。前の相手のターンに、自分の#FLOW GLOWを持つホロメンがダウンしていたなら、選んだホロメンを手札のホロメンを使ってBloomできる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'みんな、飛ばしていくよ！　60\n自分のエールデッキの上から1枚をこのターンにBloomした#FLOW GLOWを持つホロメンに送る。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -768,7 +1091,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '備えは万全\n[バックポジション限定]自分のステージに〈アキ・ローゼンタール〉が3人以上いるなら、相手のパフォーマンスステップの間、自分のライフは相手の能力で減らない。'
+				},
+				{
+					type: 'arts_1',
+					text: '全ロス回避　50\n自分のアーカイブの〈アキ・ローゼンタール〉1枚を手札に戻す。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -786,7 +1119,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'テイムの名手\nこのホロメンは、Buzzホロメンからアーツダメージを受けない。'
+				},
+				{
+					type: 'arts_1',
+					text: '恐竜ちゃんたち、やっちゃって！　170　特攻:緑+50\n[センターポジション限定]このホロメンに〈ティラノサウルス〉が付いているなら、相手のセンターホロメンとコラボホロメンに特殊ダメージ50を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -804,7 +1146,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'これがみことみんなの絆にぇ！　40\n自分のデッキから、[〈金時〉と〈マグチ〉と〈みこだにぇー〉と〈35P〉]合計2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -822,7 +1169,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'モココたちはいつも一緒！\n自分のアーカイブの自分の推しホロメンと同じカード名の#Adventを持つホロメン1～2枚を手札に戻す。'
+				},
+				{
+					type: 'arts_1',
+					text: 'シンクロドロー　120　特攻:緑+50\n自分のセンターが自分の推しホロメンと同じカード名なら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -840,7 +1196,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '休憩もそろそろ終わりかな\n[センターポジション限定][ターンに1回]このホロメンがアーツダメージを受けた時、自分のエールデッキの上から1枚を自分の#アソビ★まわり隊！を持つバックホロメンに送れる。'
+				},
+				{ type: 'arts_1', text: '情熱チャージ完了　50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -858,7 +1220,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'お困りごとは解決あるのみ\n自分の推しホロメンが〈百灯キョーコ〉なら、自分のアーカイブのエール1～2枚をこのホロメンに送れる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ほとばしる情熱　150　特攻:紫+50\n自分の手札が自分のステージのエールの枚数と同じになるまで、自分のデッキを引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -876,7 +1247,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '湧き出る知識\n自分のホロパワーが5枚以上あるなら、自分のデッキを2枚引き、手札1枚をホロパワーにする。自分のブルームエフェクト「湧き出る知識」はターンに1回しか使えない。'
+				},
+				{ type: 'arts_1', text: 'まだまだ語り足りません　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -894,7 +1271,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '風情に誘われて\n自分のターンで、このホロメンがホロパワーからアーカイブに置かれた時、このホロメンを自分の手札に加える。'
+				},
+				{
+					type: 'arts_1',
+					text: 'マジ雅じゃんそれ～！　120　特攻:赤+50\n自分の推しホロメンが〈儒烏風亭らでん〉なら、自分のホロパワー3枚をアーカイブできる:自分のアーカイブに#文化を持つサポートが5枚以上あるなら、相手のDebut以外のホロメン2人に特殊ダメージ100を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -912,7 +1298,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '魅力的な収集物\n自分の手札のサポート2枚をアーカイブできる:自分のデッキから、〈シオリ・ノヴェラ〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'コレクションの対価　40+\n自分のアーカイブにサポートが4枚以上あるなら、このアーツ+40。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -930,7 +1325,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'フワワたちはいつも仲良し！\n自分のアーカイブのエール1～2枚を自分の推しホロメンと同じカード名の#Adventを持つホロメン1人に送れる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'シンクロアタック　100　特攻:赤+50\n自分のセンターが自分の推しホロメンと同じカード名なら、相手のホロメン1人に特殊ダメージ30を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -948,7 +1352,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '重き愛を背負え！\n[センターポジション限定]相手のセンターホロメンのバトンタッチに必要な無色が3つ以上なら、相手のセンターホロメンのアーツに必要な無色+1。'
+				},
+				{
+					type: 'arts_1',
+					text: 'SNSに載せるからみんな集合！　40\n自分のデッキの上から3枚を見る。その中から、#FLOW GLOWを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -966,7 +1380,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'もちうまい\n相手のHPが100以上減っているバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ぴゃーーーーーーーー　50　特攻:赤+50\n自分のアーカイブの〈けはい〉1枚をこのホロメンに付ける。その後、相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -984,7 +1407,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '社長からの招集\n自分のデッキの上から3枚を見る。その中から、#ReGLOSSを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: 'いいこと思いついた！！　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1002,7 +1431,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '酔っぱらいわかめ\n[センターポジション限定]自分のライフが初期ライフから4以上減っているなら、相手のセンターホロメンのエール1枚をエールデッキの下に戻す。戻したなら、自分のエールデッキの上から1枚をこのホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ろんとうにすみせまんでした。　120+　特攻:黄+50\n自分のライフが初期ライフから4以上減っているなら、このアーツ+60。6以上減っているなら、かわりに、このアーツ+100。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1020,7 +1458,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '交渉成立\n自分の推しホロメンが〈鷹嶺ルイ〉で、前の相手のターンに自分のホロメンがダウンしていたなら、自分のメインステップに、自分のDebutホロメンを、手札のこのホロメンを使ってBloomレベルを無視してBloomできる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ﾊｯﾊｰ↑　70+　特攻:黄+50\n[センターポジション限定]このターンにこのホロメンがBloomしていたなら、このアーツ+70。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1038,7 +1485,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '「変な本」の加護\n相手のステージのホロメン全員が、相手の推しホロメンと異なる色を持つなら、このホロメンのアーツは、相手のバックの2ndホロメンも対象にできる。'
+				},
+				{
+					type: 'arts_1',
+					text: '縦横無尽な触手　150　特攻:緑+50\n相手のステージのホロメン全員が、相手の推しホロメンと異なる色を持つなら、相手のホロメン1人に特殊ダメージ50を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1056,7 +1512,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '火消しの心意気\n自分のデッキから、ギフトを持つホロメン1～3枚をアーカイブする。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: '見回りタイム　30\n自分のアーカイブにギフトを持つホロメンが4枚以上あるなら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1074,7 +1539,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'タダでは転ばない\nこのホロメンがダウンした時、自分のアーカイブの〈熱千めら〉1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'わしは負けんのじゃー！　150　特攻:緑+50\n自分のアーカイブのギフトを持つホロメン20枚をデッキに戻してシャッフルできる:相手のライフ-1。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1092,7 +1566,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'ヤギの郵便屋さん\n相手のパフォーマンスステップが終了する時、自分のステージのエールの枚数が相手より少ないなら、自分のアーカイブのエール1枚をこのホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'お届け物は丁寧にっ…！？　50\n自分のデッキの上から4枚を見る。その中から、〈鈴鳴つづり〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1110,7 +1594,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '暗躍する運び屋\n[センターポジション限定]相手のターンで、自分のステージのエールの枚数が相手より少ないなら、このホロメンが受けるアーツダメージ-20。'
+				},
+				{
+					type: 'arts_1',
+					text: '「よしよし」担当　110+　特攻:青+50\n相手のステージにエールが5枚以上あるなら、このアーツ+50。相手のステージのエールが7枚以上あるなら、かわりに、このアーツ+80。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1128,7 +1621,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'パズルゴッド\n[ターンに1回]自分の〈ジジ・ムリン〉に重なっているホロメン1枚をアーカイブできる:自分の〈ジジ・ムリン〉1人をアクティブにする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'グレムリンイリュージョン　50　特攻:青+50\nこのホロメンに重なっているホロメンが0枚なら、相手のコラボホロメンかバックホロメン1人に特殊ダメージ30を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1146,7 +1648,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'ﾎﾎｯ\n[コラボポジション限定]このホロメンが相手のホロメンをダウンさせた時、自分の推しホロメンが〈音乃瀬奏〉なら、このホロメンをバックポジションに移動させる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'おまえら、見たか！　100+　特攻:青+50\n自分のステージのエールの枚数が相手より多いなら、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1164,7 +1675,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '仲間たちに笑顔を\n自分のステージのエール1～2枚を選び、このホロメン以外の#FLOW GLOWを持つホロメンに割り振って付け替えられる。'
+				},
+				{
+					type: 'arts_1',
+					text: '笑いに捧げた人生　50\nこのホロメンのエール2枚をアーカイブできる:自分のデッキを2枚引く。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1182,7 +1703,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '自分を虎だと思ってる成人女性\n自分のパフォーマンスステップの間、自分のセンターの〈虎金妃笑虎〉の黄エールすべては、2枚として扱う。'
+				},
+				{ type: 'arts_1', text: '研ぎ澄まされるセンス　140　特攻:青+50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1200,7 +1727,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'During this turn, 1 of your 〈Ichijou Ririka〉 requires -1 colorless for its Arts. You may only use 〈Struggle Meal〉 once a turn.'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1218,7 +1750,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'もう一発！　10\n[センターポジション限定][ターンに1回]このアーツを使った後、同じアーツをもう1回使える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1236,7 +1773,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'スキあり！\n[センターポジション限定]相手のセンターホロメンに特殊ダメージ30を与える。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ガードクラッシュ！　40+\nこのアーツがこのターンに使う3回目のアーツなら、このアーツ+30。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1254,7 +1800,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'ガードもなんとかする獅白ぼたん\n[センターポジション限定]このホロメンがアーツダメージを受ける時、受けるダメージが30～50なら、そのダメージを受けない。'
+				},
+				{
+					type: 'arts_1',
+					text: 'スタンコンボ！　20\nこのアーツでダメージを与えた時、前の相手のターンに自分のホロメンがダウンしていたなら、このアーツの対象のホロメンをお休みさせてバックポジションに移動させる。そのホロメンは次の相手のリセットステップでアクティブにならない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1272,7 +1827,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'ねぽらぼの絆\n自分のデッキから、#5期生を持つ2ndホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ラッシュ！　20　特攻:紫+50\n[ターンに1回]このアーツを使った後、同じアーツをもう1回使える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1290,7 +1854,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '国際部からの応援\n自分のステージに〈ハコス・ベールズ〉がいるなら、このホロメンのアーツに必要な無色-1。'
+				},
+				{
+					type: 'arts_1',
+					text: 'スバルの底力なめんじゃねえ！　70+　特攻:赤+50\n自分のステージに〈大空スバル〉が4人以上いるなら、このアーツ+70。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1308,7 +1881,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'あんたたち、いくわよ！ぺこ！\n自分のデッキから、〈野うさぎ同盟〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: 'ぺこらいぶの時間　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1326,7 +1905,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '幅広い声質\n自分のステージに[緑青黄]エールがあるなら、自分のデッキから、Debut〈アユンダ・リス〉1枚をステージに出す。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'リスの歌、聴いてね！　20\nこのホロメンに緑エールが付いているなら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1344,7 +1932,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'ホロIDのやんちゃ娘\n自分のステージのホロメン1人を選ぶ。自分のステージに[緑青黄]エールがあるなら、選んだホロメンのHP30回復。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ちょっといたずらが好きなだけ　40+\nこのホロメンに青エールが付いているなら、このアーツ+20。このホロメンに黄エールが付いているなら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1362,7 +1959,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'United AREA 15　60+\n自分のエールデッキの上から1枚を自分の#ID1期生を持つBuzzホロメンに送る。このホロメンに[緑青黄]エールが合計10枚以上付いているなら、このアーツ+200。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1380,7 +1983,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '見て見て、雪だるま！\n自分のステージのエール1～3枚を選び、自分のホロメンに割り振って付け替えられる。'
+				},
+				{
+					type: 'arts_1',
+					text: '冬の奇跡　140　特攻:黄+50\nこのホロメンに[緑青黄]エールが付いているなら、自分のデッキを2枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1398,7 +2010,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '団長と過ごす甘いひととき\n自分のホロパワー1～2枚をアーカイブできる:アーカイブしたホロパワー1枚につき、自分のデッキから、〈牛丼〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'みんなにはナイショだよ　100+　特攻:黄+50\nこのターンに自分が〈牛丼〉を使っていたなら、このアーツ+60。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1416,7 +2037,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'これあげるのらね\n自分の推しホロメンが〈姫森ルーナ〉なら、自分のアーカイブのカード名に「パソコン」を含むアイテム1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: '等価交換なのら～　20\n自分のアーカイブにカード名に「パソコン」を含むアイテムがあるなら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1434,7 +2064,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '恐竜愛\n[コラボポジション限定]相手のターンで、このホロメンがダウンした時、自分のセンターホロメンに#恐竜を持つツールが付いているなら、自分の減るライフ-1。'
+				},
+				{ type: 'arts_1', text: 'サバイバルの始まり　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1452,7 +2088,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'もっと心のくすぐったい部分から仲良くなりたいな\n自分のステージのホロメンが3人以下なら、自分のデッキから、#1期生を持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'めげない！しょげない！諦めない！　40\n自分の手札1枚をアーカイブし、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1470,7 +2115,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '熟練のサバイバル術\n[コラボポジション限定]自分のセンターホロメンに#恐竜を持つツールが付いているなら、相手のホロメンのアーツは、自分のセンターホロメンしか対象にできない。'
+				},
+				{ type: 'arts_1', text: '頼もしき相棒　50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1488,7 +2139,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '神加護\n自分の#恐竜を持つツールが付いている〈アキ・ローゼンタール〉全員のHP30回復。'
+				},
+				{
+					type: 'arts_1',
+					text: 'テイムがうまくいきますように　100+　特攻:紫+50\n自分の#恐竜を持つツールが付いているホロメンがいるなら、このアーツ+40。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1506,7 +2166,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'holoh3ro集合！\n自分のデッキの上から3枚を見る。その中から、#ID3期生を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: 'Kaela is COOL　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1524,7 +2190,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '考えてるヒマなんてない！\n自分のステージにエールが2枚以上あるなら、自分のデッキを1枚引く。'
+				},
+				{ type: 'arts_1', text: 'ポリス出勤！　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1542,7 +2214,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '仲良くやろうじゃありませんか　20\n自分のホロパワー1枚をアーカイブできる:自分のデッキから、#ReGLOSSを持つDebutホロメン2枚をステージに出す。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1560,7 +2237,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '小粋なおすそわけ\n自分のホロパワー1枚をアーカイブできる:自分のエールデッキの上から1枚を自分の#ReGLOSSを持つホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: '風流な返礼　30\n自分のアーカイブのエール1枚を自分の#ReGLOSSを持つホロメンに送れる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1578,7 +2264,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '伝統の申し子\n自分のアーカイブに#文化を持つサポートが3枚以上あるなら、このホロメンのHP+30。'
+				},
+				{
+					type: 'arts_1',
+					text: '革新の体現者　40\n自分のアーカイブに#文化を持つサポートが3枚以上あるなら、相手のホロメン1人に特殊ダメージ30を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1596,7 +2291,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'いい質問ですねぇ\n自分のデッキから、#文化を持つサポート1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'これを言うためにホロライブに入った！　60+　特攻:白+50\n自分のホロパワー1～2枚をアーカイブできる:アーカイブしたホロパワー1枚につき、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1614,7 +2318,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '一緒に歌おう！\n自分のステージの#歌を持つ2ndホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。'
+				},
+				{
+					type: 'arts_1',
+					text: '高め合う歌い手　20\nこのアーツがこのターンに使う3回目のアーツなら、自分のデッキから2nd〈常闇トワ〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1632,7 +2345,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '8の段言ってみて\n相手のセンターホロメンのバトンタッチに必要な無色が3つ以上なら、相手のホロメン1人に特殊ダメージ20を与える。自分のブルームエフェクト「8の段言ってみて」はターンに1回しか使えない。'
+				},
+				{ type: 'arts_1', text: '8×5＝45　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1650,7 +2369,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: '元ヤン（グガール）　20' },
+				{ type: 'arts_2', text: '誰がおばさんじゃ！　60' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1668,7 +2390,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '弱音はここに置いていく　30\n自分のデッキを1枚引き、手札1枚をアーカイブする。'
+				},
+				{
+					type: 'arts_2',
+					text: 'リスクをバネに　50+\n自分の初期ライフから減っているライフ1につき、このアーツ+10。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1686,7 +2417,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'リラックスプレジデント\n自分のデッキから、〈莉々華が作ったご飯食べられるよね？〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'てこやふ　50+\n自分のアーカイブの〈限界飯〉1枚につき、このアーツ+10。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1704,7 +2444,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '料理系VTuber？\nこのホロメンがダウンした時、自分のアーカイブの〈限界飯〉1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: '限界の先へ　100+　特攻:緑+50\n自分のアーカイブの〈限界飯〉1枚につき、このアーツ+20。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1722,7 +2471,14 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'お金取るで？\n自分のアーカイブの#FLOW GLOWを持つホロメン1枚を手札に戻せる。戻したなら、相手は、自身のデッキを1枚引く。自分のブルームエフェクト「お金取るで？」はターンに1回しか使えない。'
+				},
+				{ type: 'arts_1', text: 'やーらし！　70+\n相手の手札が7枚以上あるなら、このアーツ+50。' },
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1740,7 +2496,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '「アソビ」心\n[ターンに1回]このホロメンがアーツダメージを受けた時、自分のデッキを1枚引く。'
+				},
+				{ type: 'arts_1', text: 'お面の少女　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1758,7 +2520,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '郵便屋兼運び屋　20+\n自分のステージのエールの枚数が相手より少ないなら、このアーツ+20。'
+				},
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1776,7 +2544,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '渡す手紙はどこだっけ？\n自分のデッキを1枚引く。自分のステージのエールの枚数が相手より少ないなら、かわりに、自分のデッキを2枚引き、手札1枚をデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: '読まずにたべちゃった！　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1794,7 +2568,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'どんどん届けちゃいますよ？\n相手のエールデッキの上から1枚を相手のホロメンに送れる:この能力でエールを送られたホロメンに特殊ダメージ30を与える。自分のブルームエフェクト「どんどん届けちゃいますよ？」はターンに1回しか使えない。'
+				},
+				{
+					type: 'arts_1',
+					text: 'お届け先（ターゲット）はあなた　40+\n相手のステージにエールが5枚以上あるなら、このアーツ+30。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1812,7 +2595,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '最高のアソビを求めて\n相手のアーカイブのエール1～3枚を相手のホロメン1人に送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'よしよししてあげます　60+　特攻:白+50\n自分のステージのエールの枚数が相手より少ないなら、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1830,7 +2622,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '酒は百薬の長\n[コラボポジション限定][ターンに1回]自分のターンで、自分の#ラミィのお酒を持つサポートがアーカイブに置かれた時、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'arts_1',
+					text: '酔えば酔うほど強くなる　10+\n自分のアーカイブに#ラミィのお酒を持つサポートが5枚以上あるなら、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1848,7 +2649,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '虎と繋がりたい\n自分の推しホロメンが〈虎金妃笑虎〉なら、自分のエールデッキの上から1枚をアーカイブできる:自分のデッキを1枚引く。'
+				},
+				{ type: 'arts_1', text: '虎のいる生活　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1866,7 +2673,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'サイコロを1回振る。1なら、自分のデッキから、1stホロメン1枚を公開し、手札に加える。1以外なら、自分のデッキから、エクストラを持つDebutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1884,7 +2696,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈アユンダ・リス〉でなければ使えない。\n\n\n\n以下の能力から1つを選んで使う。\n\n\n\n■相手のアーカイブのエール以外のカードを1枚選ぶ。選んだカードを相手のデッキの下に戻す。\n\n■相手は、自身のステージのツール1枚をアーカイブする。\n\n\n\n自分の〈アユンダモード〉はターンに1回しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1902,7 +2719,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のアーカイブのファン1～2枚を選び、自分のホロメンに割り振って付ける。その後、自分のステージにファンが3枚以上あるなら、相手のセンターホロメンに特殊ダメージ50を与える。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1920,7 +2742,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分のステージのホロメン全員が#アソビ★まわり隊を持つホロメンでなければ使えない。\n\n\n\n自分のデッキを2枚引く。自分のステージのエールの枚数が相手より少ないなら、相手のホロメン1人に特殊ダメージ20を与える。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1938,7 +2765,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。その後、自分のステージに同じカード名の[Debutと1stと2nd]ホロメンがいるなら、自分のデッキを2枚引く。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1956,7 +2788,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈音乃瀬奏〉でなければ使えない。\n\n\n\nこのターンの間、自分のステージの〈音乃瀬奏〉全員のアーツ+20。その後、自分のアーカイブのエール1～3枚を選び、自分の〈音乃瀬奏〉に割り振って送る。この能力でエールを送られたホロメン1人につき、自分のデッキを1枚引く。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1974,7 +2811,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈獅白ぼたん〉でなければ使えない。\n\n\n\nこのターンの間、自分のステージの〈獅白ぼたん〉全員のアーツ+20し、自分のステージの〈獅白ぼたん〉がアーツダメージで相手のセンターホロメンをダウンさせた時、相手は、自身のバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -1992,7 +2834,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈儒烏風亭らでん〉でなければ使えない。\n\n\n\n自分のデッキの上から1枚をホロパワーにする。\n\n自分の〈儒烏風亭らでんの美術館巡り〉はターンに1回しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2010,7 +2857,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、前の相手のターンに自分のホロメンがダウンしていなければ使えない。\n\n\n\n自分のセンターホロメンを選ぶ。次の相手のパフォーマンスステップが開始する時、自分のコラボホロメンがいるなら、選んだホロメンをお休みさせてバックポジションに移動させる。そのホロメンは、次の自分のリセットステップでアクティブにならない。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2028,7 +2880,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈アユンダ・リス〉でなければ使えない。\n\n\n\n自分のデッキを4枚引く。次の自分のパフォーマンスステップが開始する時、自分の手札2枚をアーカイブする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2046,7 +2903,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージの〈一条莉々華〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。その後、自分のアーカイブに〈限界飯〉が3枚以上あるなら、自分のアーカイブのエール1枚を自分の〈一条莉々華〉に送る。\n\n自分の〈莉々華が作ったご飯食べられるよね？〉はターンに1回しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2064,7 +2926,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈一条莉々華〉で、自分のライフが初期ライフから7以上減っていなければ使えない。\n\n\n\n相手は、自身のホロパワーの上から2枚をアーカイブする。その後、自分のデッキの上から2枚をホロパワーにする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2082,7 +2949,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている〈獅白ぼたん〉のアーツ+20。\n\n\n\n相手のターンで、このツールが付いているホロメンがダウンした時、自分の手札1枚をアーカイブできる:このツールを手札に戻す。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2100,7 +2972,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '◆2nd〈アキ・ローゼンタール〉に付いていたら能力追加\n\n■このホロメンのHP+300。\n\n■このホロメンのアーツは、自分のコラボホロメンがいなければ使えない。\n\n■このホロメンがダウンした時、さらに自分のライフ-2。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2118,7 +2995,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '◆〈アキ・ローゼンタール〉に付いていたら能力追加\n\n■このホロメンがコラボした時、自分のデッキの上から4枚を見る。その中から、〈アキ・ローゼンタール〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n■このホロメンがダウンした時、このホロメンに付いている〈プテラノドン〉1枚をデッキの下に戻す。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2136,7 +3018,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている〈鈴鳴つづり〉のアーツ+10。\n\n\n\n◆1st以上の〈鈴鳴つづり〉に付いていたら能力追加\n\n■このホロメンがアーツを使った時、相手のエールが3枚以上付いているホロメン1人に特殊ダメージ20を与える。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2154,7 +3041,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: 'ゲージ溜め自分の〈獅白ぼたん〉がこのターンに3回目のアーツを使った時、自分のデッキを1枚引く。自分の〈獅白ぼたん〉がこのターンに4回目のアーツを使う時、そのアーツ+30。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-3]ダウンボーナス[ターンに1回]自分の〈獅白ぼたん〉がこのターンに使った4回目のアーツで相手のホロメンをダウンさせた時に使える:自分のライフが2以上なら、自分のデッキを3枚引く。自分のライフが1なら、相手のライフ-1。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2172,7 +3068,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: 'クールなアユンダ[ターンに1回]自分のセンターが〈アユンダ・リス〉なら、自分のエールステップの後に、もう1回エールステップを開始する。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-5]天真爛漫なリス[ターンに1回]自分のアーカイブの[緑青黄]エールすべてを自分のセンターホロメンに送る。自分のステージにエールが10枚以上あるなら、このターンの間、自分のステージの〈アユンダ・リス〉全員のアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2190,7 +3095,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]最強テイマー[ターンに1回]自分のデッキから、異なるカード名の#恐竜を持つツール2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-3]原始の洗礼[ゲームに1回]自分のセンターが2nd〈アキ・ローゼンタール〉なら、お互いの#恐竜を持つツールが付いていない[センターホロメンとコラボホロメン]に特殊ダメージ100を与える。ただし、この能力でダウンしてもライフは減らない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2208,7 +3122,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '知識あふれる文化人ゲーム開始前に、自分のデッキの上から10枚をホロパワーにする（ホロパワーは1枚ずつ置く）。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-3]今日はこれだけ覚えて帰ってください[ターンに1回]自分の#ReGLOSSを持つコラボホロメンがいるなら、この能力でホロパワーからアーカイブしたカードの中から1枚を手札に加える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2226,7 +3149,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '社長の一手自分のターンが終了する時、自分のライフの上から1枚をエールデッキの下に戻す。自分のライフが3以下で、自分のコラボが〈一条莉々華〉なら、戻さない。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]莉々華のスペシャリテ[ターンに1回]自分のデッキを3枚引く。その後、このターンに自分が〈限界飯〉を使っていないなら、自分の手札2枚をアーカイブする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2244,7 +3176,16 @@ export const cards = {
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-2]運び屋のお仕事[ターンに1回]相手のエールデッキの上から2枚を相手のホロメン1人に送る。この能力で送ったエール1枚につき、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'sp_oshi_skill',
+					text: '[ホロパワー:-2]お届けの報酬[ゲームに1回]相手のステージのホロメン1人を選ぶ。選んだホロメンに、そのホロメンのエール1枚につき、特殊ダメージ30を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2262,7 +3203,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'どんどん行こうか　20　特攻:赤+50\nこのアーツを使った後、このホロメンが持つ異なるアーツ名のアーツをもう1回使える。'
+				},
+				{
+					type: 'arts_2',
+					text: 'ずっと、ぼターン！　100+　特攻:赤+50\nこのアーツがこのターンに使う3回目のアーツなら、このアーツ+50。4回目のアーツなら、かわりに、このアーツ+70し、自分のデッキの上から1枚をホロパワーにする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2280,7 +3230,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '汚くてもなんでも勝つ！\nこのターンの間、自分のSP推しスキル「幸運兎」の[ホロパワー：-3]を[ホロパワー：-1]に変更する。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ぺこちゃん、壊れちゃうよ～　160　特攻:紫+50\nサイコロを3回振る。出た目の合計数が15以上なら、手札が7枚になるまで、自分のデッキを引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2298,7 +3257,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'The Rise of the NUT Warrior　\n自分のエールデッキの枚数が0枚なら、このホロメンのアーツダメージは軽減されない。'
+				},
+				{
+					type: 'arts_1',
+					text: 'エールの導き　240　特攻:青+50\n[センターポジション限定]このホロメンのエールすべてをアーカイブする。自分のデッキを2枚引き、自分のデッキの上から2枚をホロパワーにする。自分のアーカイブのエール2枚を#ID1期生を持つホロメン1人に送る。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2316,7 +3284,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'ルーナイトに捧ぐ演奏\n自分の推しホロメンが〈姫森ルーナ〉なら、自分のアーカイブの〈ルーナイト〉1～2枚を選び、自分の〈姫森ルーナ〉に割り振って付けられる。'
+				},
+				{
+					type: 'arts_1',
+					text: '姫は強きパソコンを所望する　100+　特攻:黄+50\n自分の手札のカード名に「パソコン」を含むアイテム1～2枚をアーカイブできる:アーカイブしたアイテム1枚につき、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2334,7 +3311,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'テイムの名手\nこのホロメンは、Buzzホロメンからアーツダメージを受けない。'
+				},
+				{
+					type: 'arts_1',
+					text: '恐竜ちゃんたち、やっちゃって！　170　特攻:緑+50\n[センターポジション限定]このホロメンに〈ティラノサウルス〉が付いているなら、相手のセンターホロメンとコラボホロメンに特殊ダメージ50を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2352,7 +3338,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'お困りごとは解決あるのみ\n自分の推しホロメンが〈百灯キョーコ〉なら、自分のアーカイブのエール1～2枚をこのホロメンに送れる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ほとばしる情熱　150　特攻:紫+50\n自分の手札が自分のステージのエールの枚数と同じになるまで、自分のデッキを引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2370,7 +3365,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '風情に誘われて\n自分のターンで、このホロメンがホロパワーからアーカイブに置かれた時、このホロメンを自分の手札に加える。'
+				},
+				{
+					type: 'arts_1',
+					text: 'マジ雅じゃんそれ～！　120　特攻:赤+50\n自分の推しホロメンが〈儒烏風亭らでん〉なら、自分のホロパワー3枚をアーカイブできる:自分のアーカイブに#文化を持つサポートが5枚以上あるなら、相手のDebut以外のホロメン2人に特殊ダメージ100を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2388,7 +3392,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'もちうまい\n相手のHPが100以上減っているバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ぴゃーーーーーーーー　50　特攻:赤+50\n自分のアーカイブの〈けはい〉1枚をこのホロメンに付ける。その後、相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2406,7 +3419,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '酔っぱらいわかめ\n[センターポジション限定]自分のライフが初期ライフから4以上減っているなら、相手のセンターホロメンのエール1枚をエールデッキの下に戻す。戻したなら、自分のエールデッキの上から1枚をこのホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ろんとうにすみせまんでした。　120+　特攻:黄+50\n自分のライフが初期ライフから4以上減っているなら、このアーツ+60。6以上減っているなら、かわりに、このアーツ+100。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2424,7 +3446,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'タダでは転ばない\nこのホロメンがダウンした時、自分のアーカイブの〈熱千めら〉1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'わしは負けんのじゃー！　150　特攻:緑+50\n自分のアーカイブのギフトを持つホロメン20枚をデッキに戻してシャッフルできる:相手のライフ-1。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2442,7 +3473,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '暗躍する運び屋\n[センターポジション限定]相手のターンで、自分のステージのエールの枚数が相手より少ないなら、このホロメンが受けるアーツダメージ-20。'
+				},
+				{
+					type: 'arts_1',
+					text: '「よしよし」担当　110+　特攻:青+50\n相手のステージにエールが5枚以上あるなら、このアーツ+50。相手のステージのエールが7枚以上あるなら、かわりに、このアーツ+80。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2460,7 +3500,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '自分を虎だと思ってる成人女性\n自分のパフォーマンスステップの間、自分のセンターの〈虎金妃笑虎〉の黄エールすべては、2枚として扱う。'
+				},
+				{ type: 'arts_1', text: '研ぎ澄まされるセンス　140　特攻:青+50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2478,7 +3524,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '争え…\n自分のデッキから、〈獅白ぼたんのアケコン〉1枚を自分の〈獅白ぼたん〉に付ける。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: '連打！　10\n[ターンに1回]このアーツを使った後、同じアーツをもう1回使える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2496,7 +3551,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'こーうん！\n[センターポジション限定]このホロメン以外の自分の〈兎田ぺこら〉全員が受けるアーツダメージ-20。'
+				},
+				{
+					type: 'arts_1',
+					text: 'あわよくばもっていく　50\n自分のデッキの上から4枚を見る。その中から、〈兎田ぺこら〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2514,7 +3579,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '響き渡る凱歌\n自分の推しホロメンが〈IRyS〉なら、自分のデッキの上から2枚をホロパワーにする。その後、自分のホロパワーを見る。その中から2枚を手札に加える。そしてホロパワーをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: '天使の加護、悪魔の気まぐれ　60　特攻:紫+50\n自分のアーカイブの[マスコットとファン]合計2枚を選び、自分の〈IRyS〉に割り振って付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2532,7 +3606,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '走れ、青春の稲妻！\n自分のターンの間、自分のセンターホロメンのバトンタッチに必要な無色-2。'
+				},
+				{
+					type: 'arts_1',
+					text: 'あふれる青春パワー　130　特攻:赤+50\nこのアーツで相手のホロメンをダウンさせた時、与えたダメージが300以上なら、自分のデッキの上から4枚をホロパワーにする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2550,7 +3633,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '可憐な旅人\nこのホロメンのエール1枚をアーカイブできる:自分のデッキの上から4枚を見る。その中から、〈アユンダ・リス〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: '魔法の森まで一緒にどう？　50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2568,7 +3657,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '姫を守る騎士たち\n自分のステージの〈ルーナイト〉1枚をアーカイブできる:自分のデッキから、カード名に「パソコン」を含むアイテム1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'うむ、くるしゅうないぞ！　40\n自分のファンが付いているホロメンがいるなら、自分のエールデッキの上から1枚を自分のホロメンに送る。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2586,7 +3684,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '微睡みのトラウム\n自分の推しホロメンが〈セシリア・イマーグリーン〉なら、このホロメンをお休みさせ、自分のデッキの上から2枚を見る。その中から、1枚を手札に加える。そして残ったカードをデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: '古き時代より目覚めし者　90' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2604,7 +3708,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'FLOW GLOWとしての本懐　\nこのターンにステージに出た#FLOW GLOWを持つDebutホロメン1人を選ぶ。前の相手のターンに、自分の#FLOW GLOWを持つホロメンがダウンしていたなら、選んだホロメンを手札のホロメンを使ってBloomできる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'みんな、飛ばしていくよ！　60\n自分のエールデッキの上から1枚をこのターンにBloomした#FLOW GLOWを持つホロメンに送る。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2622,7 +3736,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '備えは万全\n[バックポジション限定]自分のステージに〈アキ・ローゼンタール〉が3人以上いるなら、相手のパフォーマンスステップの間、自分のライフは相手の能力で減らない。'
+				},
+				{
+					type: 'arts_1',
+					text: '全ロス回避　50\n自分のアーカイブの〈アキ・ローゼンタール〉1枚を手札に戻す。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2640,7 +3764,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'これがみことみんなの絆にぇ！　40\n自分のデッキから、[〈金時〉と〈マグチ〉と〈みこだにぇー〉と〈35P〉]合計2枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2658,7 +3787,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'モココたちはいつも一緒！\n自分のアーカイブの自分の推しホロメンと同じカード名の#Adventを持つホロメン1～2枚を手札に戻す。'
+				},
+				{
+					type: 'arts_1',
+					text: 'シンクロドロー　120　特攻:緑+50\n自分のセンターが自分の推しホロメンと同じカード名なら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2676,7 +3814,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '休憩もそろそろ終わりかな\n[センターポジション限定][ターンに1回]このホロメンがアーツダメージを受けた時、自分のエールデッキの上から1枚を自分の#アソビ★まわり隊！を持つバックホロメンに送れる。'
+				},
+				{ type: 'arts_1', text: '情熱チャージ完了　50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2694,7 +3838,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '湧き出る知識\n自分のホロパワーが5枚以上あるなら、自分のデッキを2枚引き、手札1枚をホロパワーにする。自分のブルームエフェクト「湧き出る知識」はターンに1回しか使えない。'
+				},
+				{ type: 'arts_1', text: 'まだまだ語り足りません　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2712,7 +3862,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '魅力的な収集物\n自分の手札のサポート2枚をアーカイブできる:自分のデッキから、〈シオリ・ノヴェラ〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'コレクションの対価　40+\n自分のアーカイブにサポートが4枚以上あるなら、このアーツ+40。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2730,7 +3889,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'フワワたちはいつも仲良し！\n自分のアーカイブのエール1～2枚を自分の推しホロメンと同じカード名の#Adventを持つホロメン1人に送れる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'シンクロアタック　100　特攻:赤+50\n自分のセンターが自分の推しホロメンと同じカード名なら、相手のホロメン1人に特殊ダメージ30を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2748,7 +3916,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '重き愛を背負え！\n[センターポジション限定]相手のセンターホロメンのバトンタッチに必要な無色が3つ以上なら、相手のセンターホロメンのアーツに必要な無色+1。'
+				},
+				{
+					type: 'arts_1',
+					text: 'SNSに載せるからみんな集合！　40\n自分のデッキの上から3枚を見る。その中から、#FLOW GLOWを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2766,7 +3944,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '社長からの招集\n自分のデッキの上から3枚を見る。その中から、#ReGLOSSを持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: 'いいこと思いついた！！　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2784,7 +3968,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '交渉成立\n自分の推しホロメンが〈鷹嶺ルイ〉で、前の相手のターンに自分のホロメンがダウンしていたなら、自分のメインステップに、自分のDebutホロメンを、手札のこのホロメンを使ってBloomレベルを無視してBloomできる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ﾊｯﾊｰ↑　70+　特攻:黄+50\n[センターポジション限定]このターンにこのホロメンがBloomしていたなら、このアーツ+70。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2802,7 +3995,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '「変な本」の加護\n相手のステージのホロメン全員が、相手の推しホロメンと異なる色を持つなら、このホロメンのアーツは、相手のバックの2ndホロメンも対象にできる。'
+				},
+				{
+					type: 'arts_1',
+					text: '縦横無尽な触手　150　特攻:緑+50\n相手のステージのホロメン全員が、相手の推しホロメンと異なる色を持つなら、相手のホロメン1人に特殊ダメージ50を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2820,7 +4022,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '火消しの心意気\n自分のデッキから、ギフトを持つホロメン1～3枚をアーカイブする。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: '見回りタイム　30\n自分のアーカイブにギフトを持つホロメンが4枚以上あるなら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2838,7 +4049,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'ヤギの郵便屋さん\n相手のパフォーマンスステップが終了する時、自分のステージのエールの枚数が相手より少ないなら、自分のアーカイブのエール1枚をこのホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'お届け物は丁寧にっ…！？　50\n自分のデッキの上から4枚を見る。その中から、〈鈴鳴つづり〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2856,7 +4077,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'パズルゴッド\n[ターンに1回]自分の〈ジジ・ムリン〉に重なっているホロメン1枚をアーカイブできる:自分の〈ジジ・ムリン〉1人をアクティブにする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'グレムリンイリュージョン　50　特攻:青+50\nこのホロメンに重なっているホロメンが0枚なら、相手のコラボホロメンかバックホロメン1人に特殊ダメージ30を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2874,7 +4104,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'ﾎﾎｯ\n[コラボポジション限定]このホロメンが相手のホロメンをダウンさせた時、自分の推しホロメンが〈音乃瀬奏〉なら、このホロメンをバックポジションに移動させる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'おまえら、見たか！　100+　特攻:青+50\n自分のステージのエールの枚数が相手より多いなら、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2892,7 +4131,17 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '仲間たちに笑顔を\n自分のステージのエール1～2枚を選び、このホロメン以外の#FLOW GLOWを持つホロメンに割り振って付け替えられる。'
+				},
+				{
+					type: 'arts_1',
+					text: '笑いに捧げた人生　50\nこのホロメンのエール2枚をアーカイブできる:自分のデッキを2枚引く。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2910,7 +4159,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'ｽﾃﾝﾊﾞｰｲ\n自分が後攻で最初のターンなら、自分のデッキから、［1st〈獅白ぼたん〉と〈獅白ぼたんのアケコン〉］1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'さすしし　10\nこのホロメンのエール1枚を自分の他のホロメンに付け替えられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2928,7 +4186,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'ガードもなんとかする獅白ぼたん\n[センターポジション限定]このホロメンがアーツダメージを受ける時、受けるダメージが30～50なら、そのダメージを受けない。'
+				},
+				{
+					type: 'arts_1',
+					text: 'スタンコンボ！　20\nこのアーツでダメージを与えた時、前の相手のターンに自分のホロメンがダウンしていたなら、このアーツの対象のホロメンをお休みさせてバックポジションに移動させる。そのホロメンは次の相手のリセットステップでアクティブにならない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2946,7 +4213,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'ねぽらぼの絆\n自分のデッキから、#5期生を持つ2ndホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ラッシュ！　20　特攻:紫+50\n[ターンに1回]このアーツを使った後、同じアーツをもう1回使える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2964,7 +4240,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '国際部からの応援\n自分のステージに〈ハコス・ベールズ〉がいるなら、このホロメンのアーツに必要な無色-1。'
+				},
+				{
+					type: 'arts_1',
+					text: 'スバルの底力なめんじゃねえ！　70+　特攻:赤+50\n自分のステージに〈大空スバル〉が4人以上いるなら、このアーツ+70。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -2982,7 +4267,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'かわいいもの大好き！\n自分が後攻で最初のターンなら、自分のエールデッキの上から2枚を見る。その中から、エール1枚を自分のホロメンに送る。そして残ったエールをアーカイブする。'
+				},
+				{ type: 'arts_1', text: '森に持って帰る！　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3000,7 +4291,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'United AREA 15　60+\n自分のエールデッキの上から1枚を自分の#ID1期生を持つBuzzホロメンに送る。このホロメンに[緑青黄]エールが合計10枚以上付いているなら、このアーツ+200。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3018,7 +4315,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '見て見て、雪だるま！\n自分のステージのエール1～3枚を選び、自分のホロメンに割り振って付け替えられる。'
+				},
+				{
+					type: 'arts_1',
+					text: '冬の奇跡　140　特攻:黄+50\nこのホロメンに[緑青黄]エールが付いているなら、自分のデッキを2枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3036,7 +4342,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '団長と過ごす甘いひととき\n自分のホロパワー1～2枚をアーカイブできる:アーカイブしたホロパワー1枚につき、自分のデッキから、〈牛丼〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'みんなにはナイショだよ　100+　特攻:黄+50\nこのターンに自分が〈牛丼〉を使っていたなら、このアーツ+60。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3054,7 +4369,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'にもパン\n自分が後攻で最初のターンなら、自分のデッキから、［2nd〈アキ・ローゼンタール〉とツール］1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: '癒し系ハーフエルフ　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3072,7 +4393,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '熟練のサバイバル術\n[コラボポジション限定]自分のセンターホロメンに#恐竜を持つツールが付いているなら、相手のホロメンのアーツは、自分のセンターホロメンしか対象にできない。'
+				},
+				{ type: 'arts_1', text: '頼もしき相棒　50' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3090,7 +4417,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '神加護\n自分の#恐竜を持つツールが付いている〈アキ・ローゼンタール〉全員のHP30回復。'
+				},
+				{
+					type: 'arts_1',
+					text: 'テイムがうまくいきますように　100+　特攻:紫+50\n自分の#恐竜を持つツールが付いているホロメンがいるなら、このアーツ+40。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3108,7 +4444,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'holoh3ro集合！\n自分のデッキの上から3枚を見る。その中から、#ID3期生を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: 'Kaela is COOL　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3126,7 +4468,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'さて、お立ち会い\n自分のホロパワーを見る。その中から、#文化を持つサポート1枚を公開し、手札に加える。そしてホロパワーをシャッフルする。自分が後攻で最初のターンなら、自分のデッキを1枚引く。'
+				},
+				{ type: 'arts_1', text: '解説開始　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3144,7 +4492,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '伝統の申し子\n自分のアーカイブに#文化を持つサポートが3枚以上あるなら、このホロメンのHP+30。'
+				},
+				{
+					type: 'arts_1',
+					text: '革新の体現者　40\n自分のアーカイブに#文化を持つサポートが3枚以上あるなら、相手のホロメン1人に特殊ダメージ30を与える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3162,7 +4519,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'いい質問ですねぇ\n自分のデッキから、#文化を持つサポート1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'これを言うためにホロライブに入った！　60+　特攻:白+50\n自分のホロパワー1～2枚をアーカイブできる:アーカイブしたホロパワー1枚につき、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3180,7 +4546,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '一緒に歌おう！\n自分のステージの#歌を持つ2ndホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。'
+				},
+				{
+					type: 'arts_1',
+					text: '高め合う歌い手　20\nこのアーツがこのターンに使う3回目のアーツなら、自分のデッキから2nd〈常闇トワ〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3198,7 +4573,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'しごできっぽいでしょ？\n自分が後攻で最初のターンなら、自分のデッキから、[1st〈一条莉々華〉と〈限界飯〉]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: '社長業、絶好調！　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3216,7 +4597,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'リラックスプレジデント\n自分のデッキから、〈莉々華が作ったご飯食べられるよね？〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'てこやふ　50+\n自分のアーカイブの〈限界飯〉1枚につき、このアーツ+10。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3234,7 +4624,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '料理系VTuber？\nこのホロメンがダウンした時、自分のアーカイブの〈限界飯〉1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: '限界の先へ　100+　特攻:緑+50\n自分のアーカイブの〈限界飯〉1枚につき、このアーツ+20。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3252,7 +4651,14 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'お金取るで？\n自分のアーカイブの#FLOW GLOWを持つホロメン1枚を手札に戻せる。戻したなら、相手は、自身のデッキを1枚引く。自分のブルームエフェクト「お金取るで？」はターンに1回しか使えない。'
+				},
+				{ type: 'arts_1', text: 'やーらし！　70+\n相手の手札が7枚以上あるなら、このアーツ+50。' },
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3270,7 +4676,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '荷物のお届け\n自分が後攻で最初のターンなら、自分のデッキから、〈鈴鳴つづり〉2枚を公開し、手札に加える。そしてデッキをシャッフルする。さらに、相手のエールデッキの上から1枚を相手のホロメンに送る。'
+				},
+				{ type: 'arts_1', text: '一緒に笑顔もお届け　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3288,7 +4700,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'どんどん届けちゃいますよ？\n相手のエールデッキの上から1枚を相手のホロメンに送れる:この能力でエールを送られたホロメンに特殊ダメージ30を与える。自分のブルームエフェクト「どんどん届けちゃいますよ？」はターンに1回しか使えない。'
+				},
+				{
+					type: 'arts_1',
+					text: 'お届け先（ターゲット）はあなた　40+\n相手のステージにエールが5枚以上あるなら、このアーツ+30。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3306,7 +4727,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '最高のアソビを求めて\n相手のアーカイブのエール1～3枚を相手のホロメン1人に送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'よしよししてあげます　60+　特攻:白+50\n自分のステージのエールの枚数が相手より少ないなら、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3324,7 +4754,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '酒は百薬の長\n[コラボポジション限定][ターンに1回]自分のターンで、自分の#ラミィのお酒を持つサポートがアーカイブに置かれた時、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'arts_1',
+					text: '酔えば酔うほど強くなる　10+\n自分のアーカイブに#ラミィのお酒を持つサポートが5枚以上あるなら、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3342,7 +4781,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈アユンダ・リス〉でなければ使えない。\n\n\n\n以下の能力から1つを選んで使う。\n\n\n\n■相手のアーカイブのエール以外のカードを1枚選ぶ。選んだカードを相手のデッキの下に戻す。\n\n■相手は、自身のステージのツール1枚をアーカイブする。\n\n\n\n自分の〈アユンダモード〉はターンに1回しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3360,7 +4804,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分のステージのホロメン全員が#アソビ★まわり隊を持つホロメンでなければ使えない。\n\n\n\n自分のデッキを2枚引く。自分のステージのエールの枚数が相手より少ないなら、相手のホロメン1人に特殊ダメージ20を与える。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3378,7 +4827,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈獅白ぼたん〉でなければ使えない。\n\n\n\nこのターンの間、自分のステージの〈獅白ぼたん〉全員のアーツ+20し、自分のステージの〈獅白ぼたん〉がアーツダメージで相手のセンターホロメンをダウンさせた時、相手は、自身のバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3396,7 +4850,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈儒烏風亭らでん〉でなければ使えない。\n\n\n\n自分のデッキを2枚引き、手札1枚をホロパワーにする。その後、自分のアーカイブに#文化を持つサポートが3枚以上あるなら、自分のエールデッキの上から1枚を自分の#ReGLOSSを持つホロメンに送る。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3414,7 +4873,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージの〈一条莉々華〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。その後、自分のアーカイブに〈限界飯〉が3枚以上あるなら、自分のアーカイブのエール1枚を自分の〈一条莉々華〉に送る。\n\n自分の〈莉々華が作ったご飯食べられるよね？〉はターンに1回しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3432,7 +4896,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '◆〈アキ・ローゼンタール〉に付いていたら能力追加\n\n■このホロメンがコラボした時、自分のデッキの上から4枚を見る。その中から、〈アキ・ローゼンタール〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n■このホロメンがダウンした時、このホロメンに付いている〈プテラノドン〉1枚をデッキの下に戻す。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3450,7 +4919,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'Alo~na!　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3468,7 +4940,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'Konpeko~!　20+\nYou may roll a die once:If it is even, this Arts gets +20.'
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3486,7 +4964,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'Are you there, Everyone?　10\nIf you do not have a holomem with 〈Lu-knights〉 attached, reveal 1 〈Lu-knights〉 from your deck, and attach it to your holomem. Then, shuffle the deck.'
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3504,7 +4988,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'La-lion♪　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3522,7 +5009,14 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'Kon-Risu　20' },
+				{
+					type: 'arts_2',
+					text: 'Puru Puru~　60\nYou may reattach 1 cheer from this holomem to your 〈Inugami Korone〉.'
+				},
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3540,7 +5034,11 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'The Juufuutei Family Are Still Apprentice Curtain Raisers!　20' },
+				{ type: 'arts_2', text: 'I am Juufuutei Raden!　40' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3558,7 +5056,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'Kon-Riri　30' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3576,7 +5077,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'もう一発！　10\n[センターポジション限定][ターンに1回]このアーツを使った後、同じアーツをもう1回使える。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3594,7 +5100,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'スキあり！\n[センターポジション限定]相手のセンターホロメンに特殊ダメージ30を与える。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ガードクラッシュ！　40+\nこのアーツがこのターンに使う3回目のアーツなら、このアーツ+30。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3612,7 +5127,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'あんたたち、いくわよ！ぺこ！\n自分のデッキから、〈野うさぎ同盟〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: 'ぺこらいぶの時間　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3630,7 +5151,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '幅広い声質\n自分のステージに[緑青黄]エールがあるなら、自分のデッキから、Debut〈アユンダ・リス〉1枚をステージに出す。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'リスの歌、聴いてね！　20\nこのホロメンに緑エールが付いているなら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3648,7 +5178,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'ホロIDのやんちゃ娘\n自分のステージのホロメン1人を選ぶ。自分のステージに[緑青黄]エールがあるなら、選んだホロメンのHP30回復。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ちょっといたずらが好きなだけ　40+\nこのホロメンに青エールが付いているなら、このアーツ+20。このホロメンに黄エールが付いているなら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3666,7 +5205,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'これあげるのらね\n自分の推しホロメンが〈姫森ルーナ〉なら、自分のアーカイブのカード名に「パソコン」を含むアイテム1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: '等価交換なのら～　20\n自分のアーカイブにカード名に「パソコン」を含むアイテムがあるなら、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3684,7 +5232,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '恐竜愛\n[コラボポジション限定]相手のターンで、このホロメンがダウンした時、自分のセンターホロメンに#恐竜を持つツールが付いているなら、自分の減るライフ-1。'
+				},
+				{ type: 'arts_1', text: 'サバイバルの始まり　20' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3702,7 +5256,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'もっと心のくすぐったい部分から仲良くなりたいな\n自分のステージのホロメンが3人以下なら、自分のデッキから、#1期生を持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'めげない！しょげない！諦めない！　40\n自分の手札1枚をアーカイブし、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3720,7 +5283,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '考えてるヒマなんてない！\n自分のステージにエールが2枚以上あるなら、自分のデッキを1枚引く。'
+				},
+				{ type: 'arts_1', text: 'ポリス出勤！　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3738,7 +5307,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '仲良くやろうじゃありませんか　20\n自分のホロパワー1枚をアーカイブできる:自分のデッキから、#ReGLOSSを持つDebutホロメン2枚をステージに出す。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3756,7 +5330,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '小粋なおすそわけ\n自分のホロパワー1枚をアーカイブできる:自分のエールデッキの上から1枚を自分の#ReGLOSSを持つホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: '風流な返礼　30\n自分のアーカイブのエール1枚を自分の#ReGLOSSを持つホロメンに送れる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3774,7 +5357,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '8の段言ってみて\n相手のセンターホロメンのバトンタッチに必要な無色が3つ以上なら、相手のホロメン1人に特殊ダメージ20を与える。自分のブルームエフェクト「8の段言ってみて」はターンに1回しか使えない。'
+				},
+				{ type: 'arts_1', text: '8×5＝45　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3792,7 +5381,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: '元ヤン（グガール）　20' },
+				{ type: 'arts_2', text: '誰がおばさんじゃ！　60' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3810,7 +5402,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '弱音はここに置いていく　30\n自分のデッキを1枚引き、手札1枚をアーカイブする。'
+				},
+				{
+					type: 'arts_2',
+					text: 'リスクをバネに　50+\n自分の初期ライフから減っているライフ1につき、このアーツ+10。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3828,7 +5429,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '「アソビ」心\n[ターンに1回]このホロメンがアーツダメージを受けた時、自分のデッキを1枚引く。'
+				},
+				{ type: 'arts_1', text: 'お面の少女　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3846,7 +5453,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '郵便屋兼運び屋　20+\n自分のステージのエールの枚数が相手より少ないなら、このアーツ+20。'
+				},
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3864,7 +5477,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '渡す手紙はどこだっけ？\n自分のデッキを1枚引く。自分のステージのエールの枚数が相手より少ないなら、かわりに、自分のデッキを2枚引き、手札1枚をデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: '読まずにたべちゃった！　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3882,7 +5501,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '虎と繋がりたい\n自分の推しホロメンが〈虎金妃笑虎〉なら、自分のエールデッキの上から1枚をアーカイブできる:自分のデッキを1枚引く。'
+				},
+				{ type: 'arts_1', text: '虎のいる生活　30' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3900,7 +5525,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'サイコロを1回振る。1なら、自分のデッキから、1stホロメン1枚を公開し、手札に加える。1以外なら、自分のデッキから、エクストラを持つDebutホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3918,7 +5548,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のアーカイブのファン1～2枚を選び、自分のホロメンに割り振って付ける。その後、自分のステージにファンが3枚以上あるなら、相手のセンターホロメンに特殊ダメージ50を与える。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3936,7 +5571,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+20。その後、自分のステージに同じカード名の[Debutと1stと2nd]ホロメンがいるなら、自分のデッキを2枚引く。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3954,7 +5594,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のデッキを2枚引く。その後、自分のデッキの上から5枚を見る。その中から、[マスコットとファン]1枚ずつを公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3972,7 +5617,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈音乃瀬奏〉でなければ使えない。\n\n\n\nこのターンの間、自分のステージの〈音乃瀬奏〉全員のアーツ+20。その後、自分のアーカイブのエール1～3枚を選び、自分の〈音乃瀬奏〉に割り振って送る。この能力でエールを送られたホロメン1人につき、自分のデッキを1枚引く。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -3990,7 +5640,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈儒烏風亭らでん〉でなければ使えない。\n\n\n\n自分のデッキの上から1枚をホロパワーにする。\n\n自分の〈儒烏風亭らでんの美術館巡り〉はターンに1回しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -4008,7 +5663,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、前の相手のターンに自分のホロメンがダウンしていなければ使えない。\n\n\n\n自分のセンターホロメンを選ぶ。次の相手のパフォーマンスステップが開始する時、自分のコラボホロメンがいるなら、選んだホロメンをお休みさせてバックポジションに移動させる。そのホロメンは、次の自分のリセットステップでアクティブにならない。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -4026,7 +5686,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈アユンダ・リス〉でなければ使えない。\n\n\n\n自分のデッキを4枚引く。次の自分のパフォーマンスステップが開始する時、自分の手札2枚をアーカイブする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -4044,7 +5709,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈一条莉々華〉で、自分のライフが初期ライフから7以上減っていなければ使えない。\n\n\n\n相手は、自身のホロパワーの上から2枚をアーカイブする。その後、自分のデッキの上から2枚をホロパワーにする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -4062,7 +5732,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている〈獅白ぼたん〉のアーツ+20。\n\n\n\n相手のターンで、このツールが付いているホロメンがダウンした時、自分の手札1枚をアーカイブできる:このツールを手札に戻す。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -4080,7 +5755,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '◆2nd〈アキ・ローゼンタール〉に付いていたら能力追加\n\n■このホロメンのHP+300。\n\n■このホロメンのアーツは、自分のコラボホロメンがいなければ使えない。\n\n■このホロメンがダウンした時、さらに自分のライフ-2。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -4098,7 +5778,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている〈鈴鳴つづり〉のアーツ+10。\n\n\n\n◆1st以上の〈鈴鳴つづり〉に付いていたら能力追加\n\n■このホロメンがアーツを使った時、相手のエールが3枚以上付いているホロメン1人に特殊ダメージ20を与える。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'hbp10',
@@ -4116,7 +5801,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'ニコたんが～来たァー！　20' },
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			]
 		},
 		{
 			set: 'hbp10',
@@ -4134,7 +5822,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: 'しゅぴしゅわー　20\n相手のセンターポジションのホロメン1人は、次の相手のターンが終了するまでバトンタッチに必要な無色+1。'
+				},
+				{ type: 'extra', text: 'このホロメンはデッキに何枚でも入れられる' }
+			]
 		},
 		{
 			set: 'hbp10',

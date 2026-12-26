@@ -33,7 +33,13 @@ export const cards = {
 			tags: ['#JP', '#3期生', '#絵', '#海', '#サマー'],
 			hp: 120,
 			bloomLevel: 'Debut',
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '船長と海に行きたいって～？\n自分が後攻で最初のターンなら、自分のデッキから、ブルームエフェクトを持つ〈宝鐘マリン〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: '船長の水着見せつけちゃうゾ♡　30' }
+			]
 		},
 		{
 			set: 'pr-vjump',

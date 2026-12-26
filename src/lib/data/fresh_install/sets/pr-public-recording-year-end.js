@@ -31,7 +31,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: true,
 			officialName: 'ReGLOSS',
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n\n\n自分のデッキの上から4枚を見る。その中から、#ReGLOSSを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		}
 	]
 };

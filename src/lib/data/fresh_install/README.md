@@ -198,9 +198,9 @@ Insert in dependency order: lookup tables → `sets` → `cards` → `effects` /
 
 These were found while cleaning the data and are not fixed yet:
 
-- **Missing effects:** some rows have `effects: []` even though the card has effects, mostly
-  parallel and promo printings that were not matched to the official card list. Cheer cards have
-  no effects by design.
+- **Effects:** every Oshi, holomem and Support row has effects. The 203 cards that had none (most of
+  hBP10, hBD24 and hEB01) were filled from the official site on 2026-12-26, in Japanese. Other empty
+  rows were copied from another row with the same card number. Cheer cards have no effects by design.
 - **Errata text:** Pre-errata and Post-errata rows have **identical** effect text, so the old text
   is not in the data. Some cards (e.g. hBP04-056, hBP06-039) only have a Pre-errata listing.
 - **Missing talents:** unit cards such as hBP05-040 miComet and hBP06-083 Lamduck have no talents.
@@ -214,8 +214,8 @@ These were found while cleaning the data and are not fixed yet:
 - **Guessed values:** some Japanese set names (promo packs, hYS01, the tournament set) were not
   confirmed from an official source.
 - **Keywords and special attacks only on newer rows:** the older scraped rows have no Bloom Effect,
-  Collab Effect or Gift, and no special attack bonus on Arts. Only the rows added from the official
-  site on 2026-12-25 have them.
+  Collab Effect or Gift, and no special attack bonus on Arts. Only the rows filled from the official
+  site (2026-12-25 and 2026-12-26) have them.
 - **PR cards not split by product:** the 227 PR cards added from the official site on 2026-12-25
   are in `hpr`, because the official site only lists them as "PRカード". They could be moved into
   `pr-*` files once their products are known.

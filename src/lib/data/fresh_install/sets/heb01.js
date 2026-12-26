@@ -31,7 +31,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '浜辺のヴィーナス自分のターンが終了する時、自分のセンターホロメンとコラボホロメンが〈ときのそら〉なら、自分のデッキの上から1枚をホロパワーにする。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-4]ロマンスは突然に[ターンに1回]自分のステージの〈ときのそら〉1人を選ぶ。選んだホロメンを、自分のデッキの〈ときのそら〉を使ってBloomさせる。そしてデッキをシャッフルする。このターンの間、選んだホロメンのアーツに必要な無色-1。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -196,7 +205,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '浜辺のヴィーナス自分のターンが終了する時、自分のセンターホロメンとコラボホロメンが〈ときのそら〉なら、自分のデッキの上から1枚をホロパワーにする。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-4]ロマンスは突然に[ターンに1回]自分のステージの〈ときのそら〉1人を選ぶ。選んだホロメンを、自分のデッキの〈ときのそら〉を使ってBloomさせる。そしてデッキをシャッフルする。このターンの間、選んだホロメンのアーツに必要な無色-1。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -653,7 +671,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '今日は、いつもの道も特別だね\n[センターポジション限定]サイコロを1回振れる。奇数なら、相手のバックホロメン1人を選ぶ。相手のセンターホロメンと選んだホロメンを交代させる。'
+				},
+				{
+					type: 'arts_1',
+					text: '振り返れば、いつもあなたが。　100　特攻:緑+50\n自分のバックのアクティブな2nd〈ときのそら〉1人をお休みさせることができる：このホロメンはアーツを使った後、同じアーツをもう1回使う。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -671,7 +698,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'キミにも一口、あげるゾ♡\n自分のアーカイブのエール1枚をこのホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ねぇ、口元のチョコ……とって？♡　100+　特攻:赤+50\n自分の推しホロメンが〈宝鐘マリン〉なら、このホロメンに重なっているホロメンすべてをアーカイブできる：1枚以上アーカイブしたなら、このアーツ+100。5枚以上アーカイブしたなら、さらに、相手のDebut以外のバックホロメン1人に特殊ダメージ100を与える。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -689,7 +725,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'こよに溺れちゃえ～っ！\nこのホロメンに付いている〈こよりの助手くん〉1枚につき、このホロメンのHP+10し、このホロメンのアーツに必要な無色-1。'
+				},
+				{
+					type: 'arts_1',
+					text: '皆にはナイショの、特別な時間…♡　120+　特攻:白+50\n自分のデッキの上から、自分のステージのエールと同じ枚数を公開する。公開したホロメン1枚につき、このアーツ+20し、自分のホロメン1人のHP20回復。そして公開したカードをデッキに戻してシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2083,7 +2128,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: '心地よい距離感　20\n自分のデッキを1枚引く。' }]
 		},
 		{
 			set: 'heb01',
@@ -2101,7 +2146,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'うんうん、今度海に行かないって？\n自分が後攻で最初のターンなら、自分のデッキから、エクストラを持つDebut〈ときのそら〉1～3枚をステージに出す。そしてデッキをシャッフルする。3枚出したなら、自分の手札1枚をデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: 'いいよー！ 誘ってくれてうれしい！　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2119,7 +2170,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '私、浴衣……どうかな？\n相手のターンで、このホロメンがダウンした時、このホロメンに付いているサポートカード1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'はぐれないように、ね？　50+\nこのアーツの対象が1st以上のホロメンなら、このアーツ+30。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2137,7 +2197,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'ふたりだけの特別ツアー！\n自分のデッキを1枚引き、手札1枚をデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: 'よそ見しちゃダメだよ？　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2155,7 +2221,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '私の自信作、食べてみる？\n自分のデッキから、〈STAR STAR☆T〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: '夏の熱気のせいにさせて　70' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2173,7 +2245,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'この歌は、あなたのために。\n自分のデッキから、2nd〈ときのそら〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: '誰より、特別だって気づいてる？　50　特攻:紫+50\n自分のアーカイブのホロメン1～3枚をデッキに戻してシャッフルする。その後、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2191,7 +2272,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '今日は、いつもの道も特別だね\n[センターポジション限定]サイコロを1回振れる。奇数なら、相手のバックホロメン1人を選ぶ。相手のセンターホロメンと選んだホロメンを交代させる。'
+				},
+				{
+					type: 'arts_1',
+					text: '振り返れば、いつもあなたが。　100　特攻:緑+50\n自分のバックのアクティブな2nd〈ときのそら〉1人をお休みさせることができる：このホロメンはアーツを使った後、同じアーツをもう1回使う。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2209,7 +2299,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '夏祭りってテンションあがるよナぁ～　20\nこのホロメンのエール1枚をアーカイブできる：自分のデッキから、#サマーを持つ〈宝鐘マリン〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2227,7 +2322,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '船長と海に行きたいって～？\n自分が後攻で最初のターンなら、自分のデッキから、ブルームエフェクトを持つ〈宝鐘マリン〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: '船長の水着見せつけちゃうゾ♡　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2245,7 +2346,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'わざと隙、見せてるんだゾ？\nこのホロメンに重なっているホロメン1枚をアーカイブできる：自分のエールデッキの上から1枚を自分のホロメンに送る。'
+				},
+				{ type: 'arts_1', text: '人混み抜けて……二人きりになっちゃう？　50' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2263,7 +2370,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '眩しいのは太陽？ それとも……マリン？　\n相手のバックホロメン1人に特殊ダメージ10を与える。'
+				},
+				{ type: 'arts_1', text: '遠慮しないで、マリンにぜーんぶ委ねちゃいな？　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2281,7 +2394,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '隣、空けて待ってるんだけど...　60\nこのホロメンに重なっているホロメンが2枚以上あるなら、自分のステージのエール1枚をアーカイブできる：自分のエールデッキの上から1枚を自分のホロメンに送る。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2299,7 +2418,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '一生、マリンのトリコでしょ？　40+　特攻:白+50\nこのホロメンに重なっているホロメンが3枚以上あるなら、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2317,7 +2441,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'キミにも一口、あげるゾ♡\n自分のアーカイブのエール1枚をこのホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ねぇ、口元のチョコ……とって？♡　100+　特攻:赤+50\n自分の推しホロメンが〈宝鐘マリン〉なら、このホロメンに重なっているホロメンすべてをアーカイブできる：1枚以上アーカイブしたなら、このアーツ+100。5枚以上アーカイブしたなら、さらに、相手のDebut以外のバックホロメン1人に特殊ダメージ100を与える。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2335,7 +2468,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'こよを夏祭りに連れて行って？\n相手のターンで、このホロメンがダウンした時、このホロメンに付いている#こよラボを持つサポートカード1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ドキドキしちゃうね♡　20+\nこのホロメンに#こよラボを持つサポートカードが付いているなら、このアーツ+20。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2353,7 +2495,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'え、今度のお休みの日に海に行こうって？\n自分が後攻で最初のターンなら、自分のデッキから、[Debutホロメンと#こよラボを持つサポートカード]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: 'こよの水着、期待しててねっ♡　10' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2371,7 +2519,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: '助手くんの好みを研究して、選んだ浴衣だよっ♡　30' },
+				{
+					type: 'arts_2',
+					text: 'ドキッとさせる実験開始～！　50+\n自分のデッキの上から、自分のステージのエールと同じ枚数を公開する。公開したホロメン1枚につき、このアーツ+10。そして公開したカードをデッキに戻してシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2389,7 +2543,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '助手くんの夏は、こよが独り占め♡\n自分のステージの〈こよりの助手くん〉1枚につき、自分のホロメン1人のHP20回復。'
+				},
+				{ type: 'arts_1', text: '捕まえちゃった！わおーん！　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2407,7 +2567,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'こよが掃除しに来たよ～！\n自分のアーカイブの〈こよりの助手くん〉1～2枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: '助手くん、これ、なぁに？　30+\n自分のステージに2ndホロメンがいるなら、このアーツ+20。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2425,7 +2594,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '助手くんお待ちかね、こよの水着姿だよ！\n自分のアーカイブの〈博衣こより〉1～4枚を好きな順でデッキの下に戻せる。4枚戻したなら、自分のアーカイブの#こよラボを持つサポートカード1枚を自分の〈博衣こより〉に付けられる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'こよ以外見えなくしちゃった！♡　50　特攻:白+50\n自分の手札が自分のステージの〈こよりの助手くん〉の枚数と同じになるまで、自分のデッキを引く。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2443,7 +2621,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'こよに溺れちゃえ～っ！\nこのホロメンに付いている〈こよりの助手くん〉1枚につき、このホロメンのHP+10し、このホロメンのアーツに必要な無色-1。'
+				},
+				{
+					type: 'arts_1',
+					text: '皆にはナイショの、特別な時間…♡　120+　特攻:白+50\n自分のデッキの上から、自分のステージのエールと同じ枚数を公開する。公開したホロメン1枚につき、このアーツ+20し、自分のホロメン1人のHP20回復。そして公開したカードをデッキに戻してシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -2461,7 +2648,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: "Let's Celebrate Together　30" }]
 		},
 		{
 			set: 'heb01',
@@ -2479,7 +2666,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: "Don't Look Away when I Shine~~!!　30" }]
 		},
 		{
 			set: 'heb01',
@@ -2497,7 +2684,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: 'Singing with My Whole Heart　20' }]
 		},
 		{
 			set: 'heb01',
@@ -2515,7 +2702,9 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'I Love You! Mwah♡　30\nRestore 20 HP to 1 of your back holomem.' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -2533,7 +2722,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: 'Guts, Charm, and Being the Best　20' }]
 		},
 		{
 			set: 'heb01',
@@ -2551,7 +2740,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: 'Together with Kazama!　30' }]
 		},
 		{
 			set: 'heb01',
@@ -2569,7 +2758,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: 'わたあめおいしいねぇ　10' }]
 		},
 		{
 			set: 'heb01',
@@ -2587,7 +2776,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: '船長も一緒にい・か・が？　20' }]
 		},
 		{
 			set: 'heb01',
@@ -2606,7 +2795,16 @@ export const cards = {
 			cardSubType: null,
 			isLimited: false,
 			life: 5,
-			effects: []
+			effects: [
+				{
+					type: 'stage_skill',
+					text: '浜辺のヴィーナス自分のターンが終了する時、自分のセンターホロメンとコラボホロメンが〈ときのそら〉なら、自分のデッキの上から1枚をホロパワーにする。さらに、自分のステージに2ndホロメンがいるなら、自分のデッキを1枚引く。'
+				},
+				{
+					type: 'oshi_skill',
+					text: '[ホロパワー:-4]ロマンスは突然に[ターンに1回]自分のステージの〈ときのそら〉1人を選ぶ。選んだホロメンを、自分のデッキの〈ときのそら〉を使ってBloomさせる。そしてデッキをシャッフルする。このターンの間、選んだホロメンのアーツに必要な無色-1。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -3063,7 +3261,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '今日は、いつもの道も特別だね\n[センターポジション限定]サイコロを1回振れる。奇数なら、相手のバックホロメン1人を選ぶ。相手のセンターホロメンと選んだホロメンを交代させる。'
+				},
+				{
+					type: 'arts_1',
+					text: '振り返れば、いつもあなたが。　100　特攻:緑+50\n自分のバックのアクティブな2nd〈ときのそら〉1人をお休みさせることができる：このホロメンはアーツを使った後、同じアーツをもう1回使う。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -3081,7 +3288,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'キミにも一口、あげるゾ♡\n自分のアーカイブのエール1枚をこのホロメンに送る。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ねぇ、口元のチョコ……とって？♡　100+　特攻:赤+50\n自分の推しホロメンが〈宝鐘マリン〉なら、このホロメンに重なっているホロメンすべてをアーカイブできる：1枚以上アーカイブしたなら、このアーツ+100。5枚以上アーカイブしたなら、さらに、相手のDebut以外のバックホロメン1人に特殊ダメージ100を与える。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -3099,7 +3315,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'こよに溺れちゃえ～っ！\nこのホロメンに付いている〈こよりの助手くん〉1枚につき、このホロメンのHP+10し、このホロメンのアーツに必要な無色-1。'
+				},
+				{
+					type: 'arts_1',
+					text: '皆にはナイショの、特別な時間…♡　120+　特攻:白+50\n自分のデッキの上から、自分のステージのエールと同じ枚数を公開する。公開したホロメン1枚につき、このアーツ+20し、自分のホロメン1人のHP20回復。そして公開したカードをデッキに戻してシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -3609,7 +3834,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '私の自信作、食べてみる？\n自分のデッキから、〈STAR STAR☆T〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: '夏の熱気のせいにさせて　70' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -3627,7 +3858,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'この歌は、あなたのために。\n自分のデッキから、2nd〈ときのそら〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: '誰より、特別だって気づいてる？　50　特攻:紫+50\n自分のアーカイブのホロメン1～3枚をデッキに戻してシャッフルする。その後、自分のデッキを1枚引く。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -3645,7 +3885,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: 'buzz',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '隣、空けて待ってるんだけど...　60\nこのホロメンに重なっているホロメンが2枚以上あるなら、自分のステージのエール1枚をアーカイブできる：自分のエールデッキの上から1枚を自分のホロメンに送る。'
+				},
+				{ type: 'extra', text: 'このホロメンがダウンした時、自分のライフ-2' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -3663,7 +3909,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '一生、マリンのトリコでしょ？　40+　特攻:白+50\nこのホロメンに重なっているホロメンが3枚以上あるなら、このアーツ+50。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -3681,7 +3932,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'こよが掃除しに来たよ～！\n自分のアーカイブの〈こよりの助手くん〉1～2枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: '助手くん、これ、なぁに？　30+\n自分のステージに2ndホロメンがいるなら、このアーツ+20。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -3699,7 +3959,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '助手くんお待ちかね、こよの水着姿だよ！\n自分のアーカイブの〈博衣こより〉1～4枚を好きな順でデッキの下に戻せる。4枚戻したなら、自分のアーカイブの#こよラボを持つサポートカード1枚を自分の〈博衣こより〉に付けられる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'こよ以外見えなくしちゃった！♡　50　特攻:白+50\n自分の手札が自分のステージの〈こよりの助手くん〉の枚数と同じになるまで、自分のデッキを引く。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4222,7 +4491,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'うんうん、今度海に行かないって？\n自分が後攻で最初のターンなら、自分のデッキから、エクストラを持つDebut〈ときのそら〉1～3枚をステージに出す。そしてデッキをシャッフルする。3枚出したなら、自分の手札1枚をデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: 'いいよー！ 誘ってくれてうれしい！　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -4240,7 +4515,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'ふたりだけの特別ツアー！\n自分のデッキを1枚引き、手札1枚をデッキの下に戻す。'
+				},
+				{ type: 'arts_1', text: 'よそ見しちゃダメだよ？　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -4258,7 +4539,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '船長と海に行きたいって～？\n自分が後攻で最初のターンなら、自分のデッキから、ブルームエフェクトを持つ〈宝鐘マリン〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: '船長の水着見せつけちゃうゾ♡　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -4276,7 +4563,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: '眩しいのは太陽？ それとも……マリン？　\n相手のバックホロメン1人に特殊ダメージ10を与える。'
+				},
+				{ type: 'arts_1', text: '遠慮しないで、マリンにぜーんぶ委ねちゃいな？　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -4294,7 +4587,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'え、今度のお休みの日に海に行こうって？\n自分が後攻で最初のターンなら、自分のデッキから、[Debutホロメンと#こよラボを持つサポートカード]1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: 'こよの水着、期待しててねっ♡　10' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -4312,7 +4611,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '助手くんの夏は、こよが独り占め♡\n自分のステージの〈こよりの助手くん〉1枚につき、自分のホロメン1人のHP20回復。'
+				},
+				{ type: 'arts_1', text: '捕まえちゃった！わおーん！　30' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -4330,7 +4635,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈宝鐘マリン〉でなければ使えない。\n\n\n\n自分のデッキを2枚引く。その後、自分の手札の〈宝鐘マリン〉1枚を公開し、デッキの下に戻せる。戻したなら、自分のデッキを2枚引く。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4348,7 +4658,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のデッキを2枚引く。その後、自分のステージに#サマーを持つホロメンが3人以上いるなら、自分のデッキの上から2枚を見る。その中から1枚を手札に加える。そして残ったカードをアーカイブする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4366,7 +4681,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈ときのそら〉なら、自分が先攻で最初のターンでも使える。\n\n\n\n自分のデッキを3枚引き、手札1枚をデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4384,7 +4704,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いているホロメンのアーツ+10。\n\n \n\n◆2nd〈博衣こより〉に付いていたら能力追加\n\n [センターポジション・コラボポジション限定]自分のパフォーマンスステップが終了する時、このホロメンに付いている〈なんでも爆解！〉1枚をアーカイブできる：相手のセンターホロメンに特殊ダメージ30を与える。\n\n \n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4402,7 +4727,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: "Don't Look Away when I Shine~~!!　30" }]
 		},
 		{
 			set: 'heb01',
@@ -4420,7 +4745,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: 'Singing with My Whole Heart　20' }]
 		},
 		{
 			set: 'heb01',
@@ -4438,7 +4763,9 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: 'I Love You! Mwah♡　30\nRestore 20 HP to 1 of your back holomem.' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -4456,7 +4783,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: 'Guts, Charm, and Being the Best　20' }]
 		},
 		{
 			set: 'heb01',
@@ -4474,7 +4801,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: '船長も一緒にい・か・が？　20' }]
 		},
 		{
 			set: 'heb01',
@@ -4605,7 +4932,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: '心地よい距離感　20\n自分のデッキを1枚引く。' }]
 		},
 		{
 			set: 'heb01',
@@ -4623,7 +4950,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: '私、浴衣……どうかな？\n相手のターンで、このホロメンがダウンした時、このホロメンに付いているサポートカード1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'はぐれないように、ね？　50+\nこのアーツの対象が1st以上のホロメンなら、このアーツ+30。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4641,7 +4977,12 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'arts_1',
+					text: '夏祭りってテンションあがるよナぁ～　20\nこのホロメンのエール1枚をアーカイブできる：自分のデッキから、#サマーを持つ〈宝鐘マリン〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4659,7 +5000,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'わざと隙、見せてるんだゾ？\nこのホロメンに重なっているホロメン1枚をアーカイブできる：自分のエールデッキの上から1枚を自分のホロメンに送る。'
+				},
+				{ type: 'arts_1', text: '人混み抜けて……二人きりになっちゃう？　50' }
+			]
 		},
 		{
 			set: 'heb01',
@@ -4677,7 +5024,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'gift',
+					text: 'こよを夏祭りに連れて行って？\n相手のターンで、このホロメンがダウンした時、このホロメンに付いている#こよラボを持つサポートカード1枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: 'ドキドキしちゃうね♡　20+\nこのホロメンに#こよラボを持つサポートカードが付いているなら、このアーツ+20。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4695,7 +5051,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [
+				{ type: 'arts_1', text: '助手くんの好みを研究して、選んだ浴衣だよっ♡　30' },
+				{
+					type: 'arts_2',
+					text: 'ドキッとさせる実験開始～！　50+\n自分のデッキの上から、自分のステージのエールと同じ枚数を公開する。公開したホロメン1枚につき、このアーツ+10。そして公開したカードをデッキに戻してシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4713,7 +5075,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のライフが2以上なら、自分のデッキから、#サマーを持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。自分のライフが1なら、自分のデッキから、#サマーを持つホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4731,7 +5098,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このターンの間、自分のステージの#サマーを持つホロメン全員のアーツ+30。その後、自分のアーカイブのエール1枚を自分のホロメンに送る。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4749,7 +5121,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージの2ndホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30し、そのホロメンがアーツダメージでホロメンをダウンさせた時、自分のデッキを2枚引く。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4767,7 +5144,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分のセンターホロメンとコラボホロメンが#サマーを持つホロメンでなければ使えない。\n\n\n\n相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。\n\n\n\n自分の〈スプラッシュシュート〉はターンに1回しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4785,7 +5167,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のアーカイブのエール1枚を自分の#サマーを持つホロメンに送る。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4803,7 +5190,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている#サマーを持つホロメンのアーツ+10。\n\n \n\nこのツールが付いているホロメンがアーツを使った時、このツールを自分の#サマーを持つ[センターホロメンかコラボホロメン]に付け替えられる。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			]
 		},
 		{
 			set: 'heb01',
@@ -4821,7 +5213,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: "Let's Celebrate Together　30" }]
 		},
 		{
 			set: 'heb01',
@@ -4839,7 +5231,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: 'Together with Kazama!　30' }]
 		},
 		{
 			set: 'heb01',
@@ -4857,7 +5249,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: []
+			effects: [{ type: 'arts_1', text: 'わたあめおいしいねぇ　10' }]
 		},
 		{
 			set: 'heb01',

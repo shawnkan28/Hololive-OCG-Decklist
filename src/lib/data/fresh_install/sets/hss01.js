@@ -64,7 +64,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'こよが掃除しに来たよ～！\n自分のアーカイブの〈こよりの助手くん〉1～2枚を手札に戻せる。'
+				},
+				{
+					type: 'arts_1',
+					text: '助手くん、これ、なぁに？　30+\n自分のステージに2ndホロメンがいるなら、このアーツ+20。'
+				}
+			],
 			officialId: 3205,
 			officialName: '博衣こより',
 			officialImage: '/wp-content/images/cardlist/hSS01/hEB01-022_SR_02.png',

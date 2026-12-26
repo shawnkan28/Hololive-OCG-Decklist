@@ -35,7 +35,14 @@ export const cards = {
 			bloomLevel: 'Spot',
 			specialText: '這個成員無法綻放',
 			officialName: 'さくらみこ',
-			effects: []
+			effects: [
+				{
+					type: 'collab_effect',
+					text: '誰かの芽吹きになれたら\nサイコロを1回振れる:１か３か５の時、自分のエールデッキから、[赤エールか青エール]1枚を公開し、自分のバックホロメンに送る。そしてエールデッキをシャッフルする。'
+				},
+				{ type: 'arts_1', text: 'flower rhapsody　10' },
+				{ type: 'extra', text: 'このホロメンはBloomできない' }
+			]
 		},
 		{
 			set: 'hpr',
@@ -54,7 +61,12 @@ export const cards = {
 			cardSubType: 'event',
 			isLimited: true,
 			officialName: 'ReGLOSS',
-			effects: []
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の手札がこのカードを含まずに6枚以下でなければ使えない。\n\n\n\n自分のデッキの上から4枚を見る。その中から、#ReGLOSSを持つホロメンを好きな枚数公開し、公開したホロメンを手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			]
 		},
 		{
 			set: 'hpr',
@@ -2118,7 +2130,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'collab_effect',
+					text: 'わざと隙、見せてるんだゾ？\nこのホロメンに重なっているホロメン1枚をアーカイブできる：自分のエールデッキの上から1枚を自分のホロメンに送る。'
+				},
+				{ type: 'arts_1', text: '人混み抜けて……二人きりになっちゃう？　50' }
+			],
 			officialId: 2717,
 			officialName: '宝鐘マリン',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-013_P.png'
@@ -2140,7 +2158,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のライフが2以上なら、自分のデッキから、#サマーを持つDebutホロメン1枚をステージに出す。そしてデッキをシャッフルする。自分のライフが1なら、自分のデッキから、#サマーを持つホロメン1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				}
+			],
 			officialId: 3018,
 			officialName: 'サマーパソコン',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-025_P.png',
@@ -2163,7 +2186,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈宝鐘マリン〉でなければ使えない。\n\n\n\n自分のデッキを2枚引く。その後、自分の手札の〈宝鐘マリン〉1枚を公開し、デッキの下に戻せる。戻したなら、自分のデッキを2枚引く。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 3019,
 			officialName: 'クマリン',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-026_P.png',
@@ -2186,7 +2214,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: 'このターンの間、自分のステージの#サマーを持つホロメン全員のアーツ+30。その後、自分のアーカイブのエール1枚を自分のホロメンに送る。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 3020,
 			officialName: 'サマーライブ',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-027_P.png',
@@ -2209,7 +2242,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のステージの2ndホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30し、そのホロメンがアーツダメージでホロメンをダウンさせた時、自分のデッキを2枚引く。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 3021,
 			officialName: 'スイカ割り',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-028_P.png',
@@ -2232,7 +2270,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分のセンターホロメンとコラボホロメンが#サマーを持つホロメンでなければ使えない。\n\n\n\n相手のセンターホロメンかコラボホロメンに特殊ダメージ30を与える。\n\n\n\n自分の〈スプラッシュシュート〉はターンに1回しか使えない。'
+				}
+			],
 			officialId: 3022,
 			officialName: 'スプラッシュシュート',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-029_P.png',
@@ -2255,7 +2298,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のデッキを2枚引く。その後、自分のステージに#サマーを持つホロメンが3人以上いるなら、自分のデッキの上から2枚を見る。その中から1枚を手札に加える。そして残ったカードをアーカイブする。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 3023,
 			officialName: 'ホロライブ・サマー',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-030_P.png',
@@ -2278,7 +2326,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: '自分のアーカイブのエール1枚を自分の#サマーを持つホロメンに送る。'
+				}
+			],
 			officialId: 3024,
 			officialName: '水遊び',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-031_P.png',
@@ -2301,7 +2354,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: 'このカードは、自分の推しホロメンが〈ときのそら〉なら、自分が先攻で最初のターンでも使える。\n\n\n\n自分のデッキを3枚引き、手札1枚をデッキの下に戻す。\n\n\n\nLIMITED:ターンに1枚しか使えない。'
+				}
+			],
 			officialId: 3025,
 			officialName: 'STAR STAR☆T',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-032_P.png',
@@ -2324,7 +2382,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いている#サマーを持つホロメンのアーツ+10。\n\n \n\nこのツールが付いているホロメンがアーツを使った時、このツールを自分の#サマーを持つ[センターホロメンかコラボホロメン]に付け替えられる。\n\n\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 3026,
 			officialName: 'ビーチボール',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-033_P.png',
@@ -2347,7 +2410,12 @@ export const cards = {
 			cardType: 'support',
 			cardSubType: 'tool',
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'ability',
+					text: 'このツールが付いているホロメンのアーツ+10。\n\n \n\n◆2nd〈博衣こより〉に付いていたら能力追加\n\n [センターポジション・コラボポジション限定]自分のパフォーマンスステップが終了する時、このホロメンに付いている〈なんでも爆解！〉1枚をアーカイブできる：相手のセンターホロメンに特殊ダメージ30を与える。\n\n \n\nツールは、自分のホロメン1人につき1枚だけ付けられる。'
+				}
+			],
 			officialId: 3027,
 			officialName: 'なんでも爆解！',
 			officialImage: '/wp-content/images/cardlist/hPR/hEB01-034_P.png',
@@ -2714,7 +2782,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [{ type: 'arts_1', text: "Don't Look Away when I Shine~~!!　30" }],
 			officialId: 497,
 			officialName: '百鬼あやめ',
 			officialImage: '/wp-content/images/cardlist/hPR/hSD02-007_P.png'
@@ -2736,7 +2804,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [{ type: 'arts_1', text: "Don't Look Away when I Shine~~!!　30" }],
 			officialId: 2035,
 			officialName: '百鬼あやめ',
 			officialImage: '/wp-content/images/cardlist/hPR/hSD02-007_02_P.png'
@@ -2901,7 +2969,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [{ type: 'arts_1', text: 'Singing with My Whole Heart　20' }],
 			officialId: 498,
 			officialName: '猫又おかゆ',
 			officialImage: '/wp-content/images/cardlist/hPR/hSD03-007_P.png'
@@ -2980,7 +3048,9 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [
+				{ type: 'arts_1', text: 'I Love You! Mwah♡　30\nRestore 20 HP to 1 of your back holomem.' }
+			],
 			officialId: 499,
 			officialName: '癒月ちょこ',
 			officialImage: '/wp-content/images/cardlist/hPR/hSD04-007_P.png'
@@ -3029,7 +3099,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [{ type: 'arts_1', text: 'Together with Kazama!　30' }],
 			officialId: 1721,
 			officialName: '風真いろは',
 			officialImage: '/wp-content/images/cardlist/hPR/hSD06-005_P.png',
@@ -3052,7 +3122,7 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [{ type: 'arts_1', text: 'Together with Kazama!　30' }],
 			officialId: 3349,
 			officialName: '風真いろは',
 			officialImage: '/wp-content/images/cardlist/hPR/hSD06-005_P_02.png'
@@ -5756,7 +5826,13 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'gift',
+					text: '熟練のサバイバル術\n[コラボポジション限定]自分のセンターホロメンに#恐竜を持つツールが付いているなら、相手のホロメンのアーツは、自分のセンターホロメンしか対象にできない。'
+				},
+				{ type: 'arts_1', text: '頼もしき相棒　50' }
+			],
 			officialId: 3347,
 			officialName: 'アキ・ローゼンタール',
 			officialImage: '/wp-content/images/cardlist/hPR/hBP10-036_P.png'
@@ -5778,7 +5854,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'arts_1',
+					text: '弱音はここに置いていく　30\n自分のデッキを1枚引き、手札1枚をアーカイブする。'
+				},
+				{
+					type: 'arts_2',
+					text: 'リスクをバネに　50+\n自分の初期ライフから減っているライフ1につき、このアーツ+10。'
+				}
+			],
 			officialId: 3348,
 			officialName: '一条莉々華',
 			officialImage: '/wp-content/images/cardlist/hPR/hBP10-061_P.png'
@@ -5800,7 +5885,16 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [
+				{
+					type: 'bloom_effect',
+					text: 'リラックスプレジデント\n自分のデッキから、〈莉々華が作ったご飯食べられるよね？〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。'
+				},
+				{
+					type: 'arts_1',
+					text: 'てこやふ　50+\n自分のアーカイブの〈限界飯〉1枚につき、このアーツ+10。'
+				}
+			],
 			officialId: 3191,
 			officialName: '一条莉々華',
 			officialImage: '/wp-content/images/cardlist/hPR/hBP10-062_P.png',
@@ -5973,7 +6067,10 @@ export const cards = {
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
-			effects: [],
+			effects: [
+				{ type: 'arts_1', text: 'GI MURIN!!!!　20' },
+				{ type: 'extra', text: 'You may include any number of this holomem in the deck' }
+			],
 			officialId: 2055,
 			officialName: 'ジジ・ムリン',
 			officialImage: '/wp-content/images/cardlist/hPR/hSD13-008_P.png',
