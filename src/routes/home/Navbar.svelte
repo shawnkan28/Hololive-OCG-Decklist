@@ -39,7 +39,7 @@
 		<button
 			class="title"
 			onclick={() => {
-				goto(resolve('/home'));
+				goto(resolve('/home?size=60'));
 			}}
 		>
 			<img src={logo} alt="hololive OCG" width="30" height="30" />

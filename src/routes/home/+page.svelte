@@ -10,6 +10,7 @@
 	import Gallery from './Gallery.svelte';
 	import DisplayFilter from '$lib/components/DisplayFilter.svelte';
 	import { page } from '$app/state';
+	import { SvelteURLSearchParams } from 'svelte/reactivity';
 
 	// Data loaded
 	let { data }: { data: Resp } = $props();
@@ -40,14 +41,28 @@
 	// const cards = $derived(cardList.slice(0, cardLimit));
 	// const hasMore = $derived(cardLimit < cardList.length);
 
+	// Copy the server data into the list, re-runs on page loads when data from $props is changed.
 	$effect(() => {
 		if (data.cardList.length > 0) {
 			display_cards = data.cardList;
 			hasMore = data.has_more;
 		}
-		// if (q || r || t || s || ct || sortBy) {
-		// 	cardLimit = PAGE;
-		// }
+	});
+
+	// Fetch data after user performs a filtering.
+	$effect(() => {
+		if (r) {
+			const params = new SvelteURLSearchParams({ size: String(page_size), start: '0' });
+			for (const v of r) {
+				params.append('rarity', v);
+			}
+			fetch(`/api/printings?${params}`, { method: 'GET' })
+				.then((r) => r.json())
+				.then((d: { data: DisplayCard[]; has_more: boolean }) => {
+					hasMore = d.has_more;
+					display_cards = d.data;
+				});
+		}
 	});
 
 	function handleKeyDown(e: KeyboardEvent) {
@@ -103,7 +118,6 @@
 
 <!-- Event Handler for key press -->
 <svelte:window onkeydown={handleKeyDown} />
-
 <Navbar
 	bind:query={q}
 	bind:sort={sortBy}
@@ -115,9 +129,9 @@
 	<Sidebar bind:rarity={r} bind:talents={t} bind:setNum={s} />
 	<div class="scroll-section">
 		<DisplayFilter
-			total={data.cardList.length}
+			total={data.totalCards}
 			bind:rarity={r}
-			numFiltered={data.cardList.length}
+			numFiltered={display_cards.length}
 			bind:search={q}
 			bind:talents={t}
 			bind:cardType={ct}

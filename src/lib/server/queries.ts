@@ -22,6 +22,7 @@ const gallery_stmt = db.prepare(`
 		LEFT JOIN printing_sets ON printing_sets.printing_id = printings.id
 		LEFT JOIN sets ON sets.id = printing_sets.set_id
 		LEFT JOIN rarities ON rarities.id = printings.rarity_id
+		WHERE (@rarities IS NULL OR rarities.id IN (SELECT value FROM JSON_EACH(@rarities)))
 		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
 		ORDER BY sets.sort_order ASC, rarities.sort_order ASC, printings.id ASC
 		LIMIT @page_size OFFSET @start_num
@@ -34,12 +35,19 @@ const gallery_stmt = db.prepare(`
  */
 export const getGalleryCards = ({
 	page_size = 99,
-	start_num = 0
+	start_num = 0,
+	rarities = []
 }: {
 	page_size?: number;
 	start_num?: number;
+	rarities?: string[];
 } = {}): DisplayCard[] => {
-	let data = gallery_stmt.all({ page_size, start_num }) as (DisplayCard & {
+
+	let data = gallery_stmt.all({
+		page_size,
+		start_num,
+		rarities: rarities.length > 0 ? JSON.stringify(rarities) : null
+	}) as (DisplayCard & {
 		color_id_json?: string;
 	})[];
 

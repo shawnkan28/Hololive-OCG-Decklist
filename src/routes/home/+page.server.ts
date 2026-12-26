@@ -1,9 +1,11 @@
 import type { PageServerLoad, Actions } from './$types';
 import type { DisplayCard } from '$lib/types';
 import { getGalleryCards } from '$lib/server/queries';
+import db from '$lib/server/db';
 
 export type Resp = {
 	cardList: DisplayCard[];
+	totalCards: number;
 	has_more: boolean;
 };
 
@@ -12,9 +14,14 @@ export const load: PageServerLoad = async ({ url }): Promise<Resp> => {
 
 	const cardData = getGalleryCards({ page_size: size + 1 });
 	const has_more = cardData.length > size;
+
+	// Total Count of Printing
+	const count_stmt = db.prepare('SELECT COUNT(*) FROM printings').pluck().get() as number;
+	console.log(count_stmt);
 	return {
 		cardList: cardData.slice(0, size),
-		has_more
+		has_more,
+		totalCards: count_stmt
 	};
 };
 
