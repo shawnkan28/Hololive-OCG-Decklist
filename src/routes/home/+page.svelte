@@ -5,14 +5,19 @@
 	// import { CARDS } from '$lib/data/card_data';
 	import CardModal from './CardModal.svelte';
 	import type { Resp } from './+page.server.ts';
-	import type { Card as CardData, CardType, OwnedCard, SortField } from '$lib/types';
+	import type { Card as CardData, CardType, DisplayCard, OwnedCard, SortField } from '$lib/types';
 	import { getIdentifier, search } from '$lib/format';
 	import Gallery from './Gallery.svelte';
 	import DisplayFilter from '$lib/components/DisplayFilter.svelte';
+	import { derived } from 'svelte/store';
+	import { page } from '$app/state';
+	import { cards } from '$lib/data/fresh_install/sets/hbd24.js';
+
+	// Data loaded
+	let { data }: { data: Resp } = $props();
 
 	// INIT
-	const PAGE = 99;
-	let { data }: { data: Resp } = $props();
+	const page_size = $derived(Number(page.url.searchParams.get('size')) || 60);
 
 	// FILTER
 	let q = $state(''); // Search Query
@@ -21,6 +26,7 @@
 	let s = $state([]); // Filter by Set Num
 	let ct: CardType = $state('all cards'); // Search Card Type
 	let sortBy: SortField = $state('rarity');
+	let display_cards: DisplayCard[] = $state([]);
 	// let cardLimit = $state(PAGE);
 	let modalOpen = $state(false);
 
@@ -34,9 +40,12 @@
 	// );
 	// const cards = $derived(cardList.slice(0, cardLimit));
 	// const hasMore = $derived(cardLimit < cardList.length);
-	const hasMore = false;
+	const hasMore = $derived(data.has_more);
 
 	$effect(() => {
+		if (data.cardList.length > 0) {
+			display_cards = data.cardList;
+		}
 		// if (q || r || t || s || ct || sortBy) {
 		// 	cardLimit = PAGE;
 		// }
@@ -57,6 +66,16 @@
 			handleModal('esc');
 		}
 	}
+
+	// Load More Data
+	function loadMore() {
+		fetch(`/api/printings?size=${page_size + display_cards.length}`)
+			.then((r) => r.json())
+			.then((d: DisplayCard[]) => {
+				display_cards = d;
+			});
+	}
+
 	// Handle Modal when opening with Enter key press
 	function handleModal(type: 'enter' | 'esc') {
 		// if (cards.length === 0) return;
@@ -104,7 +123,7 @@
 			bind:cardType={ct}
 		/>
 		<Gallery
-			cards={data.cardList}
+			cards={display_cards}
 			clickCard={(id: number) => {
 				modal_id = id;
 				modalOpen = true;
@@ -120,12 +139,7 @@
 
 		{#if hasMore}
 			<div class="footer">
-				<!-- <button
-					class="button"
-					onclick={() => {
-						cardLimit += PAGE;
-					}}>Load More</button
-				> -->
+				<button class="button" onclick={loadMore}>Load More</button>
 			</div>
 		{/if}
 	</div>

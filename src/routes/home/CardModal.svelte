@@ -30,7 +30,7 @@
 			quantity = '';
 			owned = '';
 
-			fetch(`/api/${printing_id}`, { method: 'GET' })
+			fetch(`/api/printings/${printing_id}`, { method: 'GET' })
 				.then((r) => {
 					return r.json();
 				})

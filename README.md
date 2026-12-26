@@ -202,6 +202,14 @@ On a fresh install, the system will auto import the data from the folder ``$lib/
 ## UI Process
 When the home page first loads, the front end will try to query the database for all the printing details to be shown on screen. This is done through ``+page.svelte`` for the client side request and ``+page.server.ts`` for the server side response. 
 
+## Navigating Gallery Process
+So Navigating the Gallery requires many interations with different files. The affected files are `+page.server.ts` / `+page.svelte` / `CardModal.svelte` / `/api/printings/[printing_id]/+server.ts` / `queries.ts`.
+- `+page.server.ts` - this loads the initial gallery cards to show.
+- `queries.ts` - the `+page.server.ts` will call this file to run the sql statement to get the data
+- `+page.svelte` - the page that loads `+page.server.ts` to display the data
+- `/api/printings/[printing_id]/+server.ts` - the route to retrieve all card details to display in the modal.
+- `CardModal.svelte` - the modal that calls the `/api/printings/[printing_id]/+server.ts` to display the data.
+
 # TODOs
 ## UI TODOs
 - [x] store color hex in colors table.
