@@ -24,8 +24,9 @@ export type DisplayCard = {
 	art_url: string;
 	rarity_id: string;
 	card_number: string;
-	color_id: string[];
+	colors: string[];
 	set_label: string;
+	set_color: string;
 };
 export type Card = {
 	id: number;

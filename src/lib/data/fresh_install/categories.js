@@ -17,13 +17,13 @@ export const sub_types = [
 ];
 
 export const colors = [
-  { id: 'white' },
-  { id: 'green' },
-  { id: 'red' },
-  { id: 'blue' },
-  { id: 'purple' },
-  { id: 'yellow' },
-  { id: 'colorless' }
+  { id: 'white',     jp: '白', en: 'White',     hex: '#c9bc9c' },
+  { id: 'green',     jp: '緑', en: 'Green',     hex: '#4caf50' },
+  { id: 'red',       jp: '赤', en: 'Red',       hex: '#e23d3d' },
+  { id: 'blue',      jp: '青', en: 'Blue',      hex: '#3c82d8' },
+  { id: 'purple',    jp: '紫', en: 'Purple',    hex: '#9257c4' },
+  { id: 'yellow',    jp: '黄', en: 'Yellow',    hex: '#f2c037' },
+  { id: 'colorless', jp: '◇', en: 'Colorless', hex: '#9aa3b2' }
 ];
 
 export const rarities = [

@@ -66,10 +66,11 @@ const SCHEMA: Record<string, TableSchema> = {
 	colors: {
 		create: `
 			CREATE TABLE colors (
-				id TEXT PRIMARY KEY
+				id TEXT PRIMARY KEY,
+				hex TEXT NOT NULL
 			);
 		`,
-		insert: `INSERT INTO colors (id) VALUES (@id)`,
+		insert: `INSERT INTO colors (id, hex) VALUES (@id, @hex)`,
 		values: colors
 	},
 	talents: {

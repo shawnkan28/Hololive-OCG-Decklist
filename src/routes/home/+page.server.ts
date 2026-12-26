@@ -11,15 +11,16 @@ export type Resp = {
 };
 
 export const load: PageServerLoad = async (): Promise<Resp> => {
-	const query = `
+	const query = `		
 		SELECT 
 		printings.name_en, printings.art_url, printings.rarity_id, 
-		printings.id AS printing_id, printings.ref_url, sets.label AS set_label,
-		cards.card_number, JSON_GROUP_ARRAY(cards.color_id) AS color_id_json 
+		printings.id AS printing_id, sets.label AS set_label,
+		sets.color AS set_color,
+		cards.card_number, JSON_GROUP_ARRAY(cards.color) AS color_id_json 
 		FROM printings 
 		LEFT JOIN (
 			SELECT 
-				cards.id AS card_id, color_id, 
+				cards.id AS card_id, colors.hex AS color, 
 				cards.card_number as card_number 
 			FROM cards 
 			INNER JOIN card_colors ON card_colors.card_id = cards.id 
@@ -28,13 +29,13 @@ export const load: PageServerLoad = async (): Promise<Resp> => {
 		ON cards.card_id = printings.card_id
 		LEFT JOIN printing_sets ON printing_sets.printing_id = printings.id
 		LEFT JOIN sets ON sets.id = printing_sets.set_id
-		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
+		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number	
 	`;
 
 	let cardData = db.prepare(query).all() as (DisplayCard & { color_id_json?: string })[];
 	cardData = cardData.map(({ color_id_json, ...c }) => ({
 		...c,
-		color_id: color_id_json ? JSON.parse(color_id_json) : []
+		colors: color_id_json ? JSON.parse(color_id_json) : []
 	}));
 
 	const rsp: Resp = {

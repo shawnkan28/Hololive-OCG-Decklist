@@ -51,7 +51,8 @@ CREATE TABLE sub_types (
 
 -- a card can have multiple colors and a color belongs to multiple cards
 CREATE TABLE colors (
-    id TEXT PRIMARY KEY
+    id TEXT PRIMARY KEY,
+    hex TEXT NOT NULL,
 );
 
 -- a card can have multiple talents and a single talent can be in multiple cards
@@ -198,3 +199,7 @@ On a fresh install, the system will auto import the data from the folder ``$lib/
 
 ## UI Process
 When the home page first loads, the front end will try to query the database for all the printing details to be shown on screen. This is done through ``+page.svelte`` for the client side request and ``+page.server.ts`` for the server side response. 
+
+# TODOs
+## UI TODOs
+- [ ] store color hex in colors table.

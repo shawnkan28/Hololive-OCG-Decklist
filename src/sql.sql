@@ -2,11 +2,11 @@
 SELECT 
 printings.name_en, printings.art_url, printings.rarity_id, 
 sets.label AS set_label,
-cards.card_number, JSON_GROUP_ARRAY(cards.color_id) AS color_id_json 
+cards.card_number, JSON_GROUP_ARRAY(cards.color) AS color_id_json 
 FROM printings 
 LEFT JOIN (
 	SELECT 
-		cards.id AS card_id, color_id, 
+		cards.id AS card_id, colors.hex AS color, 
 		cards.card_number as card_number 
 	FROM cards 
 	INNER JOIN card_colors ON card_colors.card_id = cards.id 

@@ -1,24 +1,24 @@
 <script lang="ts">
-	import { colorToHex, lookupSet } from '$lib/format';
 	import type { DisplayCard } from '$lib/types';
 
 	// -----------------------------------------------------------------------------------------
 	// PROPERTIES / LOCAL STATES
 	// -----------------------------------------------------------------------------------------
-	let { isOwned, data, callback }: { isOwned: boolean, data: DisplayCard; callback?: () => void } = $props();
+	let { isOwned, data, callback }: { isOwned: boolean; data: DisplayCard; callback?: () => void } =
+		$props();
 
-	const hexColor = $derived(colorToHex(data.color_id));
+	// const hexColor = $derived(colorToHex(data.color_id));
 	const styleStr = $derived(
-		hexColor
+		data.colors
 			.map((c, i) => {
 				return `--color${i}: ${c};`;
 			})
 			.join(' ')
 	);
 	const wrapperClass = $derived(
-		data.color_id.length > 1 ? 'dual' : data.color_id.length === 0 ? '' : 'tinted'
+		data.colors.length > 1 ? 'dual' : data.colors.length === 0 ? '' : 'tinted'
 	);
-	const setStyle = $derived(`--color: ${lookupSet(data.set_label)};`);
+	const setStyle = $derived(`--color: ${data.set_color};`);
 
 	function clicked() {
 		if (callback) callback();
@@ -97,12 +97,12 @@
 	.owned {
 		position: absolute;
 		left: 0.3rem;
-		bottom: .3rem;
+		bottom: 0.3rem;
 		background: #54bf96;
 		border-color: #54bf96;
 		border-radius: 5px;
 		color: white;
-		letter-spacing: .1em;
+		letter-spacing: 0.1em;
 	}
 
 	.card .img-wrapper img {
