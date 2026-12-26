@@ -203,3 +203,7 @@ When the home page first loads, the front end will try to query the database for
 # TODOs
 ## UI TODOs
 - [ ] store color hex in colors table.
+
+# TODOs
+## Framework TODOs
+- [] See if want to upgrade t o sveltekit 3, there is substential change in code.
