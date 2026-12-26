@@ -9,12 +9,13 @@ export const GET: RequestHandler = ({ url }) => {
 	const start_num = Number(url.searchParams.get('start'));
 	const rarities = url.searchParams.getAll('rarity');
 	const talents = url.searchParams.getAll('talent');
+	const sets = url.searchParams.getAll('set');
 	const search_text = url.searchParams.get('search') ?? '';
 
 	if (!Number.isInteger(page_size) || !Number.isInteger(start_num))
 		error(404, `Either page_size or start_num is invalid. size: ${page_size}, start: ${start_num}`);
 
-	const data = getGalleryCards({ page_size: page_size + 1, start_num, rarities, talents, search_text });
+	const data = getGalleryCards({ page_size: page_size + 1, start_num, rarities, talents, sets, search_text });
 	const has_more = data.length > page_size;
 
 	return json({ data: data.slice(0, page_size), has_more });

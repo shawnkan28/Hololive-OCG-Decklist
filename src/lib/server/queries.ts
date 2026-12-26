@@ -6,6 +6,7 @@ type Props = {
 	start_num?: number;
 	rarities?: string[];
 	talents?: string[];
+	sets?: string[];
 	search_text?: string;
 };
 
@@ -37,6 +38,7 @@ const gallery_stmt = db.prepare(`
 		
 		WHERE (@rarities IS NULL OR rarities.id IN (SELECT value FROM JSON_EACH(@rarities)))
 		AND (@talents IS NULL OR talents.id IN (SELECT value FROM JSON_EACH(@talents)))
+		AND (@sets IS NULL OR sets.id IN (SELECT value FROM JSON_EACH(@sets)))
 		AND (@search_text IS NULL OR printings.name_en LIKE @search_text OR set_label LIKE @search_text OR cards.card_number LIKE @search_text)
 
 		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
@@ -54,6 +56,7 @@ export const getGalleryCards = ({
 	start_num = 0,
 	rarities = [],
 	talents = [],
+	sets = [],
 	search_text = ''
 }: Props = {}): DisplayCard[] => {
 	let data = gallery_stmt.all({
@@ -61,6 +64,7 @@ export const getGalleryCards = ({
 		start_num,
 		rarities: rarities.length > 0 ? JSON.stringify(rarities) : null,
 		talents: talents.length > 0 ? JSON.stringify(talents) : null,
+		sets: sets.length > 0 ? JSON.stringify(sets) : null,
 		search_text: search_text === '' ? null : '%' + search_text + '%'
 	}) as (DisplayCard & {
 		color_id_json?: string;
