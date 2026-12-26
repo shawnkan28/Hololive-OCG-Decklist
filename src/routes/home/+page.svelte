@@ -69,10 +69,10 @@
 
 	// Load More Data
 	function loadMore() {
-		fetch(`/api/printings?size=${page_size + display_cards.length}`)
+		fetch(`/api/printings?size=${page_size}&start=${display_cards.length}`)
 			.then((r) => r.json())
 			.then((d: DisplayCard[]) => {
-				display_cards = d;
+				display_cards.push(...d);
 			});
 	}
 
