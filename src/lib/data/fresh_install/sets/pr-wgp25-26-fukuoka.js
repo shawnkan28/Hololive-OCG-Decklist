@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-wgp25-26-fukuoka',
 		label: 'WGP25-26 Fukuoka',
 		category: 'promo',
+		sort_order: 83,
 		name_en: 'WGP25-26 Fukuoka',
 		name_jp: 'WGP25-26福岡',
 		color: '#f59e0b',

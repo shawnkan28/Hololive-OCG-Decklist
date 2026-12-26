@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd13',
 		label: 'hSD13',
 		category: 'start_deck',
+		sort_order: 24,
 		name_en: 'Start Deck: Oshi Justice',
 		name_jp: 'Justice',
 		color: '#f2c037',

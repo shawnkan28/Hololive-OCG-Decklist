@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd07',
 		label: 'hSD07',
 		category: 'start_deck',
+		sort_order: 18,
 		name_en: 'Start Deck: Yellow Shiranui Flare',
 		name_jp: '不知火フレア',
 		color: '#f2c037',

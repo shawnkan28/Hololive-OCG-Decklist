@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-azki-new-ep',
 		label: 'AZKi New EP',
 		category: 'promo',
+		sort_order: 50,
 		name_en: 'AZKi New EP Complete Production Limited Edition',
 		name_jp: 'AZKi New EP 完全生産限定盤',
 		color: '#f59e0b',

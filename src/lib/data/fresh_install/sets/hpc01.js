@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hpc01',
 		label: 'hPC01',
 		category: 'promo',
+		sort_order: 40,
 		name_en: 'hPC01 (PC SR cards)',
 		name_jp: null,
 		color: '#f59e0b',

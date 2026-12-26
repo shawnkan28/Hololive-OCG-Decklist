@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-summer-2025',
 		label: 'Summer PR 2025',
 		category: 'promo',
+		sort_order: 74,
 		name_en: 'Summer PR Pack 2025',
 		name_jp: 'サマーPRパック2025',
 		color: '#f59e0b',

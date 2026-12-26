@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd09',
 		label: 'hSD09',
 		category: 'start_deck',
+		sort_order: 20,
 		name_en: 'Start Deck: Red Houshou Marine',
 		name_jp: '宝鐘マリン',
 		color: '#e23d3d',

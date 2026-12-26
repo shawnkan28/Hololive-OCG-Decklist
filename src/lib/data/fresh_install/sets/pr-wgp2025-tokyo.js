@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-wgp2025-tokyo',
 		label: 'WGP2025 Tokyo',
 		category: 'promo',
+		sort_order: 84,
 		name_en: 'WGP2025 in Tokyo',
 		name_jp: 'WGP2025 in 東京',
 		color: '#f59e0b',

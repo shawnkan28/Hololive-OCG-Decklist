@@ -86,6 +86,7 @@ const files = import.meta.glob('$lib/data/fresh_install/sets/*.js', { eager: tru
 | `id` | string | Lowercase set code, used as the primary key. Matches the file name (`hbp01` → `hbp01.js`) |
 | `label` | string | Display code, e.g. `hBP01`, `hSD12`, `Basic PR vol.7` |
 | `category` | string | `booster`, `extra`, `start_deck`, `cheer`, `promo` or `other` |
+| `sort_order` | number | Display order of sets, unique, starting at 1. Boosters (hbp01–hbp10) come first, then heb01, start decks, hys01, promos and hbd24 |
 | `name_en` / `name_jp` | string | Product name |
 | `color` | string | Hex color for the UI |
 | `release_jp` / `release_en` | string \| null | ISO date `YYYY-MM-DD`. `null` = unknown or not released in that region |

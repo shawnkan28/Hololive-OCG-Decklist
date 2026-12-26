@@ -6,6 +6,7 @@ export const cards = {
 		id: 'heb01',
 		label: 'hEB01',
 		category: 'extra',
+		sort_order: 11,
 		name_en: 'Summer Hologram',
 		name_jp: 'サマー・ホログラム',
 		color: '#38bdf8',

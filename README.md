@@ -76,7 +76,9 @@ CREATE TABLE sets (
     label TEXT,
     name_jp TEXT,
     name_en TEXT,
-    color TEXT
+    color TEXT,
+    --- Used for sorting by set numbers, there is hBD which is the birthday set which always appear as first since the sets actually start with hBP which is lower. So we can set a sorting algorithm so that hBP will appear first.
+    sort_order INTEGER NOT NULL DEFAULT 1
 );
 
 --- There are cards with multiple effects so to differentiate which effect you are talking about, this type is used to determined it.

@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hcs02',
 		label: 'hCS02',
 		category: 'promo',
+		sort_order: 39,
 		name_en: '2nd Anniversary Celebration Set',
 		name_jp: '2nd Anniversary Celebration Set',
 		color: '#f59e0b',

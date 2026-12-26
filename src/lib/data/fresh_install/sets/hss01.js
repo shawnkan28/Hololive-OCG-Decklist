@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hss01',
 		label: 'hSS01',
 		category: 'promo',
+		sort_order: 42,
 		name_en: 'Christmas Special Set 2026',
 		name_jp: 'クリスマススペシャルセット2026',
 		color: '#f59e0b',

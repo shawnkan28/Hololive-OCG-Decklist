@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-super-v1',
 		label: 'Super PR vol.1',
 		category: 'promo',
+		sort_order: 75,
 		name_en: 'Super PR Pack vol.1',
 		name_jp: 'スーパーPRパック vol.1',
 		color: '#f59e0b',

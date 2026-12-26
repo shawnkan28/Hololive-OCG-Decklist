@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd04',
 		label: 'hSD04',
 		category: 'start_deck',
+		sort_order: 15,
 		name_en: 'Start Deck: Purple Yuzuki Choco',
 		name_jp: '癒月ちょこ',
 		color: '#9257c4',

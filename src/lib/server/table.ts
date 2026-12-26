@@ -102,10 +102,11 @@ const SCHEMA: Record<string, TableSchema> = {
 				label TEXT,
 				name_jp TEXT,
 				name_en TEXT,
-				color TEXT
+				color TEXT,
+				sort_order INTEGER NOT NULL DEFAULT 1
 			);
 		`,
-		insert: `INSERT INTO sets (id, label, name_jp, name_en, color) VALUES (@id, @label, @name_jp, @name_en, @color)`
+		insert: `INSERT INTO sets (id, label, name_jp, name_en, color, sort_order) VALUES (@id, @label, @name_jp, @name_en, @color, @sort_order)`
 	},
 	effect_types: {
 		create: `

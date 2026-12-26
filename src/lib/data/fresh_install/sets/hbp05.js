@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp05',
 		label: 'hBP05',
 		category: 'booster',
+		sort_order: 5,
 		name_en: 'Enchant Regalia',
 		name_jp: 'エンチャントレガリア',
 		color: '#7c5cff',

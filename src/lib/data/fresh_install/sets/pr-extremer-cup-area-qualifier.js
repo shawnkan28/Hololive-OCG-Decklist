@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-extremer-cup-area-qualifier',
 		label: 'Extremer Cup Qualifier',
 		category: 'promo',
+		sort_order: 70,
 		name_en: 'Extremer Cup Area Qualifier Participation Prize',
 		name_jp: 'エクストリーマーカップ エリア予選 参加賞',
 		color: '#f59e0b',

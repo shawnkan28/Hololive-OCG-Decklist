@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-public-recording-year-end',
 		label: 'Year-end Recording',
 		category: 'promo',
+		sort_order: 72,
 		name_en: 'Public Recording Year-end Special',
 		name_jp: '公開収録 年末スペシャル',
 		color: '#f59e0b',

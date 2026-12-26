@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd08',
 		label: 'hSD08',
 		category: 'start_deck',
+		sort_order: 19,
 		name_en: 'Start Deck: White Amane Kanata',
 		name_jp: '天音かなた',
 		color: '#c9bc9c',

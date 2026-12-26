@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp09',
 		label: 'hBP09',
 		category: 'booster',
+		sort_order: 9,
 		name_en: 'Volume Vortex',
 		name_jp: 'ボリュームヴォルテックス',
 		color: '#14b8a6',

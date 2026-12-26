@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-album1-limited',
 		label: '1st Album Ltd.',
 		category: 'promo',
+		sort_order: 46,
 		name_en: '1st Album Limited Edition',
 		name_jp: '1stアルバム数量限定版',
 		color: '#f59e0b',

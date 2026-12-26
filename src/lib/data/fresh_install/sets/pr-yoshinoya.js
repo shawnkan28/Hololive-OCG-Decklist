@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-yoshinoya',
 		label: 'Yoshinoya',
 		category: 'promo',
+		sort_order: 85,
 		name_en: 'Yoshinoya Collaboration',
 		name_jp: '吉野家コラボ',
 		color: '#f59e0b',

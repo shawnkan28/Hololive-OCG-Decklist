@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp08',
 		label: 'hBP08',
 		category: 'booster',
+		sort_order: 8,
 		name_en: 'Bouncer Bound',
 		name_jp: 'バウンサーバウンド',
 		color: '#ff6b6b',

@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-bloom-cup-dx-top256',
 		label: 'Bloom Cup DX TOP256',
 		category: 'promo',
+		sort_order: 64,
 		name_en: 'Bloom Cup DX TOP256',
 		name_jp: 'ブルームカップDX TOP256',
 		color: '#f59e0b',

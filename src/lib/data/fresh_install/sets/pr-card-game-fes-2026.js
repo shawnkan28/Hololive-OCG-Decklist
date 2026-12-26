@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-card-game-fes-2026',
 		label: 'Card Game Fes 2026',
 		category: 'promo',
+		sort_order: 65,
 		name_en: 'Card Game Festival 2026',
 		name_jp: 'カードゲーム祭2026',
 		color: '#f59e0b',

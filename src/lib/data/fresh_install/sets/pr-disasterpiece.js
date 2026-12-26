@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-disasterpiece',
 		label: 'DISASTERPIECE',
 		category: 'promo',
+		sort_order: 66,
 		name_en: 'DISASTERPIECE',
 		name_jp: 'DISASTERPIECE',
 		color: '#f59e0b',

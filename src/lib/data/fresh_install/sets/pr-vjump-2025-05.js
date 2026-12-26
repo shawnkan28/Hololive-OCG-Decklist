@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-vjump-2025-05',
 		label: 'V Jump 2025/05',
 		category: 'promo',
+		sort_order: 80,
 		name_en: 'V Jump May 2025',
 		name_jp: 'Vジャンプ2025年5月',
 		color: '#f59e0b',

@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp03',
 		label: 'hBP03',
 		category: 'booster',
+		sort_order: 3,
 		name_en: 'Elite Spark',
 		name_jp: 'エリートスパーク',
 		color: '#ec4899',

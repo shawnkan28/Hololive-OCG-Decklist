@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd2025summer',
 		label: 'hSD2025summer',
 		category: 'start_deck',
+		sort_order: 33,
 		name_en: 'Start Deck Set 2025 Holonatsu Paradise ver.',
 		name_jp: 'スタートデッキセット-2025 ホロナツパラダイスver.',
 		color: '#38bdf8',

@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd05',
 		label: 'hSD05',
 		category: 'start_deck',
+		sort_order: 16,
 		name_en: 'Start Deck: White Todoroki Hajime',
 		name_jp: '轟はじめ',
 		color: '#c9bc9c',

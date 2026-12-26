@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-basic-v10',
 		label: 'Basic PR vol.10',
 		category: 'promo',
+		sort_order: 60,
 		name_en: 'Basic PR Pack vol.10',
 		name_jp: 'ベーシックPRパック vol.10',
 		color: '#f59e0b',

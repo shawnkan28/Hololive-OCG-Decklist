@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-8th-anniv-fireworks',
 		label: '8th Anniv. Fireworks',
 		category: 'promo',
+		sort_order: 45,
 		name_en: '8th Anniversary Fireworks',
 		name_jp: '8周年記念花火',
 		color: '#f59e0b',

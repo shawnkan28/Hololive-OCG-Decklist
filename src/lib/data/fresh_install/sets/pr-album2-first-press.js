@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-album2-first-press',
 		label: '2nd Album First Press',
 		category: 'promo',
+		sort_order: 48,
 		name_en: '2nd Album First Press Edition',
 		name_jp: '2ndアルバム初回生産版',
 		color: '#f59e0b',

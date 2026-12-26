@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd19',
 		label: 'hSD19',
 		category: 'start_deck',
+		sort_order: 30,
 		name_en: 'Live Start Deck: Oozora Subaru',
 		name_jp: '大空スバル',
 		color: '#f2c037',

@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp04',
 		label: 'hBP04',
 		category: 'booster',
+		sort_order: 4,
 		name_en: 'Curious Universe',
 		name_jp: 'キュリアスユニバース',
 		color: '#06b6d4',

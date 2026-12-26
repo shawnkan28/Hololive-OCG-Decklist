@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp06',
 		label: 'hBP06',
 		category: 'booster',
+		sort_order: 6,
 		name_en: 'Ayakashi Vermilion',
 		name_jp: 'アヤカシヴァーミリオン',
 		color: '#22c55e',

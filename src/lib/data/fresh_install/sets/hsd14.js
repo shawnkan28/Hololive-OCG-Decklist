@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd14',
 		label: 'hSD14',
 		category: 'start_deck',
+		sort_order: 25,
 		name_en: 'Live Start Deck: Shirakami Fubuki',
 		name_jp: '白上フブキ',
 		color: '#c9bc9c',

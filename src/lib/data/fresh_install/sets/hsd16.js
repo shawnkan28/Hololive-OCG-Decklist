@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd16',
 		label: 'hSD16',
 		category: 'start_deck',
+		sort_order: 27,
 		name_en: 'Live Start Deck: Sakura Miko',
 		name_jp: 'さくらみこ',
 		color: '#e23d3d',

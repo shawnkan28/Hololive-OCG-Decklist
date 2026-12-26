@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-holodri-v1',
 		label: 'Holodri PR vol.1',
 		category: 'promo',
+		sort_order: 71,
 		name_en: 'Holodri PR Pack vol.1',
 		name_jp: 'ホロドリPRパック vol.1',
 		color: '#f59e0b',

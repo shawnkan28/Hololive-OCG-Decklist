@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hco03',
 		label: 'hCO03',
 		category: 'promo',
+		sort_order: 37,
 		name_en: 'Extremer Cup 25-26 Final Official Holoca Collection B',
 		name_jp: 'エクストリーマーカップ25-26 Final オフィシャルホロカコレクションB',
 		color: '#f59e0b',

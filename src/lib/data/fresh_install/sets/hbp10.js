@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp10',
 		label: 'hBP10',
 		category: 'booster',
+		sort_order: 10,
 		name_en: 'Glory Echo',
 		name_jp: 'グローリー・エコー',
 		color: '#e11d48',

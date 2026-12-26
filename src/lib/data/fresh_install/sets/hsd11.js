@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd11',
 		label: 'hSD11',
 		category: 'start_deck',
+		sort_order: 22,
 		name_en: 'Start Deck: FLOW GLOW (Oshi Koganei Niko)',
 		name_jp: '虎金妃笑虎',
 		color: '#f2c037',

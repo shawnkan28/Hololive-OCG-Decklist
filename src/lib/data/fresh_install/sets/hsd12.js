@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd12',
 		label: 'hSD12',
 		category: 'start_deck',
+		sort_order: 23,
 		name_en: 'Start Deck: Oshi Advent',
 		name_jp: 'Advent',
 		color: '#3c82d8',

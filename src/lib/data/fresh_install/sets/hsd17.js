@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd17',
 		label: 'hSD17',
 		category: 'start_deck',
+		sort_order: 28,
 		name_en: 'Live Start Deck: Hoshimachi Suisei',
 		name_jp: '星街すいせい',
 		color: '#3c82d8',

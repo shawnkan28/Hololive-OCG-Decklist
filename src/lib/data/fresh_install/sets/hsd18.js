@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd18',
 		label: 'hSD18',
 		category: 'start_deck',
+		sort_order: 29,
 		name_en: 'Live Start Deck: Mori Calliope',
 		name_jp: '森カリオペ',
 		color: '#9257c4',

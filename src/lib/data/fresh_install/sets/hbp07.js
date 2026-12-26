@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp07',
 		label: 'hBP07',
 		category: 'booster',
+		sort_order: 7,
 		name_en: 'Diva Fever',
 		name_jp: 'ディーヴァフィーバー',
 		color: '#f59e0b',

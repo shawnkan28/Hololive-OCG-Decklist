@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hwf01',
 		label: 'hWF01',
 		category: 'promo',
+		sort_order: 43,
 		name_en: 'hololive OFFICIAL CARD GAME Twin Wafers',
 		name_jp: 'ツインウエハース',
 		color: '#f59e0b',

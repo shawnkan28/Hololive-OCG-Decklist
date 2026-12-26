@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd01',
 		label: 'hSD01',
 		category: 'start_deck',
+		sort_order: 12,
 		name_en: 'Start Deck: Tokino Sora & AZKi',
 		name_jp: 'ときのそら＆AZKi',
 		color: '#c9bc9c',

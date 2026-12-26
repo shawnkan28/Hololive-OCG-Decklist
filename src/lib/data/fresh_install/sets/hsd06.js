@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd06',
 		label: 'hSD06',
 		category: 'start_deck',
+		sort_order: 17,
 		name_en: 'Start Deck: Green Kazama Iroha',
 		name_jp: '風真いろは',
 		color: '#4caf50',

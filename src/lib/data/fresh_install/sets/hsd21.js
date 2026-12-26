@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd21',
 		label: 'hSD21',
 		category: 'start_deck',
+		sort_order: 32,
 		name_en: 'Start Deck: Asobi Mawari Tai Oshi Achichi Mela',
 		name_jp: 'スタートデッキ アソビ★まわり隊！推し 熱千めら',
 		color: '#9257c4',

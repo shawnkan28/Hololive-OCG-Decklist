@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbd24',
 		label: 'hBD24',
 		category: 'other',
+		sort_order: 86,
 		name_en: 'Hololive Birthday 24',
 		name_jp: 'ホロライブ Birthday 24',
 		color: '#f472b6',

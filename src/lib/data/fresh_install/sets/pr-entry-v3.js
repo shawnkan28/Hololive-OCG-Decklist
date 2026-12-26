@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-entry-v3',
 		label: 'Entry PR vol.3',
 		category: 'promo',
+		sort_order: 69,
 		name_en: 'Entry PR Pack vol.3',
 		name_jp: 'エントリーPRパック vol.3',
 		color: '#f59e0b',

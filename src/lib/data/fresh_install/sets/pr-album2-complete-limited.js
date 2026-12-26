@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-album2-complete-limited',
 		label: '2nd Album Complete Ltd.',
 		category: 'promo',
+		sort_order: 47,
 		name_en: '2nd Album Complete Production Limited Edition',
 		name_jp: '2ndアルバム完全生産限定版',
 		color: '#f59e0b',

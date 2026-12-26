@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-1st-anniv-blooming',
 		label: '1st Anniv. Blooming',
 		category: 'promo',
+		sort_order: 44,
 		name_en: '1st Anniversary Blooming Memories',
 		name_jp: '1周年記念ブルーミングメモリーズ',
 		color: '#f59e0b',

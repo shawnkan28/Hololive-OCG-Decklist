@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd15',
 		label: 'hSD15',
 		category: 'start_deck',
+		sort_order: 26,
 		name_en: 'Live Start Deck: Juufuutei Raden',
 		name_jp: '儒烏風亭らでん',
 		color: '#4caf50',

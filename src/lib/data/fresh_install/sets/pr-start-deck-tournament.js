@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-start-deck-tournament',
 		label: 'Start Deck Tournament',
 		category: 'promo',
+		sort_order: 73,
 		name_en: 'Start Deck Release Tournament',
 		name_jp: 'スタートデッキ発売記念大会',
 		color: '#f59e0b',

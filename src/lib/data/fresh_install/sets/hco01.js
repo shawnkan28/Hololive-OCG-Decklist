@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hco01',
 		label: 'hCO01',
 		category: 'promo',
+		sort_order: 35,
 		name_en: 'Official Holoca Collection -2025 Live Set-',
 		name_jp: 'オフィシャルホロカコレクション-2025ライブセット-',
 		color: '#f59e0b',

@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd03',
 		label: 'hSD03',
 		category: 'start_deck',
+		sort_order: 14,
 		name_en: 'Start Deck: Blue Nekomata Okayu',
 		name_jp: '猫又おかゆ',
 		color: '#3c82d8',

@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hpr',
 		label: 'hPR',
 		category: 'promo',
+		sort_order: 41,
 		name_en: 'Promotional cards',
 		name_jp: 'プロモーションカード',
 		color: '#f59e0b',

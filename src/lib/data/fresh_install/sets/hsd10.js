@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd10',
 		label: 'hSD10',
 		category: 'start_deck',
+		sort_order: 21,
 		name_en: 'Start Deck: FLOW GLOW (Oshi Rindo Chihaya)',
 		name_jp: '輪堂千速',
 		color: '#4caf50',

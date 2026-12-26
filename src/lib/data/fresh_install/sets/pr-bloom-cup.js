@@ -6,6 +6,7 @@ export const cards = {
 		id: 'pr-bloom-cup',
 		label: 'Bloom Cup',
 		category: 'promo',
+		sort_order: 63,
 		name_en: 'Bloom Cup',
 		name_jp: 'ブルームカップ',
 		color: '#f59e0b',

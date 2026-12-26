@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd20',
 		label: 'hSD20',
 		category: 'start_deck',
+		sort_order: 31,
 		name_en: 'Start Deck: Asobi Mawari Tai Oshi Hyakuto Kyoko',
 		name_jp: 'スタートデッキ アソビ★まわり隊！推し 百灯キョーコ',
 		color: '#e23d3d',

@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hsd02',
 		label: 'hSD02',
 		category: 'start_deck',
+		sort_order: 13,
 		name_en: 'Start Deck: Red Nakiri Ayame',
 		name_jp: '百鬼あやめ',
 		color: '#e23d3d',

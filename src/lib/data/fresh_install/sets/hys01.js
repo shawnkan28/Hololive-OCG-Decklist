@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hys01',
 		label: 'hYS01',
 		category: 'cheer',
+		sort_order: 34,
 		name_en: 'Start Cheer Set',
 		name_jp: 'スタートエールセット',
 		color: '#f2c037',

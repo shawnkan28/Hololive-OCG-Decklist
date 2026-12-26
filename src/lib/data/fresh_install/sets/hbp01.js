@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp01',
 		label: 'hBP01',
 		category: 'booster',
+		sort_order: 1,
 		name_en: 'Blooming Radiance',
 		name_jp: 'ブルーミングレディアンス',
 		color: '#3b82f6',

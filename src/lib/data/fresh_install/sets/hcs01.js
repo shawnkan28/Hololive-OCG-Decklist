@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hcs01',
 		label: 'hCS01',
 		category: 'promo',
+		sort_order: 38,
 		name_en: '1st Anniversary Celebration Set',
 		name_jp: 'hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set',
 		color: '#f59e0b',

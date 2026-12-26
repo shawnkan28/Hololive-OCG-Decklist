@@ -6,6 +6,7 @@ export const cards = {
 		id: 'hbp02',
 		label: 'hBP02',
 		category: 'booster',
+		sort_order: 2,
 		name_en: 'Quintet Spectrum',
 		name_jp: 'クインテットスペクトラム',
 		color: '#a855f7',
