@@ -30,7 +30,7 @@
 
 <button style={styleStr} class={`card ${wrapperClass}`} onclick={clicked}>
 	<div class="img-wrapper">
-		<img src={data.art_url} alt={data.card_number} />
+		<img src={data.art_url} alt={data.card_number} loading="lazy" decoding="async"/>
 		{#if isOwned}
 			<span class="owned tag active"><div>OWNED</div></span>
 		{/if}

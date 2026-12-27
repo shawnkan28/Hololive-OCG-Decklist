@@ -44,19 +44,7 @@
 	// Fetch data after user performs a filtering.
 	$effect(() => {
 		if (r || q || t || s) {
-			// Add String as url
-			const params = new SvelteURLSearchParams({ size: String(page_size), start: '0', search: q });
-			// Add array as url
-			for (const v of r) params.append('rarity', v);
-			for (const v of t) params.append('talent', v);
-			for (const v of s) params.append('set', v);
-
-			fetch(`/api/printings?${params}`, { method: 'GET' })
-				.then((r) => r.json())
-				.then((d: { data: DisplayCard[]; has_more: boolean }) => {
-					hasMore = d.has_more;
-					display_cards = d.data;
-				});
+			refreshTable(false);
 		}
 	});
 
@@ -76,12 +64,23 @@
 		}
 	}
 
-	// Load More Data
-	function loadMore() {
-		fetch(`/api/printings?size=${page_size}&start=${display_cards.length}`)
+	function refreshTable(is_load_more: boolean) {
+		// Add String as url
+		const params = new SvelteURLSearchParams({
+			size: String(page_size),
+			start: is_load_more ? String(display_cards.length) : '0',
+			search: q
+		});
+		// Add array as url
+		for (const v of r) params.append('rarity', v);
+		for (const v of t) params.append('talent', v);
+		for (const v of s) params.append('set', v);
+
+		fetch(`/api/printings?${params}`, { method: 'GET' })
 			.then((r) => r.json())
 			.then((d: { data: DisplayCard[]; has_more: boolean }) => {
-				display_cards.push(...d.data);
+				if (is_load_more) display_cards.push(...d.data);
+				else display_cards = d.data;
 				hasMore = d.has_more;
 			});
 	}
@@ -154,7 +153,7 @@
 
 		{#if hasMore}
 			<div class="footer">
-				<button class="button" onclick={loadMore}>Load More</button>
+				<button class="button" onclick={() => refreshTable(true)}>Load More</button>
 			</div>
 		{/if}
 	</div>

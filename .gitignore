@@ -1,4 +1,7 @@
 node_modules
+card-images/*
+data/images/*
+
 
 # Output
 .output
