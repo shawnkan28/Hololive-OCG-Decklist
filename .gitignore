@@ -1,6 +1,7 @@
 node_modules
 card-images/*
-data/images/*
+data/images
+!card-images/robot.txt
 
 
 # Output

@@ -28,6 +28,7 @@ export const cards = {
 			colors: ['green'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10107',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hBP02/hBP02-024_P_02.png',
+			imagePath: 'hPR/hBP02-024_P.webp',
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,

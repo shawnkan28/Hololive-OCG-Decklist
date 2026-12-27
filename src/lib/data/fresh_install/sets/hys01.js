@@ -28,6 +28,7 @@ export const cards = {
 			colors: ['white'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10001',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY01-001_C.png',
+			imagePath: 'COMMON/hY01-001_C.webp',
 			cardType: 'cheer',
 			cardSubType: null,
 			isLimited: false,
@@ -46,6 +47,7 @@ export const cards = {
 			colors: ['green'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10002',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY02-001_C.png',
+			imagePath: 'COMMON/hY02-001_C.webp',
 			cardType: 'cheer',
 			cardSubType: null,
 			isLimited: false,
@@ -64,6 +66,7 @@ export const cards = {
 			colors: ['red'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10003',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY03-001_C.png',
+			imagePath: 'COMMON/hY03-001_C.webp',
 			cardType: 'cheer',
 			cardSubType: null,
 			isLimited: false,
@@ -82,6 +85,7 @@ export const cards = {
 			colors: ['blue'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10004',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-001_C.png',
+			imagePath: 'COMMON/hY04-001_C.webp',
 			cardType: 'cheer',
 			cardSubType: null,
 			isLimited: false,
@@ -101,6 +105,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=172',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-001_OC.png',
+			imagePath: 'hY01/hYS01-001_OC.webp',
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
@@ -134,6 +139,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=173',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-002_OC.png',
+			imagePath: 'hY01/hYS01-002_OC.webp',
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
@@ -167,6 +173,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=174',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-003_OC.png',
+			imagePath: 'hY01/hYS01-003_OC.webp',
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,
@@ -200,6 +207,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=175',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hY01/hYS01-004_OC.png',
+			imagePath: 'hY01/hYS01-004_OC.webp',
 			cardType: 'oshi',
 			cardSubType: null,
 			isLimited: false,

@@ -29,6 +29,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=844',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-076_SR.png',
+			imagePath: 'hPR/hBP02-076_SR.webp',
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
@@ -57,6 +58,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=845',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP02-077_SR.png',
+			imagePath: 'hPR/hBP02-077_SR.webp',
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: true,
@@ -85,6 +87,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=842',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-018_SR.png',
+			imagePath: 'hPR/hSD01-018_SR.webp',
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,
@@ -113,6 +116,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=843',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hSD01-019_SR.png',
+			imagePath: 'hPR/hSD01-019_SR.webp',
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: true,
@@ -141,6 +145,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=841',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hBP01-104_SR.png',
+			imagePath: 'hPR/hBP01-104_SR.webp',
 			cardType: 'support',
 			cardSubType: 'item',
 			isLimited: false,

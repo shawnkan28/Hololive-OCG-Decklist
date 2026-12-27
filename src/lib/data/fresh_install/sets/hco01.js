@@ -29,6 +29,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2136',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP02-026_SR.png',
+			imagePath: 'hCO01/hBP02-026_SR.webp',
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
@@ -56,6 +57,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2138',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP03-044_SR.png',
+			imagePath: 'hCO01/hBP03-044_SR.webp',
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
@@ -88,6 +90,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2139',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP03-055_SR.png',
+			imagePath: 'hCO01/hBP03-055_SR.webp',
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
@@ -121,6 +124,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2137',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP05-043_SR.png',
+			imagePath: 'hCO01/hBP05-043_SR.webp',
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
@@ -153,6 +157,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2134',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP05-069_SR.png',
+			imagePath: 'hCO01/hBP05-069_SR.webp',
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
@@ -185,6 +190,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2140',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP06-058_SR.png',
+			imagePath: 'hCO01/hBP06-058_SR.webp',
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,
@@ -217,6 +223,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2133',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP06-090_SR.png',
+			imagePath: 'hCO01/hBP06-090_SR.webp',
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,
@@ -245,6 +252,7 @@ export const cards = {
 			url: 'https://hololive-official-cardgame.com/cardlist/?id=2135',
 			image:
 				'https://hololive-official-cardgame.com/wp-content/images/cardlist/hCO01/hBP07-066_SR.png',
+			imagePath: 'hCO01/hBP07-066_SR.webp',
 			cardType: 'holomem',
 			cardSubType: null,
 			isLimited: false,

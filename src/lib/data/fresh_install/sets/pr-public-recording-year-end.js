@@ -28,6 +28,7 @@ export const cards = {
 			colors: ['colorless'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/promo-100/10003',
 			image: 'https://card.yuyu-tei.jp/hocg/100_140/promo-100/10003.jpg',
+			imagePath: 'hPR/hPR-002_P_2.webp',
 			cardType: 'support',
 			cardSubType: 'event',
 			isLimited: true,

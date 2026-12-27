@@ -28,6 +28,7 @@ export const cards = {
 			colors: ['blue'],
 			url: 'https://yuyu-tei.jp/sell/hocg/card/yell01/10033',
 			image: 'https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-007_S.png',
+			imagePath: 'hSD2025summer/hY04-007_S.webp',
 			cardType: 'cheer',
 			cardSubType: null,
 			isLimited: false,

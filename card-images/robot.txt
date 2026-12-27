@@ -1,0 +1,1 @@
+Store all the default card images here. If not it will not show any image.

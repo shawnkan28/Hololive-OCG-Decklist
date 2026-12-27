@@ -113,6 +113,7 @@ Each row is **one printing as listed in this set**. Keys use camelCase.
 | `effects` | `{ type, text }[]` | All effects of the card. `type` is an `effect_types.id`. Empty for Cheer cards |
 | `url` | string | yuyu-tei listing for this printing |
 | `image` | string | Card image URL |
+| `imagePath` | string | Local WebP image, relative to the project's `card-images/` folder (e.g. `hEB01/hEB01-012_SR.webp`). Same layout as the official site's image folders. 43 promo rows whose card has several promo arts use a guessed variant (see "Known data issues") |
 | `life` | number | Oshi only |
 | `hp`, `bloomLevel`, `batonPass`, `tags` | | holomem only |
 | `officialId`, `officialName`, `officialImage`, `illustrator` | | From the official card list, when it could be matched |
@@ -223,6 +224,11 @@ These were found while cleaning the data and are not fixed yet:
 - **New cards have Japanese data only:** the 49 rows for card numbers that were new to the data (hSD20/hSD21
   cards, hYS01 Oshi, some PR Cheers) were built from the official Japanese page. The hSD20/hSD21
   Support cards (hSD20-012 to -014, hSD21-008) have `nameEn: null`.
+- **Guessed promo art in `imagePath`:** 43 promo rows (mostly `pr-basic-*`, `pr-album*`, `pr-bloom-cup`,
+  `pr-entry-*`) belong to cards with several promo arts under the same number and rarity, e.g.
+  hBP01-104 P has 7. The data doesn't say which art each product uses, so these rows point to the
+  first matching image. The three hBP03-088 凸待ち variants in `pr-basic-v4` all point to
+  `hPR/hBP03-088_P_1.webp`.
 - **Official card list check** (2026-12-25): every set now matches the official list by card number
   and rarity. (The official `hPR-002.png` image has no rarity in its file name; it is the hPR-002 P
   card that is already in the data.) The format list `sele10` (Selection Cup legal cards) is not a
