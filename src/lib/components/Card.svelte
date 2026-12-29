@@ -7,7 +7,7 @@
 	let {
 		isOwned,
 		data,
-		clickCard,
+		clickCard
 	}: { isOwned: boolean; data: DisplayCard; clickCard?: (printing_id: number) => void } = $props();
 
 	const styleStr = $derived(
@@ -30,7 +30,7 @@
 
 <button style={styleStr} class={`card ${wrapperClass}`} onclick={clicked}>
 	<div class="img-wrapper">
-		<img src={data.art_url} alt={data.card_number} loading="lazy" decoding="async"/>
+		<img src={data.art_url} alt={data.card_number} loading="lazy" decoding="async" />
 		{#if isOwned}
 			<span class="owned tag active"><div>OWNED</div></span>
 		{/if}
@@ -51,6 +51,7 @@
 		overflow: hidden;
 		transition: all 0.2s ease;
 		text-align: left;
+		min-height: 250px;
 	}
 	.card:hover {
 		border-color: color-mix(in srgb, var(--color-main) 70%, #fff);
