@@ -3,9 +3,16 @@
 	import type { DisplayCard } from '$lib/types';
 
 	let { cards, clickCard }: { cards: DisplayCard[]; clickCard?: (id: number) => void } = $props();
+
+	const MIN_WIDTH = 180;
+
+	let screen_width = $state(0);
+	let num_cols = $state(9);
+
+
 </script>
 
-<div class="cards-list">
+<div class="cards-list" bind:clientWidth={screen_width}>
 	{#each cards as card (card.printing_id)}
 		<Card
 			isOwned={card.is_owned === 1}
@@ -18,6 +25,7 @@
 		/>
 	{/each}
 </div>
+<div>{screen_width}</div>
 
 <style>
 	.cards-list {
