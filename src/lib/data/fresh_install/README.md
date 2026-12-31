@@ -196,6 +196,82 @@ Insert in dependency order: lookup tables → `sets` → `cards` → `effects` /
 - **Re-importing:** the import only fills empty tables. Delete `data/data.sqlite` (plus `-wal` and
   `-shm`) to import from scratch. Back up owned-card data first.
 
+## Card images
+
+Every row's `imagePath` points to a WebP file in the `card-images/` folder at the project root
+(next to `src/`). The images are **not in git** (`data/images/*` and `card-images/*` are in
+`.gitignore`), so a fresh clone has to recreate them. `card-images/` is copied into the Docker image
+as the default art. Images that users replace through the app are stored separately (in a volume),
+not in this folder.
+
+| Folder | Contents | Size |
+|---|---|---|
+| `data/images/` | Original PNGs from the official site (3,338 files, including one non-card image) | ~1 GB |
+| `card-images/` | WebP versions of the card images (3,337 files), the ones the app uses | ~221 MB |
+
+Both folders use the official site's folder layout: one folder per product code, plus `COMMON/` for
+shared images. For example `hBP01/hBP01-104_C.png`, `hPR/hBP03-088_P_1.png`, `hY01/…`.
+
+The scripts used for this are not in the repository yet. To recreate the images:
+
+### 1. Collect the image list
+
+For each product code (`hBP01` … `hBP10`, `hEB01`, `hSD01` … `hSD21`, `hSD2025summer`, `hYS01`,
+`hPR`, `hCS01`, `hCS02`, `hCO01` … `hCO03`, `hPC01`, `hWF01`, `hSS01`), read the official card list
+in image view:
+
+- first page: `https://hololive-official-cardgame.com/cardlist/cardsearch/?expansion=<code>&view=image`
+  (the page's `max_page` value gives the number of pages)
+- next pages: `https://hololive-official-cardgame.com/cardlist/cardsearch_ex?expansion=<code>&view=image&page=<n>`
+
+Each card is a link `?id=<id>` around an `<img src="/wp-content/images/cardlist/<folder>/<file>.png">`.
+Collect every `src`; the number of results should match the page's `検索結果 N 件`. Wait about
+250 ms between requests.
+
+### 2. Download into `data/images/`
+
+Download `https://hololive-official-cardgame.com` + each `src`, and save it under `data/images/`
+with the part after `/wp-content/images/cardlist/` as its path (e.g. `data/images/hBP01/hBP01-104_C.png`).
+
+- Skip files that already exist, so the download can be resumed.
+- Check the response is an image (`content-type: image/*`). Retry failures a few times.
+- Wait about 250 ms between downloads (~3,300 files).
+
+### 3. Convert to WebP in `card-images/`
+
+Convert every PNG/JPG in `data/images/` to WebP, keeping the same relative path and changing the
+extension (`hBP01/hBP01-104_C.png` → `card-images/hBP01/hBP01-104_C.webp`). Settings used:
+
+- quality 85, method 6 (slowest, smallest), transparency kept
+- skip the `sele10/` folder: it holds the Selection Cup format list, not a card
+
+With Python and Pillow, for one file:
+
+```python
+from PIL import Image
+Image.open(src_png).save(dst_webp, 'WEBP', quality=85, method=6)
+```
+
+WebP makes the files about 4.5× smaller to download and store. It does **not** reduce memory in the
+browser: a decoded image takes width × height × 4 bytes either way (≈0.9 MB for 400×559).
+
+### 4. How `imagePath` was matched (only needed for new rows)
+
+Existing rows already have `imagePath`. For new rows, the file name encodes the card number and the
+rarity: `<number>_<rarity>[_<n>].png`, e.g. `hBP02-003_OUR.png`, `hBP01-104_P_3.png`. Match a row
+to a file by **number + rarity**, preferring a file in the folder of the row's product code
+(promo sets → `hPR/`). Check the result, because older values were often wrong:
+
+- The `officialId` / `officialImage` values from the old scrape often point to a different card on
+  the current site. Only use them if the file's number and rarity match the row.
+- `hPR-002.png` has no rarity in its name; it is the hPR-002 `P` card.
+- hBP02-065 `HR` is stored as `hBP05/hBP02-085_HR.png` on the official site (a file name mistake there).
+- When several files share a number and rarity (promo cards with several arts, e.g. hBP01-104 P has
+  7), the data doesn't say which art each product uses. The first matching file was used (see
+  "Known data issues").
+
+After any change, check that every `imagePath` exists in `card-images/`.
+
 ## Known data issues
 
 These were found while cleaning the data and are not fixed yet:
@@ -222,8 +298,8 @@ These were found while cleaning the data and are not fixed yet:
   are in `hpr`, because the official site only lists them as "PRカード". They could be moved into
   `pr-*` files once their products are known.
 - **New cards have Japanese data only:** the 49 rows for card numbers that were new to the data (hSD20/hSD21
-  cards, hYS01 Oshi, some PR Cheers) were built from the official Japanese page. The hSD20/hSD21
-  Support cards (hSD20-012 to -014, hSD21-008) have `nameEn: null`.
+  cards, hYS01 Oshi, some PR Cheers) were built from the official Japanese page. Their `nameEn` was
+  translated afterwards; their effects are still in Japanese.
 - **Guessed promo art in `imagePath`:** 43 promo rows (mostly `pr-basic-*`, `pr-album*`, `pr-bloom-cup`,
   `pr-entry-*`) belong to cards with several promo arts under the same number and rarity, e.g.
   hBP01-104 P has 7. The data doesn't say which art each product uses, so these rows point to the

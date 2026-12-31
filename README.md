@@ -217,6 +217,7 @@ So Navigating the Gallery requires many interations with different files. The af
 - [ ] create option to sort by set release date or set number. if set number, then follow order.
 - [ ] store card images locally in system.
 - [ ] display the stats of number of cards released per year and how much memory it consumes and the estimated growth of image sizes.
+- [ ] Fix sorting issues.
 
 # TODOs
 ## Framework TODOs
