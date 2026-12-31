@@ -43,7 +43,8 @@ const gallery_stmt = db.prepare(`
 
 		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
 		ORDER BY sets.sort_order ASC, rarities.sort_order ASC, printings.id ASC
-		LIMIT @page_size OFFSET @start_num
+		LIMIT @page_size
+		OFFSET @start_num
 	`);
 
 /**

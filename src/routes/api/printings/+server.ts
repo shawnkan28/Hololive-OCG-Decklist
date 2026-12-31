@@ -5,7 +5,7 @@ import type { RequestHandler } from '@sveltejs/kit';
 
 export const GET: RequestHandler = ({ url }) => {
 	// Get Page Size and Start Index from URL
-	const page_size = Number(url.searchParams.get('size'));
+	const page_size = Number(url.searchParams.get('size')) || -1;
 	const start_num = Number(url.searchParams.get('start'));
 	const rarities = url.searchParams.getAll('rarity');
 	const talents = url.searchParams.getAll('talent');
@@ -15,8 +15,15 @@ export const GET: RequestHandler = ({ url }) => {
 	if (!Number.isInteger(page_size) || !Number.isInteger(start_num))
 		error(404, `Either page_size or start_num is invalid. size: ${page_size}, start: ${start_num}`);
 
-	const data = getGalleryCards({ page_size: page_size + 1, start_num, rarities, talents, sets, search_text });
+	const data = getGalleryCards({
+		page_size: page_size > 0 ? page_size + 1 : -1,
+		start_num,
+		rarities,
+		talents,
+		sets,
+		search_text
+	});
 	const has_more = data.length > page_size;
 
-	return json({ data: data.slice(0, page_size), has_more });
+	return json({ data: data.slice(0, page_size > 0 ? page_size : undefined), has_more });
 };
