@@ -10,18 +10,18 @@ export type Resp = {
 	has_more: boolean;
 };
 
-export const load: PageServerLoad = async ({ url }): Promise<Resp> => {
-	const size = Number(url.searchParams.get('size')) || 60;
+export const load: PageServerLoad = async (): Promise<Resp> => {
+	// const size = Number(url.searchParams.get('size')) || 60;
 
-	const cardData = getGalleryCards({ page_size: size + 1 });
-	const has_more = cardData.length > size;
+	const cardData = getGalleryCards({ page_size: -1 });
+	// const has_more = cardData.length > size;
 
 	// Total Count of Printing
 	const count_stmt = db.prepare('SELECT COUNT(*) FROM printings').pluck().get() as number;
 
 	return {
-		cardList: cardData.slice(0, size),
-		has_more,
+		cardList: cardData,
+		has_more: false,
 		options: {
 			talents: db
 				.prepare('SELECT id, name_en, name_jp, unit FROM talents ORDER BY name_en ASC')

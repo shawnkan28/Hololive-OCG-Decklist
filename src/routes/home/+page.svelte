@@ -16,7 +16,7 @@
 	let { data }: { data: Resp } = $props();
 
 	// INIT
-	const page_size = $derived(Number(page.url.searchParams.get('size')) || 60);
+	// const page_size = $derived(Number(page.url.searchParams.get('size')) || 60);
 
 	// FILTER
 	let q = $state(''); // Search Query
@@ -67,7 +67,6 @@
 	function refreshTable(is_load_more: boolean) {
 		// Add String as url
 		const params = new SvelteURLSearchParams({
-			size: String(page_size),
 			start: is_load_more ? String(display_cards.length) : '0',
 			search: q
 		});
@@ -112,6 +111,7 @@
 
 <!-- Event Handler for key press -->
 <svelte:window onkeydown={handleKeyDown} />
+{display_cards.length}
 <Navbar
 	bind:query={q}
 	bind:sort={sortBy}
@@ -127,15 +127,18 @@
 		talent_options={data.options.talents}
 		set_options={data.options.sets}
 	/>
-	<div class="scroll-section">
-		<DisplayFilter
-			total={data.totalCards}
-			bind:rarity={r}
-			numFiltered={display_cards.length}
-			bind:search={q}
-			bind:talents={t}
-			bind:cardType={ct}
-		/>
+	<div style="display: flex; flex: 1; flex-direction: column;">
+		<div style="margin-right: 10px;">
+			<DisplayFilter
+				total={data.totalCards}
+				bind:rarity={r}
+				numFiltered={display_cards.length}
+				bind:search={q}
+				bind:talents={t}
+				bind:cardType={ct}
+			/>
+		</div>
+		<!-- <div class="scroll-section"> -->
 		<Gallery
 			cards={display_cards}
 			clickCard={(id: number) => {
@@ -143,6 +146,12 @@
 				modalOpen = true;
 			}}
 		/>
+		<!-- {#if hasMore}
+				<div class="footer">
+					<button class="button" onclick={() => refreshTable(true)}>Load More</button>
+				</div>
+			{/if} -->
+		<!-- </div> -->
 
 		<CardModal
 			modalEnter={() => handleModal('enter')}
@@ -150,12 +159,6 @@
 			bind:printing_id={modal_id}
 			bind:isOpen={modalOpen}
 		/>
-
-		{#if hasMore}
-			<div class="footer">
-				<button class="button" onclick={() => refreshTable(true)}>Load More</button>
-			</div>
-		{/if}
 	</div>
 </div>
 
