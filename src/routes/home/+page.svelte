@@ -1,22 +1,16 @@
 <script lang="ts">
-	import { tick } from 'svelte';
 	import Navbar from './Navbar.svelte';
 	import Sidebar from './Sidebar.svelte';
 	// import { CARDS } from '$lib/data/card_data';
 	import CardModal from './CardModal.svelte';
 	import type { Resp } from './+page.server.ts';
 	import type { CardType, DisplayCard, SortField } from '$lib/types';
-	import { getIdentifier, search } from '$lib/format';
 	import Gallery from './Gallery.svelte';
 	import DisplayFilter from '$lib/components/DisplayFilter.svelte';
-	import { page } from '$app/state';
 	import { SvelteURLSearchParams } from 'svelte/reactivity';
 
 	// Data loaded
 	let { data }: { data: Resp } = $props();
-
-	// INIT
-	// const page_size = $derived(Number(page.url.searchParams.get('size')) || 60);
 
 	// FILTER
 	let q = $state(''); // Search Query
@@ -26,7 +20,6 @@
 	let ct: CardType = $state('all cards'); // Search Card Type
 	let sortBy: SortField = $state('rarity');
 	let display_cards: DisplayCard[] = $state([]);
-	let hasMore = $state(false);
 	let modalOpen = $state(false);
 
 	// States
@@ -37,7 +30,6 @@
 	$effect(() => {
 		if (data.cardList.length > 0) {
 			display_cards = data.cardList;
-			hasMore = data.has_more;
 		}
 	});
 
@@ -80,7 +72,6 @@
 			.then((d: { data: DisplayCard[]; has_more: boolean }) => {
 				if (is_load_more) display_cards.push(...d.data);
 				else display_cards = d.data;
-				hasMore = d.has_more;
 			});
 	}
 
@@ -138,7 +129,7 @@
 				bind:cardType={ct}
 			/>
 		</div>
-		<!-- <div class="scroll-section"> -->
+
 		<Gallery
 			cards={display_cards}
 			clickCard={(id: number) => {
@@ -146,12 +137,6 @@
 				modalOpen = true;
 			}}
 		/>
-		<!-- {#if hasMore}
-				<div class="footer">
-					<button class="button" onclick={() => refreshTable(true)}>Load More</button>
-				</div>
-			{/if} -->
-		<!-- </div> -->
 
 		<CardModal
 			modalEnter={() => handleModal('enter')}
@@ -167,34 +152,5 @@
 		flex: 1;
 		display: flex;
 		min-height: 0;
-	}
-	.scroll-section {
-		flex: 1;
-		overflow-y: scroll;
-	}
-	.footer {
-		margin-top: 1rem;
-		display: flex;
-		align-items: center;
-		gap: 0.9rem;
-		justify-content: center;
-		white-space: nowrap;
-		margin-bottom: 3rem;
-	}
-	.button {
-		padding: 0.7rem 3rem;
-		border: 1px solid rgba(0, 0, 0, 0.2);
-		font-weight: bold;
-		font-size: 1rem;
-		text-transform: uppercase;
-		letter-spacing: 0.1em;
-		color: rgba(0, 0, 0, 0.7);
-		transition: ease 0.5s all;
-	}
-	.button:hover {
-		transform: scale(1.2);
-		color: white;
-		border-color: #d4883b;
-		background-color: #d4883b;
 	}
 </style>
