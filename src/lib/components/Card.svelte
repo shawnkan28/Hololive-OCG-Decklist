@@ -54,7 +54,13 @@
 		display: flex;
 		flex-direction: column;
 		overflow: hidden;
-		transition: all 0.2s ease;
+		/* Keep the card on its own GPU layer, so the image isn't re-drawn
+		   differently while the hover lift animates (that caused the jumpy art text). */
+		will-change: transform;
+		transition:
+			transform 0.2s ease,
+			box-shadow 0.2s ease,
+			border-color 0.2s ease;
 		text-align: left;
 		min-height: 250px;
 	}

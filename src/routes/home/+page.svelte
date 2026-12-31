@@ -49,10 +49,10 @@
 
 		if (e.key === 'Enter' && !isTyping) {
 			e.preventDefault();
-			handleModal('enter');
+			// handleModal('enter');
 		} else if (e.key === 'Escape' && !isTyping) {
 			e.preventDefault();
-			handleModal('esc');
+			// handleModal('esc');
 		}
 	}
 
@@ -76,28 +76,28 @@
 	}
 
 	// Handle Modal when opening with Enter key press
-	function handleModal(type: 'enter' | 'esc') {
-		// if (cards.length === 0) return;
-		// // modal closed and attempt to open
-		// if (!modalOpen && type === 'enter') {
-		// 	const cardId = getIdentifier(cards[0]);
-		// 	const ownedCard = card_data['ownedCards'].filter((d) => d.id === cardId);
-		// 	selectedCard = cards[0];
-		// 	selectedCard.owned = true;
-		// 	selectedCard.qty = ownedCard.length > 0 ? ownedCard[0].qty : 0;
-		// 	selectedCard.location = ownedCard.length > 0 ? ownedCard[0].location : '';
-		// 	modalOpen = true;
-		// }
-		// // modal is Open and attempt to save and close
-		// // modal is open and attempt to close without saving
-		// else if (modalOpen) {
-		// 	modalOpen = false;
-		// 	// Wait for DOM to destroy CardModal completely
-		// 	tick().then(() => {
-		// 		navBarComponent?.focusSearch();
-		// 	});
-		// }
-	}
+	// function handleModal(type: 'enter' | 'esc') {
+	// if (cards.length === 0) return;
+	// // modal closed and attempt to open
+	// if (!modalOpen && type === 'enter') {
+	// 	const cardId = getIdentifier(cards[0]);
+	// 	const ownedCard = card_data['ownedCards'].filter((d) => d.id === cardId);
+	// 	selectedCard = cards[0];
+	// 	selectedCard.owned = true;
+	// 	selectedCard.qty = ownedCard.length > 0 ? ownedCard[0].qty : 0;
+	// 	selectedCard.location = ownedCard.length > 0 ? ownedCard[0].location : '';
+	// 	modalOpen = true;
+	// }
+	// // modal is Open and attempt to save and close
+	// // modal is open and attempt to close without saving
+	// else if (modalOpen) {
+	// 	modalOpen = false;
+	// 	// Wait for DOM to destroy CardModal completely
+	// 	tick().then(() => {
+	// 		navBarComponent?.focusSearch();
+	// 	});
+	// }
+	// }
 </script>
 
 <!-- Event Handler for key press -->
@@ -106,7 +106,7 @@
 	bind:query={q}
 	bind:sort={sortBy}
 	bind:this={navBarComponent}
-	searchEnter={() => handleModal('enter')}
+	// searchEnter={() => handleModal('enter')}
 	searchEscape={() => console.log('ESC Press')}
 />
 <div class="wrapper">
@@ -138,8 +138,8 @@
 		/>
 
 		<CardModal
-			modalEnter={() => handleModal('enter')}
-			modalEscape={() => handleModal('esc')}
+			// modalEnter={() => handleModal('enter')}
+			// modalEscape={() => handleModal('esc')}
 			bind:printing_id={modal_id}
 			bind:isOpen={modalOpen}
 		/>

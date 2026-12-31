@@ -4,7 +4,7 @@ import path from 'node:path';
 import db from '$lib/server/db';
 import { readFile } from 'node:fs/promises';
 
-const IMAGE_ROOT = path.resolve('card-images');
+const IMAGE_ROOT = path.resolve('thumb');
 const art_stmt = db.prepare('SELECT art_path from printings where id = @printing_id').pluck();
 
 export const GET: RequestHandler = async ({ params }) => {
