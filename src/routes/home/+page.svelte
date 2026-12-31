@@ -102,7 +102,6 @@
 
 <!-- Event Handler for key press -->
 <svelte:window onkeydown={handleKeyDown} />
-{display_cards.length}
 <Navbar
 	bind:query={q}
 	bind:sort={sortBy}
