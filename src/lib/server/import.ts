@@ -12,6 +12,7 @@ type Printing = {
 	ref_url: string;
 	rarity_id: string;
 	card_id: string;
+	art_path: string;
 };
 
 export function importIfEmpty(db: DB) {
@@ -102,7 +103,8 @@ function getMainTables() {
 			ref_url: d.url,
 			rarity_id: d.rarity,
 			card_id: d.number.toLowerCase(),
-			set_id: d.set
+			set_id: d.set,
+			art_path: d.imagePath
 		}));
 
 		results = [...results, ...cards];

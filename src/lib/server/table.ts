@@ -39,6 +39,7 @@ export type SQLCard = {
 	url: string;
 	cardType: string;
 	image: string;
+	imagePath: string;
 	isErrata: boolean;
 	effects: { type: string; text: string }[];
 };
@@ -202,6 +203,7 @@ const SCHEMA: Record<string, TableSchema> = {
 				name_jp TEXT NOT NULL,
 				art_url TEXT,
 				ref_url TEXT NOT NULL,
+				art_path TEXT,
 				rarity_id TEXT NOT NULL,
 				card_id TEXT NOT NULL,
 				FOREIGN KEY (rarity_id) REFERENCES rarities(id) ON DELETE RESTRICT,
@@ -209,8 +211,8 @@ const SCHEMA: Record<string, TableSchema> = {
 			);
 		`,
 		insert: `
-			INSERT INTO printings (name_en, name_jp, art_url, ref_url, rarity_id, card_id)
-			VALUES (@name_en, @name_jp, @art_url, @ref_url, @rarity_id, @card_id)
+			INSERT INTO printings (name_en, name_jp, art_url, ref_url, rarity_id, card_id, art_path)
+			VALUES (@name_en, @name_jp, @art_url, @ref_url, @rarity_id, @card_id, @art_path)
 		`,
 		index: `CREATE INDEX idx_printings_card ON printings(card_id);`
 	},

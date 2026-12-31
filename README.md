@@ -129,6 +129,8 @@ CREATE TABLE printings (
     art_url TEXT,
     --- the URL of the card, can be yyt url or can be official website url
     ref_url TEXT NOT NULL,
+    --- contains path to local art if exist.
+    art_path TEXT, 
     rarity_id TEXT NOT NULL,
     card_id TEXT NOT NULL,
     FOREIGN KEY (rarity_id) REFERENCES rarities(id) ON DELETE RESTRICT,
