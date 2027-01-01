@@ -2,7 +2,6 @@
 	import Modal from '$lib/components/Modal.svelte';
 	import Input from '$lib/components/Input.svelte';
 	import type { DisplayModal } from '$lib/types';
-	import { lookupRarity } from '$lib/format';
 	import Toggle from '$lib/components/Toggle.svelte';
 	import { invalidateAll } from '$app/navigation';
 
@@ -105,10 +104,7 @@
 						>{card.name_en}</span
 					>
 					<div style="display: flex; gap: var(--gap); margin-top: 2px;">
-						<div
-							class="tag active"
-							style={`--color: ${lookupRarity(card.rarity_id)}; cursor: default;`}
-						>
+						<div class="tag active" style="--color: var(--color-main); cursor: default;">
 							<div>{card.rarity_id}</div>
 						</div>
 						<div
