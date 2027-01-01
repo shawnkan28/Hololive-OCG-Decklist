@@ -141,6 +141,7 @@
 				bind:search={q}
 				bind:talents={t}
 				bind:cardType={ct}
+				rarity_options={data.options.rarities}
 			/>
 		</div>
 

@@ -1,9 +1,18 @@
 <script lang="ts">
-	import type { CardType } from '$lib/types';
-	import { RARITIES } from '$lib/data/card_data';
+	import type { CardType, RarityOption } from '$lib/types';
 	import DropdownList from './DropdownList.svelte';
 	import Fa from 'svelte-fa';
 	import { faTimes } from '@fortawesome/free-solid-svg-icons';
+
+	type Props = {
+		total?: number;
+		rarity?: string[];
+		numFiltered?: number;
+		search?: string;
+		talents?: string[];
+		cardType?: CardType;
+		rarity_options?: RarityOption[];
+	};
 
 	let {
 		total = 0,
@@ -11,15 +20,9 @@
 		search = $bindable(''),
 		talents = $bindable([]),
 		cardType = $bindable('all cards'),
-		numFiltered = 0
-	}: {
-		total?: number;
-		rarity?: string[];
-		numFiltered?: number;
-		search?: string;
-		talents?: string[];
-		cardType?: CardType;
-	} = $props();
+		numFiltered = 0,
+		rarity_options = []
+	}: Props = $props();
 
 	const cardTypeList = [
 		{ label: 'All Cards', value: 'all cards' },
@@ -31,7 +34,7 @@
 		rarity = [];
 		search = '';
 		talents = [];
-		cardType = "all cards";
+		cardType = 'all cards';
 	}
 	function removeRarity(value: string) {
 		rarity = rarity.filter((r) => r !== value);
@@ -91,7 +94,7 @@
 {#snippet displayRarities()}
 	{#if rarity.length < 5}
 		{#each rarity as r (r)}
-			{@render tag(r, RARITIES.filter((rare) => rare.code === r)[0].color, () => {
+			{@render tag(r, rarity_options.filter((rare) => rare.id === r)[0].hex, () => {
 				removeRarity(r);
 			})}
 		{/each}
