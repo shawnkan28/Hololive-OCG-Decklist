@@ -11,6 +11,7 @@ export const GET: RequestHandler = ({ url }) => {
 	const talents = url.searchParams.getAll('talent');
 	const sets = url.searchParams.getAll('set');
 	const search_text = url.searchParams.get('search') ?? '';
+	const card_type = url.searchParams.get('ct') ?? '';
 
 	let sort = [];
 	try {
@@ -30,7 +31,8 @@ export const GET: RequestHandler = ({ url }) => {
 			talents,
 			sets,
 			search_text,
-			sort
+			sort,
+			card_type
 		});
 		const has_more = data.length > page_size;
 

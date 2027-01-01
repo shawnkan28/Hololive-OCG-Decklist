@@ -22,6 +22,7 @@
 
 	// 'number' | 'nameEn' | 'rarity' | 'addedDate';
 	const sortList = [
+		{ label: 'Rarity', value: JSON.stringify([{ is_ascending: true, value: 'rarity_order' }]) },
 		{
 			label: 'Set & number',
 			value: JSON.stringify([
@@ -29,8 +30,7 @@
 				{ is_ascending: true, value: 'card_number' }
 			])
 		},
-		{ label: 'Name', value: JSON.stringify([{ is_ascending: true, value: 'name_en' }]) },
-		{ label: 'Rarity', value: JSON.stringify([{ is_ascending: true, value: 'rarity_order' }]) }
+		{ label: 'Name', value: JSON.stringify([{ is_ascending: true, value: 'name_en' }]) }
 	];
 
 	export function focusSearch() {

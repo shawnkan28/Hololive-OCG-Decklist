@@ -10,6 +10,7 @@ type Props = {
 	sets?: string[];
 	search_text?: string;
 	sort?: SortBy[];
+	card_type?: string;
 };
 
 const GALLERY_RAW = `		
@@ -40,6 +41,7 @@ const GALLERY_RAW = `
 		AND (@talents IS NULL OR talents.id IN (SELECT value FROM JSON_EACH(@talents)))
 		AND (@sets IS NULL OR sets.id IN (SELECT value FROM JSON_EACH(@sets)))
 		AND (@search_text IS NULL OR printings.name_en LIKE @search_text OR set_label LIKE @search_text OR cards.card_number LIKE @search_text)
+		AND (@card_type IS NULL OR @card_type = 'all cards' OR @card_type = 'missing')
 
 		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
 		ORDER BY {{order}}, printings.id ASC
@@ -85,7 +87,8 @@ export const getGalleryCards = ({
 	talents = [],
 	sets = [],
 	search_text = '',
-	sort = []
+	sort = [],
+	card_type = ""
 }: Props = {}): DisplayCard[] => {
 	const gallery_stmt = galleryStmt(sort);
 	let data = gallery_stmt.all({
@@ -94,7 +97,8 @@ export const getGalleryCards = ({
 		rarities: rarities.length > 0 ? JSON.stringify(rarities) : null,
 		talents: talents.length > 0 ? JSON.stringify(talents) : null,
 		sets: sets.length > 0 ? JSON.stringify(sets) : null,
-		search_text: search_text === '' ? null : '%' + search_text + '%'
+		search_text: search_text === '' ? null : '%' + search_text + '%',
+		card_type: card_type === "" ? null : card_type
 	}) as (DisplayCard & {
 		color_id_json?: string;
 	})[];

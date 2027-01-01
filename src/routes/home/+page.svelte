@@ -16,6 +16,7 @@
 		ct: 'all cards',
 		sort_by: JSON.stringify([{ is_ascending: true, value: 'rarity_order' }])
 	};
+	const stringifyFilter = (f: object) => JSON.stringify(f);
 
 	// Data loaded
 	let { data }: { data: Resp } = $props();
@@ -29,7 +30,7 @@
 	let sort_by: string = $state(FILTER_DEFAULTS.sort_by);
 	let display_cards: DisplayCard[] = $state([]);
 	let modalOpen = $state(false);
-	let last_sort = FILTER_DEFAULTS.sort_by;
+	let last_filter = stringifyFilter(FILTER_DEFAULTS);
 
 	// States
 	let modal_id: number | null = $state(null);
@@ -44,20 +45,13 @@
 
 	// Fetch data after user performs a filtering.
 	$effect(() => {
-		// if any of the filter was changed
-		if (!(
-			q === FILTER_DEFAULTS.q &&
-			r.length === FILTER_DEFAULTS.r.length &&
-			t.length === FILTER_DEFAULTS.t.length &&
-			s.length === FILTER_DEFAULTS.s.length &&
-			ct === FILTER_DEFAULTS.ct
-		)) {
-			refreshTable(false);
-		}
-		if (sort_by !== last_sort) {
-			refreshTable(false);
-			last_sort = sort_by;
-		}
+		// The reason why i use last_filter is because if we select talent as Azki then it gets filtered
+		// if i undo Azki filter then nothing happends because its the same as default and therefore does not
+		// trigger the effect
+		const flt_str = stringifyFilter({ q, r, t, s, ct, sort_by });
+		if (last_filter === flt_str) return;
+		last_filter = flt_str;
+		refreshTable(false);
 	});
 
 	function handleKeyDown(e: KeyboardEvent) {
@@ -81,7 +75,8 @@
 		const params = new SvelteURLSearchParams({
 			start: is_load_more ? String(display_cards.length) : '0',
 			search: q,
-			sort: sort_by
+			sort: sort_by,
+			ct: ct
 		});
 		// Add array as url
 		for (const v of r) params.append('rarity', v);
