@@ -56,25 +56,8 @@ function importCategories(db: DB) {
 				insert(t, db, mainData[t]);
 			else if (t === 'printing_sets') insert(t, db, mainData['printings']);
 			else if (t === 'owned') {
-				const file = path.resolve('data/config/app.json');
-				try {
-					const { ownedCards } = JSON.parse(readFileSync(file, 'utf-8')) as {
-						ownedCards: { id: string; qty?: number; location?: string }[];
-					};
-					const parsed = ownedCards.map((d) => {
-						const [card_no1, card_no2, rarity] = d.id.split('-');
-						return {
-							card_id: card_no1 + '-' + card_no2,
-							rarity_id: rarity.toUpperCase(),
-							qty: d.qty ?? 1,
-							location: d.location ?? null
-						};
-					});
-					insert(t, db, parsed);
-				} catch (e) {
-					console.log(`\tTable Name: ${t}, ${file} not found. No Data inserted.`);
-					console.error(e);
-				}
+				const parsed = getOwned(t);
+				insert(t, db, parsed);
 			}
 			// Generic Import statement
 			else insert(t, db);
@@ -89,6 +72,32 @@ function getSets() {
 	const setNames = setContent.map((d) => d.set); // e.g. of set Name = {code: 'yell01', label: 'cheer', nameEn; 'Cheer'}
 
 	return setNames;
+}
+
+function getOwned(
+	t: string
+): { card_id: string; rarity_id: string; qty: number; location: string | null }[] {
+	const file = path.resolve('data/config/app.json');
+	let owned_cards: { id: string; qty?: number; location?: string }[] = [];
+	try {
+		const data = JSON.parse(readFileSync(file, 'utf-8')) as {
+			ownedCards: { id: string; qty?: number; location?: string }[];
+		};
+		owned_cards = data.ownedCards;
+	} catch {
+		console.error(`\tTable Name: ${t}, ${file} not found. No Data inserted.`);
+		// console.error(e);
+	}
+
+	return owned_cards.map((d) => {
+		const [card_no1, card_no2, rarity] = d.id.split('-');
+		return {
+			card_id: card_no1 + '-' + card_no2,
+			rarity_id: rarity.toUpperCase(),
+			qty: d.qty ?? 1,
+			location: d.location ?? null
+		};
+	});
 }
 
 // The data to process is probelmatic as we need to split each object between multiple tables.
