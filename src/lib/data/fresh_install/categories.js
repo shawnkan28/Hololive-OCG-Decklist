@@ -27,20 +27,20 @@ export const colors = [
 ];
 
 export const rarities = [
-  { id: 'SEC', label: 'Secret Rare', sort_order: 1 },
-  { id: 'OUR', label: 'Oshi Ultra Rare', sort_order: 2 },
-  { id: 'UR',  label: 'Ultra Rare', sort_order: 3 },
-  { id: 'HR',  label: 'Hyper Rare', sort_order: 4 },
-  { id: 'OSR', label: 'Oshi Special Rare', sort_order: 5 },
-  { id: 'SR',  label: 'Super Rare', sort_order: 6 },
-  { id: 'SY',  label: 'Symphony', sort_order: 7},
-  { id: 'S',   label: 'Special', sort_order: 8 },
-  { id: 'RR',  label: 'Double Rare', sort_order: 9 },
-  { id: 'R',   label: 'Rare', sort_order: 10 },
-  { id: 'U',   label: 'Uncommon', sort_order: 11 },
-  { id: 'C',   label: 'Common', sort_order: 12 },
-  { id: 'OC',  label: 'Oshi Common', sort_order: 13 },
-  { id: 'P',   label: 'Promo', sort_order: 14 }
+  { id: 'SEC', label: 'Secret Rare', sort_order: 1, hex: '#c0392b' },
+  { id: 'OUR', label: 'Oshi Ultra Rare', sort_order: 2, hex: '#d35400' },
+  { id: 'UR',  label: 'Ultra Rare', sort_order: 3, hex: '#e67e22' },
+  { id: 'HR',  label: 'Hyper Rare', sort_order: 4, hex: '#8e44ad' },
+  { id: 'OSR', label: 'Oshi Special Rare', sort_order: 5, hex: '#16a085' },
+  { id: 'SR',  label: 'Super Rare', sort_order: 6, hex: '#2980b9' },
+  { id: 'SY',  label: 'Symphony', sort_order: 7, hex: '#16a085' },
+  { id: 'S',   label: 'Special', sort_order: 8, hex: '#27ae60' },
+  { id: 'RR',  label: 'Double Rare', sort_order: 9, hex: '#7f8c8d' },
+  { id: 'R',   label: 'Rare', sort_order: 10, hex: '#95a5a6' },
+  { id: 'U',   label: 'Uncommon', sort_order: 11, hex: '#3498db' },
+  { id: 'C',   label: 'Common', sort_order: 12, hex: '#bdc3c7' },
+  { id: 'OC',  label: 'Oshi Common', sort_order: 13, hex: '#1abc9c' },
+  { id: 'P',   label: 'Promo', sort_order: 14, hex: '#f39c12' }
 ];
 
 export const talents = [

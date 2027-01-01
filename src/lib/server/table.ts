@@ -91,10 +91,11 @@ const SCHEMA: Record<string, TableSchema> = {
 			CREATE TABLE rarities (
 				id TEXT PRIMARY KEY,
 				label TEXT NOT NULL,
-				sort_order INTEGER NOT NULL DEFAULT 1
+				sort_order INTEGER NOT NULL DEFAULT 1,
+				hex TEXT NOT NULL
 			);
 		`,
-		insert: `INSERT INTO rarities (id, label, sort_order) VALUES (@id, @label, @sort_order)`,
+		insert: `INSERT INTO rarities (id, label, sort_order, hex) VALUES (@id, @label, @sort_order, @hex)`,
 		values: rarities
 	},
 	sets: {
