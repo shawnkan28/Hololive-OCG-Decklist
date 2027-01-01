@@ -239,6 +239,7 @@ I've tried sorting purely on client side. The reason why we tried this is becaus
 - [ ] Add Owned card listing
 - [ ] CardModal should show the different art types of that specific card rather then showing them in the gallery. so gallery will just show the latest art work and filter different sets will still show the same card, it shoudlnt show printings. but should show cards in gallery instead. Printings should be within the modal.
 - [ ] Allow user to add image to card owned.
+- [ ] clean up queries getGallery statement, i think the json string has duplicates. The query string is not very good.
 
 # TODOs
 ## Framework TODOs

@@ -9,6 +9,7 @@
 Dockerfile*
 docker-compose*.yml
 README.*
+*.sql
 
 # Ignore for npm
 node_modules

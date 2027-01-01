@@ -18,7 +18,8 @@ const GALLERY_RAW = `
 		printings.name_en, printings.art_url, printings.rarity_id, 
 		printings.id AS printing_id, sets.label AS set_label,
 		sets.color AS set_color,
-		cards.card_number, JSON_GROUP_ARRAY(cards.color) AS color_id_json 
+		cards.card_number, JSON_GROUP_ARRAY(cards.color) AS color_id_json,
+		CASE WHEN owned.id IS NOT NULL THEN 1 ELSE 0 END AS is_owned
 		
 		FROM printings 
 		
@@ -36,12 +37,13 @@ const GALLERY_RAW = `
 		LEFT JOIN rarities ON rarities.id = printings.rarity_id
 		LEFT JOIN card_talents ON card_talents.card_id = printings.card_id
 		LEFT JOIN talents ON talents.id = card_talents.talent_id
+		LEFT JOIN owned ON owned.printing_id = printings.id
 		
 		WHERE (@rarities IS NULL OR rarities.id IN (SELECT value FROM JSON_EACH(@rarities)))
 		AND (@talents IS NULL OR talents.id IN (SELECT value FROM JSON_EACH(@talents)))
 		AND (@sets IS NULL OR sets.id IN (SELECT value FROM JSON_EACH(@sets)))
 		AND (@search_text IS NULL OR printings.name_en LIKE @search_text OR set_label LIKE @search_text OR cards.card_number LIKE @search_text)
-		AND (@card_type IS NULL OR @card_type = 'all cards' OR @card_type = 'missing')
+		AND (@card_type IS NULL OR @card_type = 'all cards' OR (@card_type = 'missing' AND owned.id IS NULL) OR (@card_type = 'owned' AND owned.id IS NOT NULL))
 
 		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
 		ORDER BY {{order}}, printings.id ASC
@@ -88,7 +90,7 @@ export const getGalleryCards = ({
 	sets = [],
 	search_text = '',
 	sort = [],
-	card_type = ""
+	card_type = ''
 }: Props = {}): DisplayCard[] => {
 	const gallery_stmt = galleryStmt(sort);
 	let data = gallery_stmt.all({
@@ -98,7 +100,7 @@ export const getGalleryCards = ({
 		talents: talents.length > 0 ? JSON.stringify(talents) : null,
 		sets: sets.length > 0 ? JSON.stringify(sets) : null,
 		search_text: search_text === '' ? null : '%' + search_text + '%',
-		card_type: card_type === "" ? null : card_type
+		card_type: card_type === '' ? null : card_type
 	}) as (DisplayCard & {
 		color_id_json?: string;
 	})[];

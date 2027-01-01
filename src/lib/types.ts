@@ -44,7 +44,7 @@ export type SetOption = {
 export type RarityOption = {
 	id: string;
 	hex: string;
-}
+};
 
 export type SearchField = 'number' | 'nameEn' | 'rarity';
 export type SortField = 'name_en' | 'card_number' | 'rarity_order' | 'set';
