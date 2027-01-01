@@ -131,6 +131,7 @@
 		bind:setNum={s}
 		talent_options={data.options.talents}
 		set_options={data.options.sets}
+		rarity_options={data.options.rarities}
 	/>
 	<div style="display: flex; flex: 1; flex-direction: column;">
 		<div style="margin-right: 10px;">

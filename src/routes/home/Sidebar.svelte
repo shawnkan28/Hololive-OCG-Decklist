@@ -1,7 +1,7 @@
 <script lang="ts">
 	import FilterRarity from '$lib/components/FilterRarity.svelte';
 	import MultiDropdown from '$lib/components/MultiDropdown.svelte';
-	import type { TalentOption, SetOption } from '$lib/types';
+	import type { TalentOption, SetOption, RarityOption } from '$lib/types';
 
 	type Props = {
 		rarity?: string[];
@@ -9,6 +9,7 @@
 		setNum?: string[];
 		talent_options: TalentOption[];
 		set_options: SetOption[];
+		rarity_options: RarityOption[];
 	};
 
 	let {
@@ -16,7 +17,8 @@
 		talents = $bindable([]),
 		setNum = $bindable([]),
 		talent_options,
-		set_options
+		set_options,
+		rarity_options
 	}: Props = $props();
 </script>
 
@@ -37,7 +39,7 @@
 			</button>
 		{/if}
 	</div>
-	<FilterRarity bind:value={rarity} />
+	<FilterRarity bind:value={rarity} options={rarity_options} />
 	<div class="sub-labels" style="margin-top: var(--gap);">TALENT</div>
 	<MultiDropdown
 		bind:values={talents}

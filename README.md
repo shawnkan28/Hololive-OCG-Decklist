@@ -225,6 +225,7 @@ I've tried sorting purely on client side. The reason why we tried this is becaus
 - [ ] Fix sorting issues.
 - [ ] Remove all references to static js files to load data. e.g. the dropdownlist options etc. this consumes memory.
 - [ ] The set number clear all function doesnt work.
+- [ ] clean up modal images, too small and should load from local server.
 
 # TODOs
 ## Framework TODOs

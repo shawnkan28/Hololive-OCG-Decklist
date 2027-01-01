@@ -48,6 +48,11 @@ export type SetOption = {
 	name_en: string;
 };
 
+export type RarityOption = {
+	id: string;
+	hex: string;
+}
+
 export type Card = {
 	id: number;
 	set_id: string;

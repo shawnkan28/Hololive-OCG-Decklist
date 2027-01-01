@@ -1,12 +1,13 @@
 <script lang="ts">
-	import { RARITIES } from '$lib/data/card_data';
+	import type { RarityOption } from '$lib/types';
 	import ClickableDiv from './ClickableDiv.svelte';
 
-	let { value = $bindable([]) }: { value?: string[] } = $props();
+	let { value = $bindable([]), options = [] }: { value?: string[]; options?: RarityOption[] } =
+		$props();
 
-	let rarities = $state(
-		RARITIES.map((r) => {
-			return { label: r.code, isActive: false, color: r.color };
+	let rarities = $derived(
+		options.map((r) => {
+			return { label: r.id, isActive: value.includes(r.id), color: r.hex };
 		})
 	);
 </script>
