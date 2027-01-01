@@ -50,7 +50,8 @@ const GALLERY_RAW = `
 const SORT_COLUMNS: Record<SortField, string> = {
 	name_en: 'printings.name_en',
 	card_number: 'printings.card_id',
-	rarity_order: 'rarities.sort_order'
+	rarity_order: 'rarities.sort_order',
+	set: 'sets.sort_order'
 };
 
 // There are many unique combinations of sort so to ensure that no unique combination of sort is ran multiple times, we are using a cache.

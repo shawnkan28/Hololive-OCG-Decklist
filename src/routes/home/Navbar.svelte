@@ -22,7 +22,13 @@
 
 	// 'number' | 'nameEn' | 'rarity' | 'addedDate';
 	const sortList = [
-		{ label: 'Set & number', value: JSON.stringify([{ is_ascending: true, value: 'card_number' }]) },
+		{
+			label: 'Set & number',
+			value: JSON.stringify([
+				{ is_ascending: true, value: 'set' },
+				{ is_ascending: true, value: 'card_number' }
+			])
+		},
 		{ label: 'Name', value: JSON.stringify([{ is_ascending: true, value: 'name_en' }]) },
 		{ label: 'Rarity', value: JSON.stringify([{ is_ascending: true, value: 'rarity_order' }]) }
 	];

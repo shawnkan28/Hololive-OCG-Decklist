@@ -22,16 +22,21 @@ export const GET: RequestHandler = ({ url }) => {
 	if (!Number.isInteger(page_size) || !Number.isInteger(start_num))
 		error(404, `Either page_size or start_num is invalid. size: ${page_size}, start: ${start_num}`);
 
-	const data = getGalleryCards({
-		page_size: page_size > 0 ? page_size + 1 : -1,
-		start_num,
-		rarities,
-		talents,
-		sets,
-		search_text,
-		sort
-	});
-	const has_more = data.length > page_size;
+	try {
+		const data = getGalleryCards({
+			page_size: page_size > 0 ? page_size + 1 : -1,
+			start_num,
+			rarities,
+			talents,
+			sets,
+			search_text,
+			sort
+		});
+		const has_more = data.length > page_size;
 
-	return json({ data: data.slice(0, page_size > 0 ? page_size : undefined), has_more });
+		return json({ data: data.slice(0, page_size > 0 ? page_size : undefined), has_more });
+	} catch (err) {
+		console.error('GET /api/printings failed:', err);
+		error(500, 'Could not load cards');
+	}
 };
