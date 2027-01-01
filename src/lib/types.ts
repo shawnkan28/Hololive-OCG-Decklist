@@ -125,5 +125,6 @@ export type TalentInfo = {
 };
 
 export type SearchField = 'number' | 'nameEn' | 'rarity';
-export type SortField = 'number' | 'nameEn' | 'rarity' | 'addedDate';
+export type SortField = 'name_en' | 'card_number' | 'rarity_order';
+export type SortBy = { is_ascending: boolean; value: SortField };
 export type CardType = 'all cards' | 'owned' | 'missing';

@@ -12,6 +12,13 @@ export const GET: RequestHandler = ({ url }) => {
 	const sets = url.searchParams.getAll('set');
 	const search_text = url.searchParams.get('search') ?? '';
 
+	let sort = [];
+	try {
+		sort = JSON.parse(url.searchParams.get('sort') ?? '[]');
+	} catch {
+		error(400, `Invalid Sort provided: ${sort}`);
+	}
+
 	if (!Number.isInteger(page_size) || !Number.isInteger(start_num))
 		error(404, `Either page_size or start_num is invalid. size: ${page_size}, start: ${start_num}`);
 
@@ -21,7 +28,8 @@ export const GET: RequestHandler = ({ url }) => {
 		rarities,
 		talents,
 		sets,
-		search_text
+		search_text,
+		sort
 	});
 	const has_more = data.length > page_size;
 

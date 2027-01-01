@@ -1,5 +1,6 @@
 import db from './db';
-import type { DisplayCard } from '$lib/types';
+import type { DisplayCard, SortField, SortBy } from '$lib/types';
+import type { Statement } from 'better-sqlite3';
 
 type Props = {
 	page_size?: number;
@@ -8,11 +9,10 @@ type Props = {
 	talents?: string[];
 	sets?: string[];
 	search_text?: string;
+	sort?: SortBy[];
 };
 
-// Sql statement that loads when server initialize so that subsequent calls will be quick and doesnt
-// consume much in memory. This process just allows the sql server to check if query is valid, it doesnt run it.
-const gallery_stmt = db.prepare(`		
+const GALLERY_RAW = `		
 		SELECT 
 		printings.name_en, printings.art_url, printings.rarity_id, 
 		printings.id AS printing_id, sets.label AS set_label,
@@ -42,10 +42,35 @@ const gallery_stmt = db.prepare(`
 		AND (@search_text IS NULL OR printings.name_en LIKE @search_text OR set_label LIKE @search_text OR cards.card_number LIKE @search_text)
 
 		GROUP BY printings.name_en, printings.art_url, printings.rarity_id, cards.card_number
-		ORDER BY sets.sort_order ASC, rarities.sort_order ASC, printings.id ASC
+		ORDER BY {{order}}, printings.id ASC
 		LIMIT @page_size
 		OFFSET @start_num
-	`);
+	`;
+
+const SORT_COLUMNS: Record<SortField, string> = {
+	name_en: 'printings.name_en',
+	card_number: 'printings.card_id',
+	rarity_order: 'rarities.sort_order'
+};
+
+// There are many unique combinations of sort so to ensure that no unique combination of sort is ran multiple times, we are using a cache.
+const stmt_cache = new Map<string, Statement>();
+// Prepare is ran only on every unique combinations of order.
+const galleryStmt = (sort: SortBy[]) => {
+	let sort_str = ' sets.sort_order ASC, rarities.sort_order ASC';
+	if (sort.length > 0) {
+		sort_str = sort
+			.map((d) => `${SORT_COLUMNS[d.value]} ${d.is_ascending ? 'ASC' : 'DESC'}`)
+			.join(', ');
+	}
+	let stmt = stmt_cache.get(sort_str);
+	if (!stmt) {
+		stmt = db.prepare(GALLERY_RAW.replace('{{order}}', sort_str));
+		stmt_cache.set(sort_str, stmt);
+	}
+
+	return stmt;
+};
 
 /**
  * Search Gallery Cards.
@@ -58,8 +83,10 @@ export const getGalleryCards = ({
 	rarities = [],
 	talents = [],
 	sets = [],
-	search_text = ''
+	search_text = '',
+	sort = []
 }: Props = {}): DisplayCard[] => {
+	const gallery_stmt = galleryStmt(sort);
 	let data = gallery_stmt.all({
 		page_size,
 		start_num,

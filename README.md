@@ -213,6 +213,9 @@ So Navigating the Gallery requires many interations with different files. The af
 - `/api/printings/[printing_id]/+server.ts` - the route to retrieve all card details to display in the modal.
 - `CardModal.svelte` - the modal that calls the `/api/printings/[printing_id]/+server.ts` to display the data.
 
+## Sorting/Filtering Card Data
+I've tried sorting purely on client side. The reason why we tried this is because we use virtual scrolling which requires to load all the card data into client side to work. The issue with sorting/filtering on client side is that the server has to send all the meta data over to the client side for processing. This gets very complex as it scales. This means that the DisplayCard data has to scale accordingly and alot of additional meta data that is not required for display is also extracted. Therefore, using sql based filtering would be the better approach while thinking about scale. So this means DisplayCard can stay as is and all we need to do is send the values to fitler by and sort by to the server and just wait for the server to send over the Display details.
+
 # TODOs
 ## UI TODOs
 - [x] store color hex in colors table.
@@ -220,6 +223,7 @@ So Navigating the Gallery requires many interations with different files. The af
 - [ ] store card images locally in system.
 - [ ] display the stats of number of cards released per year and how much memory it consumes and the estimated growth of image sizes.
 - [ ] Fix sorting issues.
+- [ ] Remove all references to static js files to load data. e.g. the dropdownlist options etc. this consumes memory.
 
 # TODOs
 ## Framework TODOs

@@ -3,19 +3,18 @@
 	import Fa from 'svelte-fa';
 	import { faSearch, faTimes } from '@fortawesome/free-solid-svg-icons';
 	import DropdownList from '$lib/components/DropdownList.svelte';
-	import type { SortField } from '$lib/types';
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import Input from '$lib/components/Input.svelte';
 
 	let {
 		query = $bindable(''),
-		sort = $bindable('rarity'),
+		sort = $bindable(JSON.stringify([{ is_ascending: true, value: 'rarity_order' }])),
 		searchEnter,
 		searchEscape
 	}: {
 		query?: string;
-		sort?: SortField;
+		sort?: string;
 		searchEnter?: () => void;
 		searchEscape?: () => void;
 	} = $props();
@@ -23,9 +22,9 @@
 
 	// 'number' | 'nameEn' | 'rarity' | 'addedDate';
 	const sortList = [
-		{ label: 'Set & number', value: 'number' },
-		{ label: 'Name', value: 'nameEn' },
-		{ label: 'Rarity', value: 'rarity' }
+		{ label: 'Set & number', value: JSON.stringify([{ is_ascending: true, value: 'card_number' }]) },
+		{ label: 'Name', value: JSON.stringify([{ is_ascending: true, value: 'name_en' }]) },
+		{ label: 'Rarity', value: JSON.stringify([{ is_ascending: true, value: 'rarity_order' }]) }
 	];
 
 	export function focusSearch() {

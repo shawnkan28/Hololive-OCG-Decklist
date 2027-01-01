@@ -1,26 +1,35 @@
 <script lang="ts">
 	import Navbar from './Navbar.svelte';
 	import Sidebar from './Sidebar.svelte';
-	// import { CARDS } from '$lib/data/card_data';
 	import CardModal from './CardModal.svelte';
 	import type { Resp } from './+page.server.ts';
-	import type { CardType, DisplayCard, SortField } from '$lib/types';
+	import type { CardType, DisplayCard } from '$lib/types';
 	import Gallery from './Gallery.svelte';
 	import DisplayFilter from '$lib/components/DisplayFilter.svelte';
 	import { SvelteURLSearchParams } from 'svelte/reactivity';
+
+	const FILTER_DEFAULTS = {
+		q: '',
+		r: [],
+		t: [],
+		s: [],
+		ct: 'all cards',
+		sort_by: JSON.stringify([{ is_ascending: true, value: 'rarity_order' }])
+	};
 
 	// Data loaded
 	let { data }: { data: Resp } = $props();
 
 	// FILTER
-	let q = $state(''); // Search Query
-	let r = $state([]); // Filter Rarity
-	let t = $state([]); // Filter Talents
-	let s = $state([]); // Filter by Set Num
-	let ct: CardType = $state('all cards'); // Search Card Type
-	let sortBy: SortField = $state('rarity');
+	let q = $state(FILTER_DEFAULTS.q); // Search Query
+	let r = $state(FILTER_DEFAULTS.r); // Filter Rarity
+	let t = $state(FILTER_DEFAULTS.t); // Filter Talents
+	let s = $state(FILTER_DEFAULTS.s); // Filter by Set Num
+	let ct: CardType = $state(FILTER_DEFAULTS.ct as CardType); // Search Card Type
+	let sort_by: string = $state(FILTER_DEFAULTS.sort_by);
 	let display_cards: DisplayCard[] = $state([]);
 	let modalOpen = $state(false);
+	let last_sort = FILTER_DEFAULTS.sort_by;
 
 	// States
 	let modal_id: number | null = $state(null);
@@ -35,8 +44,19 @@
 
 	// Fetch data after user performs a filtering.
 	$effect(() => {
-		if (r || q || t || s) {
+		// if any of the filter was changed
+		if (!(
+			q === FILTER_DEFAULTS.q &&
+			r.length === FILTER_DEFAULTS.r.length &&
+			t.length === FILTER_DEFAULTS.t.length &&
+			s.length === FILTER_DEFAULTS.s.length &&
+			ct === FILTER_DEFAULTS.ct
+		)) {
 			refreshTable(false);
+		}
+		if (sort_by !== last_sort) {
+			refreshTable(false);
+			last_sort = sort_by;
 		}
 	});
 
@@ -57,16 +77,16 @@
 	}
 
 	function refreshTable(is_load_more: boolean) {
-		// Add String as url
+		// Get Filtered Table from Database
 		const params = new SvelteURLSearchParams({
 			start: is_load_more ? String(display_cards.length) : '0',
-			search: q
+			search: q,
+			sort: sort_by
 		});
 		// Add array as url
 		for (const v of r) params.append('rarity', v);
 		for (const v of t) params.append('talent', v);
 		for (const v of s) params.append('set', v);
-
 		fetch(`/api/printings?${params}`, { method: 'GET' })
 			.then((r) => r.json())
 			.then((d: { data: DisplayCard[]; has_more: boolean }) => {
@@ -104,7 +124,7 @@
 <svelte:window onkeydown={handleKeyDown} />
 <Navbar
 	bind:query={q}
-	bind:sort={sortBy}
+	bind:sort={sort_by}
 	bind:this={navBarComponent}
 	// searchEnter={() => handleModal('enter')}
 	searchEscape={() => console.log('ESC Press')}
