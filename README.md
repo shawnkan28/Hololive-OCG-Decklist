@@ -226,6 +226,8 @@ I've tried sorting purely on client side. The reason why we tried this is becaus
 - [ ] Remove all references to static js files to load data. e.g. the dropdownlist options etc. this consumes memory.
 - [ ] The set number clear all function doesnt work.
 - [ ] clean up modal images, too small and should load from local server.
+- [ ] CardModal doesnt have color code for Rarity. Add color code using db hex.
+- [ ] Add Owned card listing
 
 # TODOs
 ## Framework TODOs
