@@ -38,9 +38,11 @@
 >
 	<div style="height: {Math.floor(items.length * row_stride)}px;">
 		<div style="transform: translateY({num_scrolled * row_stride}px);">
-			{#each visible as item_section (item_section.id)}
-				{@render row_items(item_section.item_list)}
-			{/each}
+			{#if screen_width > 0}
+				{#each visible as item_section (item_section.id)}
+					{@render row_items(item_section.item_list)}
+				{/each}
+			{/if}
 		</div>
 	</div>
 </div>
