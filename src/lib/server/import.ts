@@ -2,6 +2,8 @@ import { dev } from '$app/environment';
 
 import type { DB, TableName, SetFile, SQLCard, Effects } from './table';
 import { isEmpty, insert, TABLENAMES, tableExists, getSetFiles } from './table';
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 
 type CardAttribute = { card_id: string; a_id: string };
 type CardEffect = { card_id: string; effect_type_id: string; effect_text: string };
@@ -53,6 +55,27 @@ function importCategories(db: DB) {
 			)
 				insert(t, db, mainData[t]);
 			else if (t === 'printing_sets') insert(t, db, mainData['printings']);
+			else if (t === 'owned') {
+				const file = path.resolve('data/config/app.json');
+				try {
+					const { ownedCards } = JSON.parse(readFileSync(file, 'utf-8')) as {
+						ownedCards: { id: string; qty?: number; location?: string }[];
+					};
+					const parsed = ownedCards.map((d) => {
+						const [card_no1, card_no2, rarity] = d.id.split('-');
+						return {
+							card_id: card_no1 + '-' + card_no2,
+							rarity_id: rarity.toUpperCase(),
+							qty: d.qty ?? 1,
+							location: d.location ?? null
+						};
+					});
+					insert(t, db, parsed);
+				} catch (e) {
+					console.log(`\tTable Name: ${t}, ${file} not found. No Data inserted.`);
+					console.error(e);
+				}
+			}
 			// Generic Import statement
 			else insert(t, db);
 		} else {

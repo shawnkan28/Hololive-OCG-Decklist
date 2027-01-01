@@ -136,6 +136,15 @@ CREATE TABLE printings (
     FOREIGN KEY (rarity_id) REFERENCES rarities(id) ON DELETE RESTRICT,
     FOREIGN KEY (card_id) REFERENCES cards(id) ON DELETE RESTRICT
 );
+
+--- list of cards owned by me. So owned will be linked to printings. One printing can have multiple owned. So lets say if we have a card in multiple locations, then we need to key in multiple times. Or of all in one location then only need to key in ones with QTy to the number of cards.
+CREATE TABLE owned (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    printing_id INTEGER NOT NULL,
+    location TEXT,
+    qty INTEGER,
+    FOREIGN KEY (printing_id) REFERENCES printings(id) ON DELETE RESTRICT
+)
 ```
 
 ### Linked Tables
@@ -220,14 +229,16 @@ I've tried sorting purely on client side. The reason why we tried this is becaus
 ## UI TODOs
 - [x] store color hex in colors table.
 - [ ] create option to sort by set release date or set number. if set number, then follow order.
-- [ ] store card images locally in system.
+- [x] store card images locally in system.
 - [ ] display the stats of number of cards released per year and how much memory it consumes and the estimated growth of image sizes.
-- [ ] Fix sorting issues.
-- [ ] Remove all references to static js files to load data. e.g. the dropdownlist options etc. this consumes memory.
+- [x] Fix sorting issues.
+- [x] Remove all references to static js files to load data. e.g. the dropdownlist options etc. this consumes memory.
 - [ ] The set number clear all function doesnt work.
 - [ ] clean up modal images, too small and should load from local server.
 - [ ] CardModal doesnt have color code for Rarity. Add color code using db hex.
 - [ ] Add Owned card listing
+- [ ] CardModal should show the different art types of that specific card rather then showing them in the gallery. so gallery will just show the latest art work and filter different sets will still show the same card, it shoudlnt show printings. but should show cards in gallery instead. Printings should be within the modal.
+- [ ] Allow user to add image to card owned.
 
 # TODOs
 ## Framework TODOs

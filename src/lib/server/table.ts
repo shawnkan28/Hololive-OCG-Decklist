@@ -236,6 +236,24 @@ const SCHEMA: Record<string, TableSchema> = {
 			AND card_id = @card_id
 		`,
 		index: `CREATE INDEX idx_printing_sets_set ON printing_sets(set_id);`
+	},
+	owned: {
+		create: `
+			CREATE TABLE owned (
+				id INTEGER PRIMARY KEY AUTOINCREMENT,
+				printing_id INTEGER NOT NULL,
+				location TEXT,
+				qty INTEGER,
+				FOREIGN KEY (printing_id) REFERENCES printings(id) ON DELETE RESTRICT
+			);
+		`,
+		insert: `
+			INSERT INTO owned (printing_id, location, qty) 
+			SELECT id, @location, @qty FROM printings
+			WHERE card_id = @card_id
+			AND rarity_id = @rarity_id
+			LIMIT 1;
+		`
 	}
 };
 
